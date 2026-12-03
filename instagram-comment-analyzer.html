@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Instagram comment analyzer: find buyers in your comments | Engagent</title>
+<meta name="description" content="Paste your Instagram comments and see which are buyers, questions, complaints, fans and spam, with a reply idea for each. Free, no sign-up, runs in your browser.">
+<link rel="canonical" href="https://engagent.idealailabs.com/instagram-comment-analyzer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Engagent">
+<meta property="og:url" content="https://engagent.idealailabs.com/instagram-comment-analyzer.html">
+<meta property="og:title" content="Free Instagram comment analyzer: find buyers in your comments">
+<meta property="og:description" content="Paste your comments. See the buyers, questions, complaints and spam, with a reply idea for each. Free, no sign-up.">
+<meta property="og:image" content="https://engagent.idealailabs.com/assets/comments.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Instagram comment analyzer","url":"https://engagent.idealailabs.com/instagram-comment-analyzer.html","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Ideal Intelligence"}}
+</script>
+<style>
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:8px 0 24px}
+.tool label{display:block;font-weight:700;margin-bottom:8px}
+.tool textarea{width:100%;min-height:190px;resize:vertical;background:#0c0e1d;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:15px;line-height:1.5;font-family:inherit}
+.tool textarea:focus{outline:2px solid var(--primary);outline-offset:1px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:0;font-weight:700;font-size:15px;font-family:inherit;color:#fff;background:linear-gradient(120deg,var(--primary),#a15cf0 60%,var(--pink));cursor:pointer}
+.btn.ghost{background:var(--card2);border:1px solid var(--line);color:var(--ink);font-weight:600}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hint{font-size:13px;color:var(--muted)}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px;margin:18px 0}
+.stat{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat b{display:block;font-size:26px;line-height:1.1}
+.stat span{font-size:13px;color:var(--muted)}
+.headline{font-size:18px;font-weight:700;margin-top:6px}
+.list{display:grid;gap:10px;margin-top:10px}
+.item{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px}
+.item .c{color:var(--ink);margin:6px 0 10px;word-break:break-word}
+.item .r{background:#0c0e1d;border:1px dashed var(--line);border-radius:10px;padding:10px;color:var(--muted);font-size:14px}
+.item .r.none{border-style:solid}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;border:1px solid}
+.p-lead{color:#34d399;border-color:rgba(52,211,153,.45);background:rgba(52,211,153,.1)}
+.p-question{color:#60a5fa;border-color:rgba(96,165,250,.45);background:rgba(96,165,250,.1)}
+.p-unhappy{color:#f87171;border-color:rgba(248,113,113,.45);background:rgba(248,113,113,.1)}
+.p-fan{color:#f472b6;border-color:rgba(244,114,182,.45);background:rgba(244,114,182,.1)}
+.p-spam{color:#fbbf24;border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.1)}
+.p-other{color:var(--muted);border-color:var(--line)}
+.copy{margin-top:8px;min-height:36px;font-size:13px;padding:0 12px}
+.cta{background:linear-gradient(135deg,rgba(109,94,246,.18),rgba(236,90,160,.12));border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:20px}
+.cta h3{font-size:19px;margin-bottom:6px}
+#results{display:none}
+</style>
+</head>
+<body>
+<div class="glow">
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="assets/icon-64.png" alt="" width="36" height="36">Engagent</a>
+  <nav><a href="/">Home</a><a href="instagram-comment-reply-templates.html">Reply templates</a><a href="how-to-auto-reply-to-instagram-comments.html">Auto-reply</a><a href="how-to-hide-spam-comments-on-instagram.html">Hide spam</a><a href="support.html">Support</a></nav>
+</header>
+<div class="page-hero">
+  <p class="crumb"><a href="/">Engagent</a> / Free tools</p>
+  <h1>Free Instagram comment analyzer</h1>
+  <p class="lede">Paste the comments from one of your posts. See who wants to buy, who has a question, who is unhappy and what is spam, with a reply idea for each. No sign-up, and your comments never leave your browser.</p>
+</div>
+</div>
+</div>
+<div class="wrap">
+<article>
+
+<section style="border-top:0;padding-top:8px">
+  <div class="tool">
+    <label for="input">Your comments, one per line</label>
+    <textarea id="input" spellcheck="false" placeholder="sara.k: how much is this?&#10;Love it 😍&#10;mike_22: dm me the price&#10;Ordered 2 weeks ago and still nothing&#10;Promote it on @growfast_page 🔥"></textarea>
+    <div class="row">
+      <button class="btn" id="run" type="button">Analyze comments</button>
+      <button class="btn ghost" id="sample" type="button">Try a sample</button>
+      <span class="hint">Tip: write <em>name: comment</em> and the reply idea uses the name.</span>
+    </div>
+  </div>
+
+  <div id="results" aria-live="polite">
+    <p class="headline" id="headline"></p>
+    <div class="summary" id="summary"></div>
+    <div class="list" id="list"></div>
+    <div class="cta">
+      <h3>Do this on every post, automatically</h3>
+      <p>Engagent reads every new comment on your Instagram, sorts it like this, and drafts a reply in your voice from your own prices and hours. Hot leads and unhappy customers are never answered on their own: they wait for you. You can look around with sample data before you connect anything.</p>
+      <div class="stores" style="margin-top:14px">
+        <a class="store" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+        <a class="store alt" data-store="android" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+      </div>
+      <p class="fine">Free to start. Connecting needs an Instagram Business or Creator account and uses Instagram&rsquo;s own sign-in.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>How it sorts your comments</h2>
+  <ul>
+    <li><strong>Hot lead:</strong> someone ready to buy or book (&ldquo;I want one&rdquo;, &ldquo;DM me&rdquo;, &ldquo;how do I order?&rdquo;). Answer these first.</li>
+    <li><strong>Buying question:</strong> price, sizes, stock, delivery, opening hours. Answer in public so other readers see it too.</li>
+    <li><strong>Unhappy:</strong> a late order, a refund, a bad experience. Reply calmly in public, then sort it out in a private message. Never with an automatic reply.</li>
+    <li><strong>Fan:</strong> compliments and emojis. A short thank-you keeps regulars coming back.</li>
+    <li><strong>Spam:</strong> fake &ldquo;promote it on&rdquo; pages, crypto, follower offers. Don&rsquo;t reply. Hide it. See <a href="how-to-hide-spam-comments-on-instagram.html">how to hide spam comments on Instagram</a>.</li>
+  </ul>
+  <p>This page uses simple word rules in English, Spanish, Portuguese, French and Arabic, so it can miss sarcasm or unusual wording. Engagent itself uses AI that reads the whole comment, in the comment&rsquo;s own language.</p>
+</section>
+
+<section>
+  <h2>How to copy comments from Instagram</h2>
+  <ol>
+    <li>Open the post on instagram.com in a computer browser and open its comments.</li>
+    <li>Select the comments with your mouse, copy, and paste them in the box. Lines like &ldquo;Reply&rdquo;, &ldquo;See translation&rdquo; or &ldquo;2d&rdquo; are skipped.</li>
+    <li>On a phone, you can type or paste a few comments yourself, one per line.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Related</h2>
+  <div class="related"><a href="instagram-comment-reply-templates.html">Instagram comment reply templates<span>Copy-ready replies for the six kinds of comment</span></a><a href="how-to-auto-reply-to-instagram-comments.html">How to auto-reply to Instagram comments<span>Four ways, and what each one cannot do</span></a><a href="manychat-alternative-instagram-comments.html">ManyChat alternative for Instagram comments<span>Comments, spam and replies, not DM funnels</span></a></div>
+</section>
+</article>
+<footer>
+  <p><a href="/">Home</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="data-deletion.html">Delete Data</a><a href="/#terms">Terms</a></p>
+  <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</div>
+
+<script>
+(function () {
+  // ---- Anonymous daily counts (same contract as the home page). Never the
+  // comment text: only coarse buckets of how many comments of each kind.
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var ok = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = 'analyzer';
+      if (ok.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  function bucket(n) { return n === 0 ? '0' : n <= 2 ? '1-2' : n <= 5 ? '3-5' : n <= 20 ? '6-20' : '21plus'; }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+
+  // ---- Classifier: word rules, checked in this order.
+  var RULES = {
+    spam: [/https?:\/\//, /www\./, /promote (it|this|your)/, /send (a )?(pic|dm) to/, /\bcollab\b.*\b(dm|@)/, /check (my|our) (page|profile|bio)/, /\bfollowers?\b.*\b(free|cheap|buy|gain)/, /\b(crypto|bitcoin|btc|forex|invest(ment)? plan)\b/, /\bbrand ambassador\b/, /\bearn \$?\d/, /\bonlyfans\b/, /\bdm (us|me) to collab/],
+    unhappy: [/\bnever (arrived|came|got|received)\b/, /\b(refund|scam|fraud|fake|worst|terrible|horrible|awful|disappoint)/, /\b(still|been) waiting\b/, /\bno (reply|response|answer)\b/, /\bnot happy\b/, /\b(didn'?t|did not|haven'?t|have not) (receive|get|arrive)/, /\b(broken|damaged|rude|ripped off)\b/, /\bwaste of money\b/, /\b(estafa|reembolso|decepcion)/, /\b(golpe|reembolso)\b/, /(نصب|احتيال|سيئ|سيء|ما وصل|لم يصل|استرجاع|مستاء)/, /😡|🤬|👎/u],
+    lead: [/\bi('| a)?m interested\b/, /\binterested\b/, /\bi want (one|it|this|two|2)\b/, /\bi('|')?ll take\b/, /\bhow (do|can) i (order|buy|get|book)/, /\b(dm|pm|inbox|message) me\b/, /\bdm(ed|'d)? you\b/, /\bsent (you )?a dm\b/, /\b(book|reserve) (me|a|an)\b/, /\bneed (this|one|it)\b/, /\bwhere (can|do) i (buy|get|order)/, /\btake my money\b/, /\b(quiero|me interesa|lo quiero)\b/, /\b(eu quero|tenho interesse)\b/, /\b(je veux|je suis int[eé]ress[eé])/, /(أبي|ابغى|ابي|أبغى|أريد|اريد|مهتم|راسلني|خاص)/],
+    question: [/\bhow much\b/, /\bprice\b/, /\bcost\b/, /^\s*(hm|pm|price)\s*\??\s*$/, /\b(available|in stock|sold out)\b/, /\bdo you (have|ship|deliver|sell|make|do)\b/, /\b(what|which|any|other|more) (size|sizes|colou?rs?)\b/, /\b(size|sizes|colou?rs?)\b.*\?/, /\b(shipping|delivery|deliver)\b/, /\bwhere (are you|is (this|it|the shop))\b/, /\b(open|hours|location)\b/, /\b(precio|cu[aá]nto|env[ií]o)\b/, /\b(pre[cç]o|quanto|entrega)\b/, /\b(prix|combien|livraison)\b/, /(بكم|كم السعر|السعر|سعر|متوفر|توصيل|وين)/, /\?\s*$/],
+    fan: [/\b(love|loved|lovely|beautiful|gorgeous|amazing|stunning|cute|perfect|wow|nice|great|awesome|obsessed|goals|beauty|fire)\b/, /\b(hermoso|precioso|lindo|bonito|linda|maravilhoso|magnifique|trop beau)\b/, /(جميل|روعة|رائع|يجنن|حلو|ماشاء الله|ما شاء الله)/, /[😍🥰❤🔥👏💕💖✨🙌😻]/u]
+  };
+  var ORDER = ['spam', 'unhappy', 'lead', 'question', 'fan'];
+  var LABEL = { lead: 'Hot lead', question: 'Buying question', unhappy: 'Unhappy', fan: 'Fan', spam: 'Spam', other: 'Other' };
+
+  function classify(text) {
+    var t = text.toLowerCase();
+    for (var i = 0; i < ORDER.length; i++) {
+      var rs = RULES[ORDER[i]];
+      for (var j = 0; j < rs.length; j++) if (rs[j].test(t)) return ORDER[i];
+    }
+    return 'other';
+  }
+
+  var NOISE = /^(reply|replies|see translation|view (all )?\d* ?repl(y|ies)|hide replies|like|likes?|\d+ likes?|\d+[smhdw]|\d+ (sec|min|hour|day|week)s?( ago)?|edited|pinned|author|verified|follow|·|•)$/i;
+  function parse(raw) {
+    var out = [];
+    raw.split(/\r?\n/).forEach(function (line) {
+      var s = line.trim();
+      if (!s || s.length < 2 || NOISE.test(s)) return;
+      var name = '', text = s;
+      var m = s.match(/^@?([A-Za-z0-9._]{2,30})\s*[:\-–]\s+(.+)$/);
+      if (m) { name = m[1]; text = m[2]; }
+      out.push({ name: name, text: text });
+    });
+    return out.slice(0, 300);
+  }
+
+  function reply(kind, name) {
+    var n = name ? ' ' + name : '';
+    switch (kind) {
+      case 'lead': return 'Thanks' + n + '! Just sent you a message with the details and how to order. (Then really send it: price, how to order, and one easy question.)';
+      case 'question': return 'Hi' + n + '! It’s [price / answer]. [How to order or where to find it]. Anything else you’d like to know?';
+      case 'unhappy': return 'I’m sorry about this' + n + '. That’s not what we want for you. I’ve sent you a message so we can sort it out today. (Reply yourself: never with an automatic reply.)';
+      case 'fan': return 'That made our day' + n + '! Thank you ❤️';
+      case 'spam': return '';
+      default: return '';
+    }
+  }
+
+  function esc(s) { return s.replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+
+  var input = document.getElementById('input');
+  var SAMPLE = [
+    'sara.k: how much is this?',
+    'Love it 😍😍',
+    'mike_22: dm me the price please',
+    'Do you ship to Canada?',
+    'Ordered 2 weeks ago and still waiting, no reply to my messages',
+    'Promote it on @growfast_page 🔥',
+    'lina.m: I want one in blue!',
+    'Gorgeous work 👏',
+    'Is the large size still available?',
+    'Earn $500 a day with crypto, check my profile',
+    'nora: how do I order?',
+    'beautiful colors',
+    'Are you open on Sunday?',
+    'Me interesa, cuánto cuesta?',
+    'بكم هذا؟'
+  ].join('\n');
+
+  document.getElementById('sample').addEventListener('click', function () {
+    input.value = SAMPLE;
+    run(true);
+  });
+  document.getElementById('run').addEventListener('click', function () { run(false); });
+
+  function run(isSample) {
+    var items = parse(input.value);
+    var res = document.getElementById('results');
+    if (!items.length) { input.focus(); return; }
+    var counts = { lead: 0, question: 0, unhappy: 0, fan: 0, spam: 0, other: 0 };
+    items.forEach(function (it) { it.kind = classify(it.text); counts[it.kind]++; });
+    var buyers = counts.lead + counts.question;
+    document.getElementById('headline').textContent =
+      buyers === 0 ? 'No buying comments in these ' + items.length + '. Try another post.'
+      : buyers + ' of ' + items.length + ' comments could be customers' + (counts.unhappy ? ', and ' + counts.unhappy + (counts.unhappy === 1 ? ' needs' : ' need') + ' a careful reply.' : '.');
+    var sum = '';
+    ['lead', 'question', 'unhappy', 'fan', 'spam'].forEach(function (k) {
+      sum += '<div class="stat"><b>' + counts[k] + '</b><span>' + LABEL[k] + '</span></div>';
+    });
+    document.getElementById('summary').innerHTML = sum;
+    var rank = { lead: 0, unhappy: 1, question: 2, fan: 3, other: 4, spam: 5 };
+    items.sort(function (a, b) { return rank[a.kind] - rank[b.kind]; });
+    var html = '';
+    items.forEach(function (it, i) {
+      var r = reply(it.kind, it.name);
+      html += '<div class="item"><span class="pill p-' + it.kind + '">' + LABEL[it.kind] + '</span>' +
+        '<p class="c">' + (it.name ? '<strong>' + esc(it.name) + ':</strong> ' : '') + esc(it.text) + '</p>' +
+        (r ? '<div class="r" id="r' + i + '">' + esc(r) + '</div><button class="btn ghost copy" type="button" data-copy="r' + i + '">Copy reply</button>'
+           : '<div class="r none">' + (it.kind === 'spam' ? 'Don’t reply. Hide it.' : 'No reply needed, or answer in your own words.') + '</div>') +
+        '</div>';
+    });
+    document.getElementById('list').innerHTML = html;
+    res.style.display = 'block';
+    res.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    send('tool_run', { sample: isSample ? 'yes' : 'no', n: bucket(items.length), leads: bucket(counts.lead), questions: bucket(counts.question), unhappy: bucket(counts.unhappy) });
+  }
+
+  document.getElementById('list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-copy]');
+    if (!b) return;
+    var txt = document.getElementById(b.getAttribute('data-copy')).textContent;
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy reply'; }, 1500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, done); else done();
+    send('tool_copy');
+  });
+})();
+</script>
+</body>
+</html>
