@@ -116,5 +116,30 @@
   <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc. ManyChat is a trademark of its owner and is named here only to compare features.</p>
 </footer>
 </div>
+<script>
+// Anonymous daily counts only: which guide was read and which button was
+// tapped. No cookie, no identifier, nothing about who you are (privacy.html).
+(function () {
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var PAGE = 'manychat';
+  var ok = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = PAGE;
+      if (ok.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+})();
+</script>
 </body>
 </html>
