@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Hidden Words: spam lists, setup and turning off</title>
+<meta name="description" content="Set up Instagram Hidden Words, copy spam lists by type, test them on your own comments so buyers stay visible, and turn the filter off.">
+<link rel="canonical" href="https://engagent.idealailabs.com/instagram-hidden-words.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Engagent">
+<meta property="og:url" content="https://engagent.idealailabs.com/instagram-hidden-words.html">
+<meta property="og:title" content="Instagram Hidden Words: spam lists, setup and turning off">
+<meta property="og:description" content="Set up Instagram Hidden Words, copy spam lists by type, test them on your own comments so buyers stay visible, and turn the filter off.">
+<meta property="og:image" content="https://engagent.idealailabs.com/assets/comments.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Instagram Hidden Words: lists to copy, setup and how to turn it off","description":"Set up Instagram Hidden Words, copy spam lists by type, test them on your own comments so buyers stay visible, and turn the filter off.","image":"https://engagent.idealailabs.com/assets/comments.jpg","datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":"https://engagent.idealailabs.com/instagram-hidden-words.html","author":{"@type":"Organization","name":"Ideal Intelligence","url":"https://engagent.idealailabs.com/about.html"},"publisher":{"@type":"Organization","@id":"https://engagent.idealailabs.com/#org","name":"Ideal Intelligence","logo":{"@type":"ImageObject","url":"https://engagent.idealailabs.com/assets/icon-192.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does the person know their comment was hidden by Hidden Words?","acceptedAnswer":{"@type":"Answer","text":"No. Instagram says the person who sent a hidden comment or message request is not told. They still see their own comment."}},
+{"@type":"Question","name":"Where do I see the comments Hidden Words hid?","acceptedAnswer":{"@type":"Answer","text":"Open the post, scroll to the bottom of the comments and tap View hidden comments. Tap Unhide under any comment you want back. Message requests caught by Instagram's filter go to your spam folder."}},
+{"@type":"Question","name":"How do I see my Hidden Words list?","acceptedAnswer":{"@type":"Answer","text":"In the app, go to your profile, tap Menu, then Hidden words below How others can interact with you. Your entries are listed there with Delete next to each. On a computer, go to Settings, Hidden Words, then Manage custom words and phrases."}},
+{"@type":"Question","name":"Does Hidden Words delete comments?","acceptedAnswer":{"@type":"Answer","text":"No. It hides them. Hidden comments still count in your comment total, and turning the setting off brings them back."}},
+{"@type":"Question","name":"Does Hidden Words work on DMs?","acceptedAnswer":{"@type":"Answer","text":"On message requests, yes, in the app. Instagram's help page lists only comments and message requests, not your existing chats, and the message-request filter does not work in web browsers."}},
+{"@type":"Question","name":"Why is Hidden Words hiding comments that do not contain my words?","acceptedAnswer":{"@type":"Answer","text":"Instagram's own filter, Hide unwanted comments, runs alongside your list, and Instagram has said it also hides common misspellings of offensive words from your list. Check View hidden comments, and set the filter to Some or None if it is catching real people."}}]}
+</script>
+<style>
+code{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:14px;color:var(--ink);background:#0c0e1d;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+code.hw{display:block;white-space:normal;line-height:1.8;padding:8px 10px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:8px 0 24px;max-width:52em}
+.tool label.big{display:block;font-weight:700;margin:16px 0 8px;color:var(--ink)}
+.tool label.big:first-child{margin-top:0}
+.tool textarea{width:100%;min-height:120px;resize:vertical;background:#0c0e1d;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:15px;line-height:1.5;font-family:inherit}
+.tool textarea#comments{min-height:170px}
+.tool textarea:focus{outline:2px solid var(--primary);outline-offset:1px}
+.cats{display:flex;flex-wrap:wrap;gap:8px 18px}
+.cats label{color:var(--muted);font-size:15px;cursor:pointer}
+.cats input{accent-color:#6d5ef6;margin-right:4px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:0;font-weight:700;font-size:15px;font-family:inherit;color:#fff;background:linear-gradient(120deg,var(--primary),#a15cf0 60%,var(--pink));cursor:pointer}
+.btn.ghost{background:var(--card2);border:1px solid var(--line);color:var(--ink);font-weight:600}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hint{font-size:13px;color:var(--muted)}
+.warn{margin:10px 0 0 20px}
+.warn li{color:#fbbf24;font-size:14px}
+.headline{font-size:18px;font-weight:700;margin:18px 0 6px;color:var(--ink)}
+.list{display:grid;gap:10px;margin-top:10px}
+.item{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.item .c{color:var(--ink);margin:6px 0 0;word-break:break-word;font-size:15px}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;border:1px solid;margin-right:6px}
+.p-hide{color:#fbbf24;border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.1)}
+.p-real{color:#f87171;border-color:rgba(248,113,113,.45);background:rgba(248,113,113,.1)}
+#results{display:none}
+td.y{color:#fbbf24}
+td.bad{color:#f87171}
+</style>
+</head>
+<body>
+<div class="glow">
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="assets/icon-64.png" alt="" width="36" height="36">Engagent</a>
+  <nav><a href="/">Home</a><a href="guides.html">Guides</a><a href="how-to-hide-spam-comments-on-instagram.html">Hide spam</a><a href="instagram-comment-analyzer.html">Free analyzer</a><a href="support.html">Support</a></nav>
+</header>
+<div class="page-hero">
+  <p class="crumb"><a href="/">Engagent</a> / <a href="guides.html">Guides</a></p>
+  <h1>Instagram Hidden Words: lists to copy, setup and how to turn it off</h1>
+  <p class="lede">Hidden Words is Instagram&rsquo;s free filter for comments and message requests. Here is how to set it up, six spam lists you can paste in, the words a business should never add, a tester that shows which of your real comments a list would hide, and how to turn Hidden Words off.</p>
+  <p class="byline">By <a href="about.html">the Engagent team at Ideal Intelligence</a> &middot; Published <time datetime="2026-12-12">12 December 2026</time> &middot; Updated <time datetime="2026-12-12">12 December 2026</time></p>
+</div>
+</div>
+</div>
+<div class="wrap">
+<article>
+
+<section>
+  <h2>The short answer</h2>
+  <p>Hidden Words on Instagram is three settings. You find them in the app by going to your profile, tapping <strong>Menu</strong>, and looking below <strong>How others can interact with you</strong>:</p>
+  <ul>
+    <li><strong>Hide unwanted comments</strong> uses Instagram&rsquo;s own list of offensive words, phrases and emojis. It is on by default, and you choose None, Some or More.</li>
+    <li><strong>Hide unwanted message requests</strong> moves message requests that may contain scams or offensive words to your spam folder. It is off by default and does not work in web browsers.</li>
+    <li><strong>Custom words and phrases</strong> is your own list of words, phrases, numbers and emojis, separated by commas. It hides matching comments on posts you share and matching message requests.</li>
+  </ul>
+  <p>Hidden is not deleted. Hidden comments still count in your comment total, the person who wrote one is not told, and turning a setting off brings the hidden comments back (<a href="https://help.instagram.com/700284123459336" rel="noopener">Instagram Help: hide comments or message requests</a>).</p>
+  <p class="src">Checked on 12 December 2026 against the iPhone, Android and computer versions of that Instagram Help page. Instagram renames menus often, so your app may word things slightly differently.</p>
+</section>
+
+<section>
+  <h2>What Hidden Words hides, and what it does not</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Where</th><th>Hidden?</th><th>Details</th></tr>
+    <tr><td>Comments on posts you share</td><td>Yes</td><td>New comments and ones already there. Other people stop seeing them; the writer still sees their own comment and is not told.</td></tr>
+    <tr><td>Message requests</td><td>Yes, in the app</td><td>Your custom list applies to requests in the app. Instagram says the message-request part does not work in web browsers.</td></tr>
+    <tr><td>Chats you already have</td><td>Not listed</td><td>Instagram&rsquo;s help page names only comments and message requests.</td></tr>
+    <tr><td>Story replies from people you don&rsquo;t follow</td><td>Offensive ones</td><td>In October 2022 Meta said these would go to the hidden requests folder (<a href="https://about.fb.com/news/2022/10/protecting-people-on-instagram-from-abuse/" rel="noopener">Meta Newsroom</a>).</td></tr>
+    <tr><td>Comments on other people&rsquo;s posts</td><td>No</td><td>Your list covers posts you share.</td></tr>
+  </table></div>
+  <div class="note"><p><strong>Hidden is out of the way, not gone.</strong> Instagram&rsquo;s help page says other people &ldquo;can choose to see&rdquo; filtered comments by tapping <strong>View hidden comments</strong> at the bottom of the comments. For a scam that targets your followers, such as a fake giveaway or a &ldquo;recovery hacker&rdquo;, delete the comment and block or restrict the account as well.</p></div>
+</section>
+
+<section>
+  <h2>How to set up Hidden Words</h2>
+  <h3>In the Instagram app (iPhone and Android)</h3>
+  <ol>
+    <li>Tap your profile picture at the bottom right to go to your profile.</li>
+    <li>Tap <strong>Menu</strong> at the top right.</li>
+    <li>Below <strong>How others can interact with you</strong>, tap <strong>Hidden words</strong>.</li>
+    <li>Tap <strong>Add words separated by commas&hellip;</strong> and paste your list. Separate each entry with a comma.</li>
+  </ol>
+  <p>Two more switches live elsewhere. To change Instagram&rsquo;s own filter: <strong>Menu</strong>, then <strong>Comments</strong>, then <strong>Hide unwanted comments</strong>, and pick None, Some or More. To filter message requests: <strong>Menu</strong>, <strong>Messages and story replies</strong>, <strong>Message requests</strong>, then turn on <strong>Hide unwanted message requests</strong>.</p>
+  <h3>On a computer (instagram.com)</h3>
+  <ol>
+    <li>Click <strong>More</strong> at the bottom left, then <strong>Settings</strong>.</li>
+    <li>Below <strong>How others can interact with you</strong>, click <strong>Hidden Words</strong>.</li>
+    <li>Click <strong>Manage custom words and phrases</strong>.</li>
+    <li>Paste your entries, separated by commas, and click <strong>Submit</strong>.</li>
+  </ol>
+  <p>A computer is the easier place to paste a long list. The list then works on your comments everywhere; only the message-request filtering needs the app (<a href="https://help.instagram.com/700284123459336" rel="noopener">Instagram Help</a>).</p>
+</section>
+
+<section>
+  <h2>Hidden Words lists to copy, by spam type</h2>
+  <p>These are phrases we see in spam on small-business posts, chosen so that a real customer is unlikely to type them. Copy only the groups you need, or tick them in the tester below to build one list. Every entry is a phrase, not a single short word, for the reason in the next section.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Spam type</th><th>Paste this</th><th>What it stops</th></tr>
+    <tr><td>Fake promotion offers</td><td><code class="hw" data-cat="promo">promote it on, promote your page, promote your account, free promotion, for promotion, grow your page, grow your account, boost your page, boost your account, get more followers, buy followers, real followers, check my bio, brand ambassador</code></td><td>&ldquo;Promote it on @&hellip;&rdquo; pages, follower sellers, fake ambassador offers</td></tr>
+    <tr><td>Money and crypto scams</td><td><code class="hw" data-cat="money">crypto signals, bitcoin investment, forex, binary options, trading account, passive income, make money online, earn from home, guaranteed profit, double your money, investment platform, sugar daddy</code></td><td>&ldquo;I earn $500 a day&rdquo; and fake investment comments</td></tr>
+    <tr><td>Fake &ldquo;recovery&rdquo; services</td><td><code class="hw" data-cat="recovery">account recovery, recover your account, recovered my account, recover your funds, recovered my funds, funds recovery, get your account back, ethical hacker, hire a hacker</code></td><td>Comments claiming a &ldquo;hacker&rdquo; got their money or account back</td></tr>
+    <tr><td>Adult and dating bots</td><td><code class="hw" data-cat="adult">click my profile, visit my profile, hot pics, nudes, sugar baby, dating site, add me on snap, single and looking, hookup</code></td><td>Bot accounts that send your followers to their profile</td></tr>
+    <tr><td>Fake giveaways and lookalike accounts</td><td><code class="hw" data-cat="giveaway">you have won, you've been selected, you have been selected, claim your prize, claim your gift, claim your reward, dm to claim, giveaway winner, backup account, official giveaway page</code></td><td>Impersonators telling your followers they won something</td></tr>
+    <tr><td>Follow-for-follow bait</td><td><code class="hw" data-cat="bait">follow for follow, follow4follow, f4f, like for like, l4l, follow me back, follow back, sub4sub</code></td><td>Engagement-swap comments</td></tr>
+  </table></div>
+  <p>Add your own entries too. The best one is usually the exact account name a spammer keeps pushing in your comments, because no customer will ever type it.</p>
+</section>
+
+<section>
+  <h2>Words a business should never add to Hidden Words</h2>
+  <p>The most common mistake is a short word that spammers use and customers use too. Hidden Words cannot tell &ldquo;dm to claim your prize&rdquo; from &ldquo;can you dm me the price?&rdquo;. If you add <code>dm</code>, both disappear, and the buyer never hears back.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Do not add</th><th>Because a customer writes</th><th>Add instead</th></tr>
+    <tr><td><code class="nh">dm</code> <code class="nh">dm me</code></td><td>&ldquo;Can you dm me the price for 10?&rdquo;</td><td><code>dm to claim</code></td></tr>
+    <tr><td><code class="nh">price</code> <code class="nh">cost</code> <code class="nh">how much</code></td><td>Every price question you get</td><td>Nothing. Answer them.</td></tr>
+    <tr><td><code class="nh">promo</code></td><td>&ldquo;Do you have a promo code?&rdquo;</td><td><code>promote it on</code>, <code>free promotion</code></td></tr>
+    <tr><td><code class="nh">link</code></td><td>&ldquo;Where&rsquo;s the link to order?&rdquo;</td><td>The spammer&rsquo;s account name</td></tr>
+    <tr><td><code class="nh">collab</code></td><td>&ldquo;We&rsquo;d love to collab, we run a wedding page&rdquo;</td><td><code>brand ambassador</code>, and read collab requests yourself</td></tr>
+    <tr><td><code class="nh">cash</code> <code class="nh">cash app</code> <code class="nh">paypal</code> <code class="nh">venmo</code> <code class="nh">zelle</code></td><td>&ldquo;Do you take Cash App?&rdquo;</td><td><code>double your money</code></td></tr>
+    <tr><td><code class="nh">scam</code> <code class="nh">fake</code> <code class="nh">refund</code></td><td>&ldquo;Is this legit or a scam?&rdquo;, a buyer checking you before paying</td><td>Nothing. Answer them in public.</td></tr>
+    <tr><td><code class="nh">you won</code></td><td>&ldquo;Smells amazing, you won me over&rdquo;</td><td><code>you have won</code>, <code>claim your prize</code></td></tr>
+    <tr><td><code class="nh">check my story</code></td><td>&ldquo;Check my story, I posted your candle!&rdquo;</td><td><code>click my profile</code></td></tr>
+    <tr><td><code class="nh">follow</code></td><td>&ldquo;Just followed, love your shop&rdquo;</td><td><code>follow for follow</code></td></tr>
+    <tr><td><code class="nh">free</code> <code class="nh">giveaway</code> <code class="nh">account</code></td><td>&ldquo;Free shipping?&rdquo;, &ldquo;When&rsquo;s the next giveaway?&rdquo;, &ldquo;Do I need an account to order?&rdquo;</td><td><code>free promotion</code>, <code>giveaway winner</code>, <code>account recovery</code></td></tr>
+    <tr><td>Single emojis such as 🔥 or 💯</td><td>Fans, all day</td><td>Nothing</td></tr>
+  </table></div>
+  <p><strong>Rule of thumb:</strong> an entry should be a phrase a customer would never write. If you can picture a buyer typing it, leave it out.</p>
+  <p>Instagram does not publish exactly how it matches entries, for example whether <code>promo</code> also catches &ldquo;promotion&rdquo;. In 2021 it said it had started hiding common misspellings of offensive words from your own list (<a href="https://about.instagram.com/blog/announcements/introducing-new-tools-to-protect-our-community-from-abuse" rel="noopener">Instagram announcement</a>), so an entry can catch more than its exact text. Assume matching is broad, and test.</p>
+</section>
+
+<section>
+  <h2>Build your list and test it on your own comments</h2>
+  <p>Tick the spam types you get, copy the list into Hidden Words, then paste the comments from one of your busy posts to see what the list would hide. Nothing you paste leaves your browser.</p>
+  <div class="tool">
+    <label class="big" id="cats-label">Spam types to include</label>
+    <div class="cats" id="cats" role="group" aria-labelledby="cats-label">
+      <label><input type="checkbox" value="promo" checked>Fake promotion</label>
+      <label><input type="checkbox" value="money" checked>Money and crypto</label>
+      <label><input type="checkbox" value="recovery" checked>Recovery scams</label>
+      <label><input type="checkbox" value="adult" checked>Adult and dating</label>
+      <label><input type="checkbox" value="giveaway" checked>Fake giveaways</label>
+      <label><input type="checkbox" value="bait" checked>Follow-for-follow</label>
+    </div>
+    <label class="big" for="hwlist">Your Hidden Words list (edit it, add your own)</label>
+    <textarea id="hwlist" spellcheck="false"></textarea>
+    <div class="row">
+      <button class="btn" id="copy" type="button">Copy list</button>
+      <span class="hint" id="count"></span>
+    </div>
+    <ul class="warn" id="warn"></ul>
+    <label class="big" for="comments">Comments from one of your posts, one per line</label>
+    <textarea id="comments" spellcheck="false" placeholder="how much is the large one?&#10;Promote it on @growfast_page 🔥&#10;Can you dm me the price?&#10;follow for follow?"></textarea>
+    <div class="row">
+      <button class="btn" id="run" type="button">Test the list</button>
+      <button class="btn ghost" id="sample" type="button">Try sample comments</button>
+    </div>
+    <p class="hint" style="margin-top:10px">The tester hides a comment if any entry appears anywhere in it, ignoring capital letters. That is probably stricter than Instagram, on purpose: if the tester hides a real customer, take that entry out. It does not copy Instagram&rsquo;s own offensive-word filter.</p>
+    <div id="results" aria-live="polite">
+      <p class="headline" id="headline"></p>
+      <div class="list" id="hidden"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>A worked example: one candle shop, 14 comments</h2>
+  <p>A made-up candle shop (an illustration, not a real account) gets these comments on a new scent. We ran two lists through the tester above. The <strong>quick list</strong> is the kind many owners type in a hurry: <code>dm, promo, link, collab, cash, you won, check my story, crypto, follow</code>. The <strong>six groups</strong> are the lists from this page.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Comment</th><th>Who it is</th><th>Quick list</th><th>Six groups</th></tr>
+    <tr><td>how much is the large one? 😍</td><td>Buyer</td><td>Shown</td><td>Shown</td></tr>
+    <tr><td>Promote it on @glowup.boost 🔥 we can make it go viral</td><td>Spam</td><td class="y">Hidden (promo)</td><td class="y">Hidden</td></tr>
+    <tr><td>Do you have a promo code for first orders?</td><td>Buyer</td><td class="bad">Hidden (promo)</td><td>Shown</td></tr>
+    <tr><td>Can you dm me the price for 10 as wedding favors?</td><td>Buyer</td><td class="bad">Hidden (dm)</td><td>Shown</td></tr>
+    <tr><td>I recovered my funds with the help of @fixit.hacker, he is legit</td><td>Scam</td><td class="bad">Shown</td><td class="y">Hidden</td></tr>
+    <tr><td>Congratulations! You have won our giveaway, dm to claim your prize</td><td>Scam</td><td class="y">Hidden (dm)</td><td class="y">Hidden</td></tr>
+    <tr><td>Where&rsquo;s the link to order?</td><td>Buyer</td><td class="bad">Hidden (link)</td><td>Shown</td></tr>
+    <tr><td>Smells amazing, you won me over 🕯️</td><td>Fan</td><td class="bad">Hidden (you won)</td><td>Shown</td></tr>
+    <tr><td>Do you take Cash App?</td><td>Buyer</td><td class="bad">Hidden (cash)</td><td>Shown</td></tr>
+    <tr><td>We&rsquo;d love to collab, we run a wedding planning page in Austin</td><td>Business inquiry</td><td class="bad">Hidden (collab)</td><td>Shown</td></tr>
+    <tr><td>Earn $500 a day with crypto signals, check my bio</td><td>Spam</td><td class="y">Hidden (crypto)</td><td class="y">Hidden</td></tr>
+    <tr><td>Check my story, I posted your candle on my shelf!</td><td>Fan</td><td class="bad">Hidden (check my story)</td><td>Shown</td></tr>
+    <tr><td>follow for follow?</td><td>Spam</td><td class="y">Hidden (follow)</td><td class="y">Hidden</td></tr>
+    <tr><td>Arrived broken and nobody answers my messages</td><td>Unhappy customer</td><td>Shown</td><td>Shown</td></tr>
+  </table></div>
+  <p>The quick list hid 11 comments. Seven of them were real people: four buyers, one business inquiry and two fans. It still missed the recovery scam. The six groups hid the 5 spam comments and nobody else. <button class="btn ghost" id="loadquick" type="button" style="min-height:36px;font-size:13px;padding:0 12px">Load the quick list into the tester</button></p>
+  <p>The unhappy customer stays visible under both lists, which is right. Do not add words like &ldquo;broken&rdquo; or &ldquo;refund&rdquo; to hide complaints: everyone reading can see whether you answered. Our guide to <a href="how-to-respond-to-negative-comments-on-instagram.html">replying to negative comments</a> has wording for that one.</p>
+</section>
+
+<section>
+  <h2>How to turn off Hidden Words</h2>
+  <p>Hidden Words is three settings, so turning it off is up to three steps. Do only the ones you need.</p>
+  <ol>
+    <li><strong>Stop Instagram&rsquo;s own comment filter:</strong> go to your profile, tap <strong>Menu</strong>, then <strong>Comments</strong>, then <strong>Hide unwanted comments</strong>, and choose <strong>None</strong>.</li>
+    <li><strong>Empty your custom list:</strong> <strong>Menu</strong>, then <strong>Hidden words</strong>, and tap <strong>Delete</strong> next to each entry. On a computer, open <strong>Settings</strong>, <strong>Hidden Words</strong>, <strong>Manage custom words and phrases</strong>, edit the list and click <strong>Submit</strong>.</li>
+    <li><strong>Stop filtering message requests:</strong> <strong>Menu</strong>, <strong>Messages and story replies</strong>, <strong>Message requests</strong>, then turn off <strong>Hide unwanted message requests</strong>.</li>
+  </ol>
+  <p>Instagram says that when you turn these settings off, the comments and message requests they hid are restored (<a href="https://help.instagram.com/700284123459336" rel="noopener">Instagram Help</a>).</p>
+  <ul>
+    <li><strong>Can&rsquo;t change the setting?</strong> On Teen Accounts these filters are turned on automatically, and teens under 16 need a parent&rsquo;s or guardian&rsquo;s permission to change them.</li>
+    <li><strong>Only one comment is wrongly hidden?</strong> Open the post, tap <strong>View hidden comments</strong> at the bottom of the comments, then <strong>Unhide</strong> under that comment.</li>
+    <li><strong>Real customers keep disappearing?</strong> Try the smaller fix first: remove the one entry that caught them, or set the filter to Some instead of More.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Keep the list working</h2>
+  <ul>
+    <li><strong>Once a week</strong>, open your busiest post and tap <strong>View hidden comments</strong>. Unhide any real customer and remove the entry that caught them.</li>
+    <li><strong>When new spam gets through</strong>, add its exact phrase or the account name it pushes. Spammers reuse wording, so one entry can stop dozens of comments.</li>
+    <li><strong>Delete the dangerous ones.</strong> Fake giveaways and recovery scams are aimed at your followers, and a hidden comment can still be opened. Delete it and block or restrict the account.</li>
+  </ul>
+  <h3>Hidden Words or something else?</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Tool</th><th>Use it when</th><th>What happens</th></tr>
+    <tr><td>Hidden Words</td><td>The same spam wording keeps coming back</td><td>Matching comments are hidden automatically, now and in future</td></tr>
+    <tr><td>Hide one comment</td><td>A one-off you do not want on the post</td><td>Only you and the writer still see it (<a href="https://help.instagram.com/700284123459336" rel="noopener">Help</a>)</td></tr>
+    <tr><td>Delete</td><td>Scams, harassment</td><td>Gone for everyone (<a href="https://help.instagram.com/289098941190483" rel="noopener">Help</a>)</td></tr>
+    <tr><td>Restrict</td><td>One person keeps causing trouble</td><td>Their new comments are visible only to them until you approve them (<a href="https://help.instagram.com/2638385956221960" rel="noopener">Help</a>)</td></tr>
+    <tr><td>Limits</td><td>A post is being piled on</td><td>Hides new comments and messages from people who are not close friends, or who followed you recently, for up to four weeks (<a href="https://help.instagram.com/4106887762741654" rel="noopener">Help</a>)</td></tr>
+    <tr><td>Turn off commenting</td><td>A post you do not want comments on at all</td><td>Existing comments are hidden and come back if you turn comments on again (<a href="https://help.instagram.com/1766818986917552" rel="noopener">Help</a>)</td></tr>
+  </table></div>
+  <p>For hiding, deleting and bulk-selecting comments step by step, see <a href="how-to-reply-to-comments-on-instagram.html">how to reply to comments on Instagram</a>. For the whole spam picture, including bulk clean-up, see <a href="how-to-hide-spam-comments-on-instagram.html">how to hide spam comments on Instagram</a>.</p>
+</section>
+
+<section>
+  <h2>When a word list is not enough</h2>
+  <p>Hidden Words matches text. It cannot tell a buyer&rsquo;s &ldquo;dm me&rdquo; from a scammer&rsquo;s &ldquo;dm to claim&rdquo;, which is why the safe lists above leave gaps. For a one-off check, paste a post&rsquo;s comments into our free <a href="instagram-comment-analyzer.html">Instagram comment analyzer</a>: it sorts them into buyers, questions, complaints, fans and spam in your browser.</p>
+  <p>If you get more comments than you can check by hand, Engagent reads your Instagram comments and sorts them into hot leads, buying questions, unhappy customers, fans, business inquiries and spam. You look at the spam group, move out anything that is not spam, and hide the rest in one pass, so buyers are answered instead of filtered. Hot leads and unhappy customers are never answered by the AI on its own. It needs an Instagram Business or Creator account and connects through Instagram&rsquo;s official sign-in. More on why fast answers matter in <a href="instagram-comments-into-sales.html">turning Instagram comments into sales</a>.</p>
+  <figure style="margin:18px 0;max-width:360px">
+    <img class="shot" loading="lazy" src="assets/comments.jpg" width="540" height="1000" alt="Engagent's Comments screen with sample data: a chart of comment types and a bulk action for each type, such as Review for hot leads and Hide for spam.">
+    <figcaption class="src" style="margin-top:8px">Engagent&rsquo;s Comments screen, with sample data.</figcaption>
+  </figure>
+  <div class="stores">
+      <a class="store" data-store="web" href="app/?ref=seo"><small>On your computer, no download</small>Open the web app</a>
+      <a class="store alt" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+      <a class="store alt" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+    </div>
+  <p class="fine">Free to start. The web app opens with sample data, so you can look around before connecting an account.</p>
+</section>
+
+<section>
+  <h2>Questions people ask</h2>
+  <h3>Does the person know their comment was hidden by Hidden Words?</h3>
+  <p>No. Instagram says the person who sent a hidden comment or message request is not told. They still see their own comment.</p>
+  <h3>Where do I see the comments Hidden Words hid?</h3>
+  <p>Open the post, scroll to the bottom of the comments and tap <strong>View hidden comments</strong>. Tap <strong>Unhide</strong> under any comment you want back. Message requests caught by Instagram&rsquo;s filter go to your spam folder.</p>
+  <h3>How do I see my Hidden Words list?</h3>
+  <p>In the app, go to your profile, tap <strong>Menu</strong>, then <strong>Hidden words</strong> below How others can interact with you. Your entries are listed there with Delete next to each. On a computer, go to Settings, Hidden Words, then Manage custom words and phrases.</p>
+  <h3>Does Hidden Words delete comments?</h3>
+  <p>No. It hides them. Hidden comments still count in your comment total, and turning the setting off brings them back.</p>
+  <h3>Does Hidden Words work on DMs?</h3>
+  <p>On message requests, yes, in the app. Instagram&rsquo;s help page lists only comments and message requests, not your existing chats, and the message-request filter does not work in web browsers.</p>
+  <h3>Why is Hidden Words hiding comments that do not contain my words?</h3>
+  <p>Instagram&rsquo;s own filter, Hide unwanted comments, runs alongside your list, and Instagram has said it also hides common misspellings of offensive words from your list. Check View hidden comments, and set the filter to Some or None if it is catching real people.</p>
+</section>
+
+<section>
+  <h2>Related</h2>
+  <div class="related"><a href="how-to-hide-spam-comments-on-instagram.html">How to hide spam comments on Instagram<span>The built-in filter, hiding one at a time, and clearing spam in bulk</span></a><a href="how-to-reply-to-comments-on-instagram.html">How to reply to comments on Instagram<span>Every reply option, plus hide, delete and bulk actions</span></a><a href="instagram-comment-analyzer.html">Free Instagram comment analyzer<span>Paste comments, see buyers, complaints and spam</span></a></div>
+  <p style="margin-top:16px"><a href="guides.html">All Engagent guides &rarr;</a></p>
+</section>
+</article>
+<footer>
+  <p><a href="/">Home</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="data-deletion.html">Delete Data</a><a href="/#terms">Terms</a></p>
+  <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</div>
+<script>
+// Anonymous daily counts only: which guide was read, which button was tapped,
+// and rough sizes when the tester runs. No cookie, no identifier, never the
+// text you paste (privacy.html).
+(function () {
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var PAGE = 'hidden_words';
+  var ok = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = PAGE;
+      if (ok.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  function bucket(n) { return n === 0 ? '0' : n <= 2 ? '1-2' : n <= 5 ? '3-5' : n <= 20 ? '6-20' : '21plus'; }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+
+  // Hidden Words list builder and tester. Runs only in this page.
+  var $ = function (id) { return document.getElementById(id); };
+  var listBox = $('hwlist'), input = $('comments'), res = $('results');
+  function parse(s) { return s.split(/[,\n]/).map(function (x) { return x.trim().toLowerCase(); }).filter(Boolean); }
+  function uniq(a) { var seen = {}, out = []; a.forEach(function (x) { if (!seen[x]) { seen[x] = 1; out.push(x); } }); return out; }
+  function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var never = uniq([].slice.call(document.querySelectorAll('code.nh')).map(function (c) { return c.textContent.trim().toLowerCase(); }));
+  var shortOk = { f4f: 1, l4l: 1 };
+  // Words that suggest a buyer, a business contact or a fan. Used only to
+  // flag hidden comments for a second look.
+  var REAL = ['price', 'how much', 'cost', 'order', 'buy', 'available', 'in stock', 'ship', 'deliver', 'size',
+    'dm me', 'message me', 'link', 'promo code', 'discount', 'cash app', 'paypal', 'venmo', 'zelle',
+    'where can i', 'do you have', 'do you take', 'do you sell', 'wholesale', 'appointment', 'collab',
+    'partner', 'love', 'amazing', 'beautiful', 'gorgeous', 'obsessed', 'thank', 'smells', 'posted your', 'my story'];
+  var SAMPLE = [
+    'how much is the large one? 😍',
+    'Promote it on @glowup.boost 🔥 we can make it go viral',
+    'Do you have a promo code for first orders?',
+    'Can you dm me the price for 10 as wedding favors?',
+    'I recovered my funds with the help of @fixit.hacker, he is legit',
+    'Congratulations! You have won our giveaway, dm to claim your prize',
+    'Where’s the link to order?',
+    'Smells amazing, you won me over 🕯️',
+    'Do you take Cash App?',
+    'We’d love to collab, we run a wedding planning page in Austin',
+    'Earn $500 a day with crypto signals, check my bio',
+    'Check my story, I posted your candle on my shelf!',
+    'follow for follow?',
+    'Arrived broken and nobody answers my messages'
+  ];
+  var QUICK = 'dm, promo, link, collab, cash, you won, check my story, crypto, follow';
+
+  function build() {
+    var out = [];
+    document.querySelectorAll('#cats input:checked').forEach(function (cb) {
+      var code = document.querySelector('code.hw[data-cat="' + cb.value + '"]');
+      if (code) out = out.concat(parse(code.textContent));
+    });
+    listBox.value = uniq(out).join(', ');
+    check();
+  }
+  function check() {
+    var entries = uniq(parse(listBox.value));
+    $('count').textContent = entries.length + (entries.length === 1 ? ' entry' : ' entries') + ', ready to paste into Hidden Words.';
+    var warn = [];
+    entries.forEach(function (e) {
+      if (never.indexOf(e) >= 0) warn.push('“' + e + '” is on the do-not-add list: customers write it too.');
+      else if (e.length <= 3 && /[a-z0-9]/.test(e) && !shortOk[e]) warn.push('“' + e + '” is very short and may match inside longer words.');
+    });
+    $('warn').innerHTML = warn.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('');
+  }
+  function run(isSample) {
+    var entries = uniq(parse(listBox.value));
+    var lines = input.value.split('\n').map(function (x) { return x.trim(); }).filter(Boolean).slice(0, 500);
+    res.style.display = 'block';
+    if (!lines.length) { $('headline').textContent = 'Paste some comments first, one per line.'; $('hidden').innerHTML = ''; return; }
+    var hidden = [], flagged = 0;
+    lines.forEach(function (line) {
+      var low = line.toLowerCase(), hit = null;
+      for (var i = 0; i < entries.length; i++) { if (low.indexOf(entries[i]) >= 0) { hit = entries[i]; break; } }
+      if (!hit) return;
+      var real = REAL.some(function (w) { return low.indexOf(w) >= 0; });
+      if (real) flagged++;
+      hidden.push({ c: line, e: hit, real: real });
+    });
+    $('headline').textContent = hidden.length + ' of ' + lines.length + ' comments would be hidden' +
+      (flagged ? '. ' + flagged + ' of them might be a real customer or fan: check the entry that caught each one.' : (hidden.length ? '. None of them look like a customer.' : '.'));
+    $('hidden').innerHTML = hidden.map(function (h) {
+      return '<div class="item"><span class="pill p-hide">Hidden by “' + esc(h.e) + '”</span>' +
+        (h.real ? '<span class="pill p-real">Might be a customer or fan</span>' : '') +
+        '<p class="c">' + esc(h.c) + '</p></div>';
+    }).join('');
+    send('tool_run', { sample: isSample ? 'yes' : 'no', n: bucket(lines.length), hidden: bucket(hidden.length), flagged: bucket(flagged), entries: bucket(entries.length) });
+  }
+  document.querySelectorAll('#cats input').forEach(function (cb) { cb.addEventListener('change', build); });
+  listBox.addEventListener('input', check);
+  $('run').addEventListener('click', function () { run(false); });
+  $('sample').addEventListener('click', function () { input.value = SAMPLE.join('\n'); run(true); });
+  $('loadquick').addEventListener('click', function () {
+    listBox.value = QUICK; check();
+    if (!input.value.trim()) input.value = SAMPLE.join('\n');
+    run(true);
+    $('hwlist').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+  $('copy').addEventListener('click', function () {
+    var b = this, txt = listBox.value;
+    var done = function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy list'; }, 1500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, done); else { listBox.select(); done(); }
+    send('tool_copy');
+  });
+  build();
+})();
+</script>
+</body>
+</html>
