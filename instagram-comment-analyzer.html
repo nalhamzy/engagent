@@ -17,7 +17,10 @@
 <link rel="apple-touch-icon" href="assets/icon-192.png">
 <link rel="stylesheet" href="guide.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Instagram comment analyzer","url":"https://engagent.idealailabs.com/instagram-comment-analyzer.html","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Ideal Intelligence"}}
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "Instagram comment analyzer", "url": "https://engagent.idealailabs.com/instagram-comment-analyzer.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "datePublished": "2026-12-03", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Ideal Intelligence", "url": "https://engagent.idealailabs.com/about.html"}, "publisher": {"@type": "Organization", "@id": "https://engagent.idealailabs.com/#org", "name": "Ideal Intelligence"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this Instagram comment analyzer free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no sign-up and no paid tier. Paste up to 300 comments per run, as many runs as you like."}}, {"@type": "Question", "name": "Are my comments uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The sorting runs in your browser. The page only records an anonymous count that it was used, with rough sizes such as 6-20 comments, never the comment text or names."}}, {"@type": "Question", "name": "Can it fetch comments from Instagram for me?", "acceptedAnswer": {"@type": "Answer", "text": "No. It does not log in to Instagram or scrape anything. It reads only what you paste. To have new comments sorted automatically, connect your account in the Engagent app."}}, {"@type": "Question", "name": "Is this sentiment analysis?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. Unhappy and Fan are close to negative and positive, but the tool sorts by what you should do next: answer a buyer, answer a question, calm a complaint, thank a fan or hide spam."}}, {"@type": "Question", "name": "Which languages does it understand?", "acceptedAnswer": {"@type": "Answer", "text": "Its word rules cover English, Spanish, Portuguese, French and Arabic. Comments in other languages usually land in Other or are sorted by emojis and question marks."}}, {"@type": "Question", "name": "Why is a comment marked Other?", "acceptedAnswer": {"@type": "Answer", "text": "No rule matched, for example a short reply like ok or a friend tag. Read those yourself; most need no answer."}}]}
 </script>
 <style>
 .tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:8px 0 24px}
@@ -62,7 +65,8 @@
 <div class="page-hero">
   <p class="crumb"><a href="/">Engagent</a> / <a href="guides.html">Guides</a> / Free tools</p>
   <h1>Free Instagram comment analyzer</h1>
-  <p class="lede">Paste the comments from one of your posts. See who wants to buy, who has a question, who is unhappy and what is spam, with a reply idea for each. No sign-up, and your comments never leave your browser.</p>
+  <p class="lede">This free Instagram comment analyzer sorts the comments from one of your posts. See who wants to buy, who has a question, who is unhappy and what is spam, with a reply idea for each. No sign-up, and your comments never leave your browser.</p>
+  <p class="byline">By <a href="about.html">the Engagent team at Ideal Intelligence</a> &middot; Published <time datetime="2026-12-03">3 December 2026</time> &middot; Updated <time datetime="2026-12-11">11 December 2026</time></p>
 </div>
 </div>
 </div>
@@ -98,15 +102,67 @@
 </section>
 
 <section>
-  <h2>How it sorts your comments</h2>
+  <h2>A sample report: one post, 15 comments</h2>
+  <p>Press <strong>Try a sample</strong> above and the analyzer reads 15 made-up comments on a small shop&rsquo;s product post. This is what it returns, unedited:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Group</th><th>Count</th><th>Comments it put there</th></tr></thead>
+    <tbody>
+      <tr><td>Hot lead</td><td>4</td><td>&ldquo;dm me the price please&rdquo;, &ldquo;I want one in blue!&rdquo;, &ldquo;how do I order?&rdquo;, &ldquo;Me interesa, cu&aacute;nto cuesta?&rdquo;</td></tr>
+      <tr><td>Buying question</td><td>5</td><td>&ldquo;how much is this?&rdquo;, &ldquo;Do you ship to Canada?&rdquo;, &ldquo;Is the large size still available?&rdquo;, &ldquo;Are you open on Sunday?&rdquo;, &ldquo;&#1576;&#1603;&#1605; &#1607;&#1584;&#1575;&#1567;&rdquo; (Arabic: how much is this?)</td></tr>
+      <tr><td>Unhappy</td><td>1</td><td>&ldquo;Ordered 2 weeks ago and still waiting, no reply to my messages&rdquo;</td></tr>
+      <tr><td>Fan</td><td>3</td><td>&ldquo;Love it &#x1F60D;&#x1F60D;&rdquo;, &ldquo;Gorgeous work &#x1F44F;&rdquo;, &ldquo;beautiful colors&rdquo;</td></tr>
+      <tr><td>Spam</td><td>2</td><td>&ldquo;Promote it on @growfast_page &#x1F525;&rdquo;, &ldquo;Earn $500 a day with crypto, check my profile&rdquo;</td></tr>
+    </tbody>
+  </table></div>
+  <p>The headline reads <strong>&ldquo;9 of 15 comments could be customers, and 1 needs a careful reply.&rdquo;</strong> On a busy post those 9 are easy to miss between the emojis, and they are the ones that turn into orders.</p>
+  <h3>The order to answer them in</h3>
+  <ol>
+    <li><strong>The 4 hot leads, within the hour.</strong> Reply in public (&ldquo;Just sent you a message&rdquo;), then really send the message: price, how to order, one easy question. If you message someone privately about their comment, Instagram&rsquo;s rule is one message within 7 days of the comment, and more only after they answer (<a href="https://developers.facebook.com/documentation/instagram-platform/private-replies" rel="noopener">Meta&rsquo;s private replies rules</a>).</li>
+    <li><strong>The unhappy customer, yourself, the same day.</strong> One calm public line, then fix it in private. Our <a href="how-to-respond-to-negative-comments-on-instagram.html">guide to negative comments</a> has the wording.</li>
+    <li><strong>The 5 buying questions, in public.</strong> Everyone scrolling the post has the same question about price or shipping, so a public answer works for all of them.</li>
+    <li><strong>The 3 fans, a short thank-you</strong> when you have a minute.</li>
+    <li><strong>The 2 spam comments: no reply. Hide them.</strong> A hidden comment stays visible to the person who wrote it and to you, and disappears for everyone else (<a href="https://help.instagram.com/700284123459336" rel="noopener">Instagram Help</a>).</li>
+  </ol>
+  <p>Need the words? Every group has copy-ready replies in our <a href="instagram-comment-reply-templates.html">Instagram comment reply templates</a>, and <a href="how-to-reply-to-comments-on-instagram.html">how to reply to comments on Instagram</a> shows where each button is in the app and on a computer.</p>
+</section>
+
+<section>
+  <h2>The five groups, and how the analyzer spots them</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Group</th><th>Words it looks for</th><th>What to do</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Hot lead</strong>: ready to buy or book</td><td>&ldquo;I want one&rdquo;, &ldquo;interested&rdquo;, &ldquo;DM me&rdquo;, &ldquo;how do I order&rdquo;, &ldquo;take my money&rdquo;, &ldquo;me interesa&rdquo;, &ldquo;eu quero&rdquo;</td><td>Answer first. Move to a private message with the price and how to order.</td></tr>
+      <tr><td><strong>Buying question</strong>: price, stock, delivery, hours</td><td>&ldquo;how much&rdquo;, &ldquo;price&rdquo;, &ldquo;available&rdquo;, &ldquo;do you ship&rdquo;, sizes and colours, &ldquo;open&rdquo;, &ldquo;precio&rdquo;, &ldquo;prix&rdquo;, or any comment ending in &ldquo;?&rdquo;</td><td>Answer in public, with the real price if you can.</td></tr>
+      <tr><td><strong>Unhappy</strong>: late order, refund, bad experience</td><td>&ldquo;never arrived&rdquo;, &ldquo;still waiting&rdquo;, &ldquo;refund&rdquo;, &ldquo;scam&rdquo;, &ldquo;damaged&rdquo;, &ldquo;no reply&rdquo;, &#x1F621; &#x1F44E;</td><td>Reply yourself, never with an automatic reply. Calm public line, then private message.</td></tr>
+      <tr><td><strong>Fan</strong>: compliments</td><td>&ldquo;love&rdquo;, &ldquo;beautiful&rdquo;, &ldquo;amazing&rdquo;, &ldquo;hermoso&rdquo;, heart and fire emojis</td><td>A short thank-you. No sales pitch.</td></tr>
+      <tr><td><strong>Spam</strong>: fake promoters, crypto, followers</td><td>links, &ldquo;promote it on&rdquo;, &ldquo;check my page&rdquo;, &ldquo;crypto&rdquo;, &ldquo;brand ambassador&rdquo;, &ldquo;earn $&rdquo;</td><td>Don&rsquo;t reply. Hide it. See <a href="how-to-hide-spam-comments-on-instagram.html">how to hide spam comments on Instagram</a>.</td></tr>
+    </tbody>
+  </table></div>
+  <p>Rules are checked in this order: spam, unhappy, hot lead, buying question, fan. So &ldquo;Still waiting for my refund?&rdquo; counts as unhappy, not as a question, and a spam comment full of heart emojis still counts as spam.</p>
+</section>
+
+<section>
+  <h2>What this free analyzer can&rsquo;t do</h2>
   <ul>
-    <li><strong>Hot lead:</strong> someone ready to buy or book (&ldquo;I want one&rdquo;, &ldquo;DM me&rdquo;, &ldquo;how do I order?&rdquo;). Answer these first.</li>
-    <li><strong>Buying question:</strong> price, sizes, stock, delivery, opening hours. Answer in public so other readers see it too.</li>
-    <li><strong>Unhappy:</strong> a late order, a refund, a bad experience. Reply calmly in public, then sort it out in a private message. Never with an automatic reply.</li>
-    <li><strong>Fan:</strong> compliments and emojis. A short thank-you keeps regulars coming back.</li>
-    <li><strong>Spam:</strong> fake &ldquo;promote it on&rdquo; pages, crypto, follower offers. Don&rsquo;t reply. Hide it. See <a href="how-to-hide-spam-comments-on-instagram.html">how to hide spam comments on Instagram</a>.</li>
+    <li><strong>It misses sarcasm.</strong> &ldquo;great, broke after one day&rdquo; is sorted as a Fan because of the word &ldquo;great&rdquo;. Skim the Fan group before you thank everyone.</li>
+    <li><strong>It reads one paste at a time</strong>, up to 300 comments. It does not fetch comments from Instagram, follow new comments, or post replies.</li>
+    <li><strong>It knows nothing about your business.</strong> The reply ideas have blanks like [price] for you to fill in.</li>
   </ul>
-  <p>This page uses simple word rules in English, Spanish, Portuguese, French and Arabic, so it can miss sarcasm or unusual wording. Engagent itself uses AI that reads the whole comment, in the comment&rsquo;s own language.</p>
+  <p>Engagent, the app this page comes from, does those parts: it reads every new comment on your connected account with AI (in the comment&rsquo;s own language, so sarcasm and unusual wording are less of a problem), drafts replies from your own prices and hours, and keeps the buyers in a lead list. If you want buyers to get a message automatically when they comment a keyword, see <a href="instagram-comment-to-dm.html">comment-to-DM on Instagram</a>.</p>
+</section>
+
+<section>
+  <h2>Paste-in analyzer, scraper or AI tool?</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>This page</th><th>Comment scrapers</th><th>Influencer and sentiment tools</th></tr></thead>
+    <tbody>
+      <tr><td>Gets comments by</td><td>You paste them</td><td>Collecting them from Instagram</td><td>Reading an account&rsquo;s recent posts</td></tr>
+      <tr><td>Built for</td><td>The owner of the post: who to answer first</td><td>Exporting data to a spreadsheet</td><td>Brands judging a creator&rsquo;s audience</td></tr>
+      <tr><td>Output</td><td>5 action groups + a reply idea for each comment</td><td>Rows of raw comments</td><td>Positive / negative scores, themes</td></tr>
+      <tr><td>Sign-up</td><td>None</td><td>Usually an account and credits</td><td>Usually an account</td></tr>
+    </tbody>
+  </table></div>
+  <p>If you need a spreadsheet of every comment, a scraper is the right tool. If you are a shop or a creator who sells and want to know who to answer first, paste the comments here.</p>
 </section>
 
 <section>
@@ -116,6 +172,22 @@
     <li>Select the comments with your mouse, copy, and paste them in the box. Lines like &ldquo;Reply&rdquo;, &ldquo;See translation&rdquo; or &ldquo;2d&rdquo; are skipped.</li>
     <li>On a phone, you can type or paste a few comments yourself, one per line.</li>
   </ol>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <h3>Is this Instagram comment analyzer free?</h3>
+  <p>Yes. There is no sign-up and no paid tier. Paste up to 300 comments per run, as many runs as you like.</p>
+  <h3>Are my comments uploaded anywhere?</h3>
+  <p>No. The sorting runs in your browser. The page only records an anonymous count that it was used, with rough sizes such as 6-20 comments, never the comment text or names.</p>
+  <h3>Can it fetch comments from Instagram for me?</h3>
+  <p>No. It does not log in to Instagram or scrape anything. It reads only what you paste. To have new comments sorted automatically, connect your account in the Engagent app.</p>
+  <h3>Is this sentiment analysis?</h3>
+  <p>Partly. Unhappy and Fan are close to negative and positive, but the tool sorts by what you should do next: answer a buyer, answer a question, calm a complaint, thank a fan or hide spam.</p>
+  <h3>Which languages does it understand?</h3>
+  <p>Its word rules cover English, Spanish, Portuguese, French and Arabic. Comments in other languages usually land in Other or are sorted by emojis and question marks.</p>
+  <h3>Why is a comment marked Other?</h3>
+  <p>No rule matched, for example a short reply like ok or a friend tag. Read those yourself; most need no answer.</p>
 </section>
 
 <section>
