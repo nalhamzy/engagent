@@ -22,6 +22,32 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Instagram notify someone when you hide their comment?", "acceptedAnswer": {"@type": "Answer", "text": "No. The commenter is not told, and they still see their own comment. Other people do not see it unless you unhide it."}}, {"@type": "Question", "name": "Can I hide all comments on an Instagram post?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Turn off commenting for the post, before or after posting. Existing comments are hidden and come back if you turn commenting on again."}}, {"@type": "Question", "name": "Can I hide comments on someone else’s Instagram post?", "acceptedAnswer": {"@type": "Answer", "text": "No. You can only hide comments on your own posts. You can delete your own comment on someone else’s post."}}, {"@type": "Question", "name": "How do I unhide comments on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Open the post’s comments in the app, tap View hidden comments, then tap Unhide on the comment. Comments hidden by turning off commenting come back when you turn it on again, and comments hidden by Hidden Words come back if you turn the setting off."}}, {"@type": "Question", "name": "Can I hide comments from one person on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Add them under Block comments from, or Restrict them. Their new comments are then visible only to them, and they are not told."}}, {"@type": "Question", "name": "Can I hide comments on Instagram from a computer?", "acceptedAnswer": {"@type": "Answer", "text": "You can edit your Hidden Words list and delete comments on a computer, but hiding single comments and selecting multiple comments are done in the Instagram app."}}, {"@type": "Question", "name": "Who can see hidden comments on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Only you and the person who wrote the comment. Other people cannot see a comment you hid, the writer is not told, and you find it under View hidden comments at the bottom of the post’s comments."}}, {"@type": "Question", "name": "What does Limits do on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "It hides comments and DM requests from accounts that don’t follow you or only followed you recently, for a period you choose. It is meant for a sudden flood of unwanted comments; turn it off afterwards so new customers can reach you."}}]}
 </script>
+<style>
+.vm{margin:20px 0 14px;max-width:900px}
+.vm figcaption{margin-top:10px}
+.vm-box{background:#12142a;border:1px solid #262a4d;border-radius:16px;padding:18px}
+.vm p.vm-h{font-weight:700;color:#f4f5fb;font-size:15px;margin:0 0 12px;max-width:none}
+.vm-t{display:grid;gap:6px}
+.vm-r{display:grid;grid-template-columns:170px repeat(3,1fr);gap:6px}
+.vm-r>span{background:#191c36;border-radius:10px;padding:9px 11px;font-size:13.5px;line-height:1.35;color:#a3a8c3;display:flex;align-items:center;gap:9px}
+.vm-r>span.vm-a{background:transparent;color:#f4f5fb;font-weight:700;font-size:14.5px;padding-left:2px}
+.vm-hd>span{background:transparent;color:#f4f5fb;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:0 11px}
+.vm svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vm .ok{color:#34d399}.vm .hid{color:#8f83ff}.vm .no{color:#7c82a3}.vm .ap{color:#ffb547}.vm .gone{color:#ec5aa0}
+.vm-r>span.vm-span{grid-column:2 / span 3;font-size:13.5px;border:1px dashed #3a3f70;background:transparent}
+.vm-lg{display:flex;flex-wrap:wrap;gap:8px 16px;margin:14px 0 0;padding-top:12px;border-top:1px solid #262a4d;font-size:12.5px;color:#a3a8c3}
+.vm-lg span{display:inline-flex;align-items:center;gap:6px}
+.vm-lg svg{width:16px;height:16px}
+.vm-r.del>span:not(.vm-a){background:rgba(236,90,160,.08)}
+@media(max-width:760px){
+  .vm-hd{display:none}
+  .vm-r{grid-template-columns:1fr;gap:4px;padding:10px;border:1px solid #262a4d;border-radius:12px}
+  .vm-t{gap:10px}
+  .vm-r>span.vm-a{padding:0 0 4px}
+  .vm-r>span[data-who]::before{content:attr(data-who);flex:none;width:92px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#a3a8c3}
+  .vm-r>span.vm-span{grid-column:auto}
+}
+</style>
 </head>
 <body>
 <div class="glow">
@@ -140,6 +166,33 @@
 
 <section>
   <h2>What each person sees</h2>
+  <p>Every tool hides a comment from different people. At a glance:</p>
+  <figure class="vm" aria-labelledby="vm-t" aria-describedby="vm-d">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="vm-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="vm-off" viewBox="0 0 24 24"><path d="M9.9 5.2A10 10 0 0112 5c6.4 0 10 7 10 7a17 17 0 01-2.6 3.5M6.6 6.6A16 16 0 002 12s3.6 7 10 7a9.6 9.6 0 005.4-1.6M3 3l18 18"/></symbol>
+      <symbol id="vm-box" viewBox="0 0 24 24"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M8 13s1.6-2.5 4-2.5 4 2.5 4 2.5-1.6 2.5-4 2.5S8 13 8 13z"/></symbol>
+      <symbol id="vm-ap" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+      <symbol id="vm-nob" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1121 12z"/><path d="M5 5l14 14"/></symbol>
+      <symbol id="vm-x" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></symbol>
+    </svg>
+    <div class="vm-box">
+      <p class="vm-h" id="vm-t">Who sees a hidden comment on Instagram</p>
+      <div class="vm-t" role="table" aria-labelledby="vm-t">
+        <div class="vm-r vm-hd" role="row"><span role="columnheader">Action</span><span role="columnheader">You</span><span role="columnheader">The commenter</span><span role="columnheader">Everyone else</span></div>
+        <div class="vm-r" role="row"><span class="vm-a" role="rowheader">Hide</span><span role="cell" data-who="You"><svg class="hid" aria-hidden="true"><use href="#vm-box"/></svg>Under View hidden comments</span><span role="cell" data-who="Commenter"><svg class="ok" aria-hidden="true"><use href="#vm-eye"/></svg>Sees it as normal; not told</span><span role="cell" data-who="Everyone"><svg class="no" aria-hidden="true"><use href="#vm-off"/></svg>Nothing</span></div>
+        <div class="vm-r" role="row"><span class="vm-a" role="rowheader">Hidden Words / filter</span><span role="cell" data-who="You"><svg class="hid" aria-hidden="true"><use href="#vm-box"/></svg>Under View hidden comments</span><span role="cell" data-who="Commenter"><svg class="ok" aria-hidden="true"><use href="#vm-eye"/></svg>Sees it; not told</span><span role="cell" data-who="Everyone"><svg class="no" aria-hidden="true"><use href="#vm-off"/></svg>Not in the comments*</span></div>
+        <div class="vm-r" role="row"><span class="vm-a" role="rowheader">Restrict</span><span role="cell" data-who="You"><svg class="ap" aria-hidden="true"><use href="#vm-ap"/></svg>Their new comments, with an option to approve</span><span role="cell" data-who="Commenter"><svg class="ok" aria-hidden="true"><use href="#vm-eye"/></svg>Sees it as normal</span><span role="cell" data-who="Everyone"><svg class="no" aria-hidden="true"><use href="#vm-off"/></svg>Nothing until you approve</span></div>
+        <div class="vm-r" role="row"><span class="vm-a" role="rowheader">Block comments from</span><span role="cell" data-who="You"><svg class="ok" aria-hidden="true"><use href="#vm-eye"/></svg>Their new comments</span><span role="cell" data-who="Commenter"><svg class="ok" aria-hidden="true"><use href="#vm-eye"/></svg>Sees it as normal</span><span role="cell" data-who="Everyone"><svg class="no" aria-hidden="true"><use href="#vm-off"/></svg>Nothing for new comments; old ones stay</span></div>
+        <div class="vm-r" role="row"><span class="vm-a" role="rowheader">Turn off commenting</span><span role="cell" data-who="You"><svg class="no" aria-hidden="true"><use href="#vm-nob"/></svg>No comment box; old comments hidden</span><span role="cell" data-who="Commenter"><svg class="no" aria-hidden="true"><use href="#vm-nob"/></svg>No comment box</span><span role="cell" data-who="Everyone"><svg class="no" aria-hidden="true"><use href="#vm-off"/></svg>No comments</span></div>
+        <div class="vm-r del" role="row"><span class="vm-a" role="rowheader">Delete</span><span role="cell" data-who="You"><svg class="gone" aria-hidden="true"><use href="#vm-x"/></svg>Gone</span><span role="cell" data-who="Commenter"><svg class="gone" aria-hidden="true"><use href="#vm-x"/></svg>Gone</span><span role="cell" data-who="Everyone"><svg class="gone" aria-hidden="true"><use href="#vm-x"/></svg>Gone</span></div>
+        <div class="vm-r" role="row"><span class="vm-a" role="rowheader">Limits</span><span class="vm-span" role="cell">Comments from accounts that don&rsquo;t follow you, or only followed recently, are hidden automatically for the time you choose (up to 4 weeks). Instagram&rsquo;s help page doesn&rsquo;t spell out who can still see them.</span></div>
+      </div>
+      <p class="vm-lg" aria-hidden="true"><span><svg class="ok"><use href="#vm-eye"/></svg>Can see it</span><span><svg class="hid"><use href="#vm-box"/></svg>Only under View hidden comments</span><span><svg class="ap"><use href="#vm-ap"/></svg>Can approve</span><span><svg class="no"><use href="#vm-off"/></svg>Can&rsquo;t see it</span><span><svg class="no"><use href="#vm-nob"/></svg>No comment box</span><span><svg class="gone"><use href="#vm-x"/></svg>Deleted</span></p>
+    </div>
+    <figcaption class="src" id="vm-d">* Comments hidden by filters are out of the comments, but Instagram&rsquo;s Help Center does not say whether other viewers can open them; details below. Turning commenting back on, or unhiding, brings comments back; deleting does not. Engagent can hide or delete comments for you, but it does not restrict, block or turn off commenting.</figcaption>
+  </figure>
+  <p>The same, in words:</p>
   <div class="tablewrap"><table>
     <tr><th>Action</th><th>You</th><th>The commenter</th><th>Everyone else</th></tr>
     <tr><td>Hide</td><td>Under View hidden comments</td><td>Their comment, as normal; not told</td><td>Nothing</td></tr>
