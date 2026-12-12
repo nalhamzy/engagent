@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Engagement Calculator (Free, No Login) | Engagent</title>
+<meta name="description" content="Free Instagram engagement calculator: add your posts and get engagement rate by followers and by reach, a chart, and sourced 2026 benchmarks. No login.">
+<link rel="canonical" href="https://engagent.idealailabs.com/instagram-engagement-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Engagent">
+<meta property="og:url" content="https://engagent.idealailabs.com/instagram-engagement-calculator.html">
+<meta property="og:title" content="Instagram engagement calculator: by followers and by reach">
+<meta property="og:description" content="Add a few posts and see your engagement rate both ways, with a chart and sourced benchmarks. Free, no login, nothing leaves your browser.">
+<meta property="og:image" content="https://engagent.idealailabs.com/assets/comments.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "Instagram engagement calculator", "url": "https://engagent.idealailabs.com/instagram-engagement-calculator.html", "description": "Calculate Instagram engagement rate by followers and by reach for one or several posts, with a per-post chart. Runs in your browser; no login.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Ideal Intelligence", "url": "https://engagent.idealailabs.com/about.html"}, "publisher": {"@type": "Organization", "@id": "https://engagent.idealailabs.com/#org", "name": "Ideal Intelligence"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate Instagram engagement rate?", "acceptedAnswer": {"@type": "Answer", "text": "Add up a post's likes, comments, saves and shares, divide by your follower count and multiply by 100. That is engagement rate by followers. Divide by the post's reach instead and you get engagement rate by reach. For several posts, work out each post and take the average."}}, {"@type": "Question", "name": "Should I use engagement rate by followers or by reach?", "acceptedAnswer": {"@type": "Answer", "text": "Use both. By followers is what public benchmark studies use, so it is the one to compare with them. By reach tells you how the people who actually saw the post reacted, so it is better for comparing your own posts with each other. Reach is only in your own Instagram insights, so you can work it out only for your own account."}}, {"@type": "Question", "name": "What is a good engagement rate on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Studies differ because they count different things. Rival IQ's 2026 Social Media Industry Benchmark Report puts the all-industry median at 0.30% (all interactions divided by followers). Socialinsider's 2026 Instagram benchmarks put the 2025 average at 0.48% (likes plus comments divided by followers). The more useful test is your own: is this month higher than your last 10 posts?"}}, {"@type": "Question", "name": "Does this calculator need my Instagram login?", "acceptedAnswer": {"@type": "Answer", "text": "No. You type the numbers in yourself. The calculation runs in your browser and nothing you type is sent anywhere. The page only records an anonymous count that it was used."}}, {"@type": "Question", "name": "Where do I find saves, shares and reach for a post?", "acceptedAnswer": {"@type": "Answer", "text": "On a business or creator account, open the post in the Instagram app and tap View insights. Likes and comments are public; saves, shares and reach are only visible to the account owner."}}, {"@type": "Question", "name": "Should I count my own replies as comments?", "acceptedAnswer": {"@type": "Answer", "text": "For a fair number, no. The comment count on a post can include replies, your own among them. If you answered 10 comments, subtract those 10 so you measure your audience, not yourself."}}]}
+</script>
+<style>
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:8px 0 24px}
+.fld{display:block;min-width:0}
+.fld .lbl{display:block;font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:600}
+.inp{width:100%;min-width:0;height:44px;background:#0c0e1d;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 10px;font-size:16px;font-family:inherit}
+.inp:focus{outline:2px solid var(--primary);outline-offset:1px}
+.inp.bad{border-color:#f87171}
+.toprow{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:16px;align-items:end;margin-bottom:16px}
+.toprow .hint{padding-bottom:10px}
+.hint{font-size:13px;color:var(--muted)}
+.posts{display:grid;gap:8px}
+.phead,.post{display:grid;grid-template-columns:62px repeat(5,minmax(0,1fr)) 44px;gap:8px;align-items:end}
+.phead span{font-size:12px;font-weight:700;color:var(--muted)}
+.post .num{font-weight:700;color:var(--ink);font-size:14px;padding-bottom:12px}
+.post .fld .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rm{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--muted);font-size:20px;cursor:pointer;font-family:inherit}
+.rm:hover{color:#fff;border-color:#f87171}
+.rm:focus-visible,.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:0;font-weight:700;font-size:15px;font-family:inherit;color:#fff;background:linear-gradient(120deg,var(--primary),#a15cf0 60%,var(--pink));cursor:pointer}
+.btn.ghost{background:var(--card2);border:1px solid var(--line);color:var(--ink);font-weight:600}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.out{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+.empty{color:var(--muted);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stat{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.stat b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.stat .k{font-size:13px;color:var(--ink);font-weight:700;margin-top:4px}
+.stat .f{font-size:12px;color:var(--muted);margin-top:4px;word-break:break-word}
+.stat.main{background:linear-gradient(135deg,rgba(109,94,246,.28),rgba(236,90,160,.16));border-color:rgba(167,157,255,.45)}
+.math{font-family:Consolas,ui-monospace,monospace;font-size:13px;color:var(--muted);background:#0c0e1d;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:12px;overflow-wrap:anywhere}
+.math b{color:var(--ink)}
+.chartbox{position:relative;margin-top:18px;background:#0c0e1d;border:1px solid var(--line);border-radius:14px;padding:14px 12px 8px}
+.chartbox h3{font-size:15px;margin:0 0 6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--muted);margin-bottom:6px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#chart{display:block;width:100%;height:auto}
+#chart .bar{cursor:default}
+#chart .bar:focus{outline:none}
+#chart .bar:focus .hit,#chart .bar:hover .hit{fill:rgba(255,255,255,.06)}
+.tip{position:absolute;pointer-events:none;background:#191c36;border:1px solid #3a3f6e;border-radius:10px;padding:8px 10px;font-size:12.5px;color:var(--ink);line-height:1.45;box-shadow:0 10px 30px -10px #000;min-width:150px;display:none;z-index:5}
+.tip b{font-size:13px}
+.tip span{color:var(--muted)}
+.bench{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:14px}
+.bench h3{font-size:15px;margin:0 0 6px}
+.bench p,.bench li{font-size:14px;color:var(--muted);margin:4px 0}
+.bench ul{margin:6px 0 0 18px}
+.copyrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.bridge{margin-top:22px;background:linear-gradient(135deg,rgba(109,94,246,.16),rgba(236,90,160,.1));border:1px solid var(--line);border-radius:18px;padding:20px}
+.bridge h3{font-size:19px;margin:0 0 6px}
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:16px 0 8px;align-items:stretch}
+.stage{position:relative;padding:14px 18px 14px 26px;min-height:96px;display:flex;flex-direction:column;justify-content:center;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%,16px 50%)}
+.stage:first-child{clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%);padding-left:16px}
+.stage b{font-size:22px;line-height:1.1;color:#fff}
+.stage span{font-size:13px;color:rgba(255,255,255,.85)}
+.s1{background:#3b3580}.s2{background:#6a3a86}.s3{background:#8f3a7f}.s4{background:#b33f79}
+.stage.q b{opacity:.9}
+.illus{font-size:12px;color:var(--muted)}
+.cta-stores{margin-top:14px}
+@media(max-width:820px){
+  .toprow{grid-template-columns:1fr}
+  .toprow .hint{padding-bottom:0}
+  .phead{display:none}
+  .post{grid-template-columns:repeat(3,minmax(0,1fr));background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px;position:relative}
+  .post .num{grid-column:1/-1;padding:0 44px 0 0}
+  .post .fld .lbl{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+  .post .rm{position:absolute;top:6px;right:6px;width:36px;height:36px;font-size:18px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat b{font-size:24px}
+  .funnel{grid-template-columns:1fr;gap:6px}
+  .stage,.stage:first-child{clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),50% 100%,0 calc(100% - 12px));padding:12px 16px 22px;min-height:0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .stat b{transition:color .2s}
+  #chart rect.seg{transition:y .25s ease,height .25s ease}
+}
+</style>
+</head>
+<body>
+<div class="glow">
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="assets/icon-64.png" alt="" width="36" height="36">Engagent</a>
+  <nav><a href="/">Home</a><a href="guides.html">Guides</a><a href="instagram-comment-analyzer.html">Comment analyzer</a><a href="instagram-comment-reply-templates.html">Reply templates</a><a href="how-to-auto-reply-to-instagram-comments.html">Auto-reply</a><a href="support.html">Support</a></nav>
+</header>
+<div class="page-hero" style="padding-bottom:20px">
+  <p class="crumb"><a href="/">Engagent</a> / <a href="guides.html">Guides</a> / Free tools</p>
+  <h1>Instagram engagement calculator</h1>
+  <p class="lede">This free Instagram engagement calculator gives your engagement rate two ways: by followers and by reach. Type your follower count and the likes, comments, saves and shares of one post or several. The result updates as you type. No login, no Instagram access, and nothing you type leaves your browser.</p>
+  <p class="byline">By <a href="about.html">the Engagent team at Ideal Intelligence</a> &middot; Published <time datetime="2026-12-12">12 December 2026</time> &middot; Updated <time datetime="2026-12-12">12 December 2026</time></p>
+</div>
+</div>
+</div>
+<div class="wrap">
+<article>
+
+<section style="border-top:0;padding-top:8px">
+  <div class="tool" id="tool">
+    <div class="toprow">
+      <label class="fld" for="followers"><span class="lbl" style="font-size:14px;color:var(--ink)">Followers</span>
+        <input class="inp" id="followers" inputmode="decimal" autocomplete="off" placeholder="e.g. 4,800 or 12.5k"></label>
+      <p class="hint">Then one row per post. Reach is optional (it is in the post&rsquo;s insights). Add your last 10 posts for a fair average.</p>
+    </div>
+    <div class="posts" id="posts" aria-label="Posts">
+      <div class="phead" aria-hidden="true"><span>Post</span><span>Likes</span><span>Comments</span><span>Saves</span><span>Shares</span><span>Reach (optional)</span><span></span></div>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="add" type="button">+ Add a post</button>
+      <button class="btn ghost" id="sample" type="button">Fill in an example</button>
+      <button class="btn ghost" id="clear" type="button">Clear</button>
+    </div>
+
+    <div class="out" id="out" aria-live="polite">
+      <p class="empty" id="empty">Enter your followers and at least one post&rsquo;s numbers to see your engagement rate.</p>
+      <div id="res" hidden>
+        <div class="stats">
+          <div class="stat main"><b id="erF">0%</b><div class="k">Engagement rate by followers</div><div class="f">average per post</div></div>
+          <div class="stat"><b id="erR">&ndash;</b><div class="k">Engagement rate by reach</div><div class="f" id="erRnote">add reach to see it</div></div>
+          <div class="stat"><b id="cShare">0%</b><div class="k">Comments&rsquo; share of engagement</div><div class="f" id="cNote"></div></div>
+          <div class="stat"><b id="avgI">0</b><div class="k">Interactions per post</div><div class="f" id="avgNote"></div></div>
+        </div>
+        <div class="math" id="math"></div>
+
+        <div class="chartbox">
+          <h3 id="chartTitle">Interactions per post</h3>
+          <div class="legend" aria-hidden="true"><span><i style="background:#7c6dfa"></i>Likes</span><span><i style="background:#e8559b"></i>Comments</span><span><i style="background:#b88d14"></i>Saves</span><span><i style="background:#3d8ae0"></i>Shares</span><span><i style="background:none;border-top:2px dashed #a3a8c3;height:0;border-radius:0;width:14px"></i>Your average</span></div>
+          <svg id="chart" role="img" aria-labelledby="chartTitle chartDesc" viewBox="0 0 640 260"><desc id="chartDesc"></desc></svg>
+          <div class="tip" id="tip" role="status"></div>
+        </div>
+
+        <div class="bench" id="bench">
+          <h3>How does it compare?</h3>
+          <p>Studies count different things, so compare like with like. Your <strong>likes + comments only</strong> rate is <strong id="lcRate">0%</strong>, the number to hold against the studies below.</p>
+          <ul>
+            <li><strong>0.48%</strong> average, 2025: Socialinsider&rsquo;s <a href="https://www.socialinsider.io/blog/instagram-engagement-stats/" rel="noopener">2026 Instagram benchmarks</a> (likes + comments &divide; followers, 67.5 million posts from brand accounts with 1K&ndash;1M followers).</li>
+            <li><strong>0.30%</strong> median: Rival IQ&rsquo;s <a href="https://www.quid.com/knowledge-hub/resource-library/blog/2026-social-media-industry-benchmark-report" rel="noopener">2026 Social Media Industry Benchmark Report</a> (all public interactions &divide; followers, 150 companies in each of 18 industries).</li>
+          </ul>
+          <p id="benchSay"></p>
+          <p class="src">Both read on 12 December 2026. Neither study publishes a reach-based benchmark, so for engagement by reach, compare with your own past posts.</p>
+        </div>
+
+        <div class="copyrow">
+          <button class="btn" id="copy" type="button">Copy result</button>
+          <span class="hint" id="copied" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bridge">
+    <h3>Which of those comments are buyers?</h3>
+    <p>Likes tell you people saw the post. Comments are the engagement that can turn into a sale: &ldquo;how much?&rdquo;, &ldquo;do you ship?&rdquo;, &ldquo;I want one&rdquo;. This calculator counts comments. It cannot tell you which of them are buying questions.</p>
+    <div class="funnel" role="img" aria-label="Illustration: likes, then comments, then buying questions, then sales. Your own likes and comments are filled in; the last two steps are unknown until you read the comments.">
+      <div class="stage s1"><b id="fL">likes</b><span>Likes: they saw it</span></div>
+      <div class="stage s2"><b id="fC">comments</b><span>Comments: they spoke</span></div>
+      <div class="stage s3 q"><b>?</b><span>Buying questions</span></div>
+      <div class="stage s4 q"><b>?</b><span>Sales</span></div>
+    </div>
+    <p class="illus">Illustration, not data. The first two numbers are the totals you entered; nobody can know the last two without reading the comments.</p>
+    <p style="margin-top:10px">Paste one post&rsquo;s comments into our <a href="instagram-comment-analyzer.html">free Instagram comment analyzer</a> and it sorts them into hot leads, buying questions, complaints, fans and spam, in your browser. To have every new comment sorted for you, Engagent does it on your connected account and drafts a reply in your own voice.</p>
+    <div class="stores cta-stores">
+      <a class="store" data-store="web" href="app/"><small>On your computer, no download</small>Open the web app</a>
+      <a class="store alt" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+      <a class="store alt" data-store="android" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+    </div>
+    <p class="fine">Free to start, and you can try it with sample data first. Connecting needs an Instagram Business or Creator account and uses Instagram&rsquo;s own sign-in; Engagent never asks for your password.</p>
+  </div>
+</section>
+
+<section>
+  <h2>What is Instagram engagement rate?</h2>
+  <p>Engagement rate is the share of people who did something with a post: liked it, commented, saved it or shared it. A raw count of likes grows with your audience, so a rate lets you compare a post from an account with 800 followers to one with 80,000, and this month&rsquo;s posts to last month&rsquo;s.</p>
+  <p>It is a measure of attention, not of money. A post can have a high rate because of a giveaway and sell nothing. That is why the calculator also shows how much of the engagement is comments: a comment is a person writing to you, and it is where questions about price, sizes and delivery show up.</p>
+</section>
+
+<section>
+  <h2>The engagement rate formula, both ways</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Formula</th><th>What it tells you</th><th>Use it for</th></tr></thead>
+    <tbody>
+      <tr><td>By followers = (likes + comments + saves + shares) &divide; followers &times; 100</td><td>How much of your audience reacted</td><td>Comparing with benchmark studies and other accounts (followers are public)</td></tr>
+      <tr><td>By reach = (likes + comments + saves + shares) &divide; reach &times; 100</td><td>How the people who actually saw the post reacted</td><td>Comparing your own posts with each other (reach is private, in your insights)</td></tr>
+    </tbody>
+  </table></div>
+  <h3>A worked example</h3>
+  <p>A small candle shop has <strong>4,800 followers</strong>. One reel got 310 likes, 42 comments, 25 saves and 18 shares, and its insights show a reach of 6,200 accounts.</p>
+  <ul>
+    <li>Interactions: 310 + 42 + 25 + 18 = <strong>395</strong></li>
+    <li>By followers: 395 &divide; 4,800 &times; 100 = <strong>8.23%</strong></li>
+    <li>By reach: 395 &divide; 6,200 &times; 100 = <strong>6.37%</strong></li>
+    <li>Comments&rsquo; share: 42 &divide; 395 = <strong>10.6%</strong> of the engagement</li>
+  </ul>
+  <p>The reel reached more people than the shop has followers, so its rate by reach is lower than by followers. That is normal for posts that travel beyond your followers, and it is why the two numbers should never be mixed in one comparison. Press <strong>Fill in an example</strong> above to see this post next to three others.</p>
+  <p>For several posts, the calculator works out each post&rsquo;s rate and takes the average. By reach, it averages only the posts where you entered a reach.</p>
+</section>
+
+<section>
+  <h2>What is a good engagement rate on Instagram?</h2>
+  <p>Any single &ldquo;good&rdquo; number is a guess, because each study counts different things and studies different accounts. These are the two we could read in full on 12 December 2026:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Study</th><th>Figure</th><th>What it measured</th></tr></thead>
+    <tbody>
+      <tr><td>Rival IQ, 2026 Social Media Industry Benchmark Report (published March 2026)</td><td>0.30% median, down from 0.36% the year before</td><td>Interactions &divide; followers, per post; 150 companies picked at random from each of 18 industries. The report says Higher Education and Sports lead, Retail and Beauty sit near the bottom.</td></tr>
+      <tr><td>Socialinsider, 2026 Instagram organic benchmarks (2025 data)</td><td>0.48% average (carousels 0.55%, reels 0.52%, images 0.37%)</td><td>Likes + comments &divide; followers, per post; 67.5 million organic posts from brand accounts with 1K&ndash;1M followers</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">Sources: <a href="https://www.quid.com/knowledge-hub/resource-library/blog/2026-social-media-industry-benchmark-report" rel="noopener">Rival IQ / Quid</a>, <a href="https://www.socialinsider.io/blog/instagram-engagement-stats/" rel="noopener">Socialinsider</a>, both read 2026-12-12.</p>
+  <p>Two things to keep in mind. Both studies look at brand accounts, mostly larger than a small shop. And neither can see saves or shares (only the account owner can), so your full rate in the calculator will usually be higher than a likes-and-comments figure. Compare your likes + comments rate with them, not your full rate.</p>
+  <p>The test that matters more: <strong>enter your last 10 posts</strong>, note the average, and check next month whether it went up. The chart shows which posts beat your own average, and those are the ones to learn from.</p>
+</section>
+
+<section>
+  <h2>How to get more comments (the engagement that sells)</h2>
+  <ol>
+    <li><strong>Ask one easy question in the caption.</strong> &ldquo;Which colour should we restock?&rdquo; gets more answers than &ldquo;Thoughts?&rdquo;.</li>
+    <li><strong>Answer every real question, fast.</strong> People ask in public when they see others get answers. Our <a href="instagram-comment-reply-templates.html">Instagram comment reply templates</a> have copy-ready replies for price, stock, shipping and complaints.</li>
+    <li><strong>Answer buyers first.</strong> A &ldquo;how much?&rdquo; that waits two days is a lost sale. <a href="instagram-comments-into-sales.html">How to turn Instagram comments into sales</a> shows the order to answer in and when to move to a private message.</li>
+    <li><strong>Give people a reason to comment a word.</strong> &ldquo;Comment GUIDE and I&rsquo;ll send it to you&rdquo; works when you really send it, by hand or with <a href="instagram-comment-to-dm.html">comment-to-DM</a>.</li>
+    <li><strong>Hide the spam.</strong> Spam inflates your comment count and buries the buyers. See <a href="how-to-reply-to-comments-on-instagram.html">how to reply to comments on Instagram</a> for hiding, reel replies and bulk actions.</li>
+  </ol>
+  <p>Not sure which tool you need for any of this? Our <a href="instagram-automation-quiz.html">Instagram automation quiz</a> asks up to four questions and gives an honest pick, including &ldquo;none yet&rdquo;.</p>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <h3>How do you calculate Instagram engagement rate?</h3>
+  <p>Add up a post&rsquo;s likes, comments, saves and shares, divide by your follower count and multiply by 100. That is engagement rate by followers. Divide by the post&rsquo;s reach instead and you get engagement rate by reach. For several posts, work out each post and take the average.</p>
+  <h3>Should I use engagement rate by followers or by reach?</h3>
+  <p>Use both. By followers is what public benchmark studies use, so it is the one to compare with them. By reach tells you how the people who actually saw the post reacted, so it is better for comparing your own posts with each other. Reach is only in your own Instagram insights, so you can work it out only for your own account.</p>
+  <h3>What is a good engagement rate on Instagram?</h3>
+  <p>Studies differ because they count different things. Rival IQ&rsquo;s 2026 Social Media Industry Benchmark Report puts the all-industry median at 0.30% (all interactions divided by followers). Socialinsider&rsquo;s 2026 Instagram benchmarks put the 2025 average at 0.48% (likes plus comments divided by followers). The more useful test is your own: is this month higher than your last 10 posts?</p>
+  <h3>Does this calculator need my Instagram login?</h3>
+  <p>No. You type the numbers in yourself. The calculation runs in your browser and nothing you type is sent anywhere. The page only records an anonymous count that it was used.</p>
+  <h3>Where do I find saves, shares and reach for a post?</h3>
+  <p>On a business or creator account, open the post in the Instagram app and tap View insights. Likes and comments are public; saves, shares and reach are only visible to the account owner.</p>
+  <h3>Should I count my own replies as comments?</h3>
+  <p>For a fair number, no. The comment count on a post can include replies, your own among them. If you answered 10 comments, subtract those 10 so you measure your audience, not yourself.</p>
+</section>
+
+<section>
+  <h2>Related</h2>
+  <div class="related"><a href="instagram-comment-analyzer.html">Free Instagram comment analyzer<span>Paste comments, see the buyers, questions and spam</span></a><a href="instagram-comments-into-sales.html">How to turn Instagram comments into sales<span>Find the buyers and answer them first</span></a><a href="instagram-automation-quiz.html">Which Instagram automation do you need?<span>Up to four questions, one honest pick</span></a></div>
+  <p style="margin-top:16px"><a href="guides.html">All Engagent guides &rarr;</a></p>
+</section>
+</article>
+<footer>
+  <p><a href="/">Home</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="data-deletion.html">Delete Data</a><a href="/#terms">Terms</a></p>
+  <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</div>
+
+<script>
+(function () {
+  // ---- Anonymous daily counts (same contract as the home page). Never the
+  // numbers typed in: only coarse buckets of how many posts were entered.
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var PAGE = 'eng_calc';
+  var okRef = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = PAGE;
+      if (okRef.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  function bucket(n) { return n <= 1 ? '1' : n <= 3 ? '2-3' : n <= 9 ? '4-9' : '10plus'; }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+
+  // ---- Calculator
+  var FIELDS = [['likes', 'Likes'], ['comments', 'Comments'], ['saves', 'Saves'], ['shares', 'Shares'], ['reach', 'Reach']];
+  var COLORS = { likes: '#7c6dfa', comments: '#e8559b', saves: '#b88d14', shares: '#3d8ae0' };
+  var STACK = ['likes', 'comments', 'saves', 'shares'];
+  var postsEl = document.getElementById('posts');
+  var followersEl = document.getElementById('followers');
+  var seq = 0;
+
+  // "12,400" / "12.4k" / "1.2m" -> number; '' -> null; junk -> NaN
+  function parseNum(s) {
+    s = String(s || '').trim().toLowerCase().replace(/[\s,_']/g, '');
+    if (!s) return null;
+    var m = s.match(/^(\d+(?:\.\d+)?)([km])?$/);
+    if (!m) return NaN;
+    var n = parseFloat(m[1]) * (m[2] === 'k' ? 1e3 : m[2] === 'm' ? 1e6 : 1);
+    return Math.round(n);
+  }
+  function fmt(n) { return Math.round(n).toLocaleString('en-US'); }
+  function pct(n) { return (Math.round(n * 100) / 100).toFixed(2) + '%'; }
+
+  function addRow(vals) {
+    seq++;
+    var row = document.createElement('div');
+    row.className = 'post';
+    var html = '<span class="num"></span>';
+    FIELDS.forEach(function (f) {
+      html += '<label class="fld"><span class="lbl">' + f[1] + (f[0] === 'reach' ? ' (optional)' : '') + '</span>' +
+        '<input class="inp" data-k="' + f[0] + '" inputmode="numeric" autocomplete="off" placeholder="0"></label>';
+    });
+    html += '<button class="rm" type="button" title="Remove this post">&times;</button>';
+    row.innerHTML = html;
+    if (vals) FIELDS.forEach(function (f, i) { if (vals[i] != null) row.querySelector('[data-k="' + f[0] + '"]').value = vals[i]; });
+    postsEl.appendChild(row);
+    renumber();
+    return row;
+  }
+  function rows() { return Array.prototype.slice.call(postsEl.querySelectorAll('.post')); }
+  function renumber() {
+    var rs = rows();
+    rs.forEach(function (r, i) {
+      r.querySelector('.num').textContent = 'Post ' + (i + 1);
+      r.querySelectorAll('.inp').forEach(function (inp) {
+        inp.setAttribute('aria-label', 'Post ' + (i + 1) + ' ' + inp.getAttribute('data-k'));
+      });
+      var b = r.querySelector('.rm');
+      b.setAttribute('aria-label', 'Remove post ' + (i + 1));
+      b.disabled = rs.length === 1;
+      b.style.visibility = rs.length === 1 ? 'hidden' : 'visible';
+    });
+  }
+
+  postsEl.addEventListener('click', function (e) {
+    var b = e.target.closest('.rm');
+    if (!b) return;
+    var r = b.closest('.post');
+    var next = r.nextElementSibling || r.previousElementSibling;
+    r.remove();
+    renumber();
+    calc();
+    var focusTo = (next && next.querySelector && next.querySelector('.inp')) || document.getElementById('add');
+    focusTo.focus();
+  });
+  postsEl.addEventListener('input', calc);
+  followersEl.addEventListener('input', calc);
+  document.getElementById('add').addEventListener('click', function () {
+    var r = addRow();
+    r.querySelector('.inp').focus();
+    calc();
+  });
+  document.getElementById('clear').addEventListener('click', function () {
+    followersEl.value = '';
+    rows().forEach(function (r) { r.remove(); });
+    addRow(); addRow(); addRow();
+    calc();
+    followersEl.focus();
+  });
+  document.getElementById('sample').addEventListener('click', function () {
+    followersEl.value = '4,800';
+    rows().forEach(function (r) { r.remove(); });
+    [[310, 42, 25, 18, 6200], [182, 9, 6, 2, 2100], [240, 31, 40, 12, 3900], [126, 4, 3, 1, 1500]].forEach(function (v) { addRow(v); });
+    calc(true);
+  });
+
+  var ranOnce = false, lastState = null;
+  function calc(isSample) {
+    var followers = parseNum(followersEl.value);
+    followersEl.classList.toggle('bad', followers !== null && !(followers > 0));
+    var posts = [];
+    rows().forEach(function (r, i) {
+      var p = { i: i + 1 }, any = false, bad = false;
+      FIELDS.forEach(function (f) {
+        var inp = r.querySelector('[data-k="' + f[0] + '"]');
+        var v = parseNum(inp.value);
+        var isBad = v !== null && (isNaN(v) || v < 0);
+        inp.classList.toggle('bad', isBad);
+        if (isBad) bad = true;
+        if (v !== null && !isNaN(v)) any = true;
+        p[f[0]] = (v === null || isNaN(v)) ? 0 : v;
+      });
+      p.hasReach = p.reach > 0;
+      p.inter = p.likes + p.comments + p.saves + p.shares;
+      if (any && !bad && p.inter > 0) posts.push(p);
+    });
+    var res = document.getElementById('res'), empty = document.getElementById('empty');
+    if (!(followers > 0) || !posts.length) {
+      res.hidden = true; empty.hidden = false;
+      empty.textContent = !(followers > 0) && posts.length ? 'Now add your follower count.' :
+        (followers > 0 ? 'Now add at least one post’s likes or comments.' : 'Enter your followers and at least one post’s numbers to see your engagement rate.');
+      setFunnel(null);
+      lastState = null;
+      return;
+    }
+    res.hidden = false; empty.hidden = true;
+    var n = posts.length, sum = { likes: 0, comments: 0, saves: 0, shares: 0, inter: 0 };
+    var erFs = [], erRs = [], lcs = [];
+    posts.forEach(function (p) {
+      STACK.forEach(function (k) { sum[k] += p[k]; });
+      sum.inter += p.inter;
+      p.erF = p.inter / followers * 100;
+      p.erR = p.hasReach ? p.inter / p.reach * 100 : null;
+      erFs.push(p.erF); lcs.push((p.likes + p.comments) / followers * 100);
+      if (p.hasReach) erRs.push(p.erR);
+    });
+    function mean(a) { return a.reduce(function (x, y) { return x + y; }, 0) / a.length; }
+    var st = {
+      followers: followers, n: n, posts: posts, sum: sum,
+      erF: mean(erFs), erR: erRs.length ? mean(erRs) : null, nReach: erRs.length,
+      lc: mean(lcs), cShare: sum.inter ? sum.comments / sum.inter * 100 : 0, avgI: sum.inter / n
+    };
+    lastState = st;
+    document.getElementById('erF').textContent = pct(st.erF);
+    document.getElementById('erR').textContent = st.erR === null ? '–' : pct(st.erR);
+    document.getElementById('erRnote').textContent = st.erR === null ? 'add reach to see it' :
+      (st.nReach === n ? 'average per post' : 'from the ' + st.nReach + ' of ' + n + ' posts with reach');
+    document.getElementById('cShare').textContent = pct(st.cShare).replace('.00%', '%');
+    document.getElementById('cNote').textContent = fmt(sum.comments) + ' of ' + fmt(sum.inter) + ' interactions';
+    document.getElementById('avgI').textContent = fmt(st.avgI);
+    document.getElementById('avgNote').textContent = 'average over ' + n + (n === 1 ? ' post' : ' posts');
+    document.getElementById('lcRate').textContent = pct(st.lc);
+
+    var m = document.getElementById('math');
+    if (n === 1) {
+      var p = posts[0];
+      m.innerHTML = 'By followers: (' + fmt(p.likes) + ' + ' + fmt(p.comments) + ' + ' + fmt(p.saves) + ' + ' + fmt(p.shares) + ') ÷ ' + fmt(followers) + ' × 100 = <b>' + pct(p.erF) + '</b>' +
+        (p.hasReach ? '<br>By reach: ' + fmt(p.inter) + ' ÷ ' + fmt(p.reach) + ' × 100 = <b>' + pct(p.erR) + '</b>' : '');
+    } else {
+      m.innerHTML = 'By followers: each post’s (likes + comments + saves + shares) ÷ ' + fmt(followers) + ' × 100, averaged over ' + n + ' posts = <b>' + pct(st.erF) + '</b>' +
+        (st.erR !== null ? '<br>By reach: each post’s interactions ÷ its reach × 100, averaged over ' + st.nReach + ' posts = <b>' + pct(st.erR) + '</b>' : '');
+    }
+    var say = document.getElementById('benchSay');
+    say.textContent = 'Your likes + comments rate of ' + pct(st.lc) + ' is ' +
+      (st.lc >= 0.48 ? 'above both figures.' : st.lc >= 0.30 ? 'between the two figures.' : 'below both figures.') +
+      ' Your own trend over your last 10 posts matters more than either study.';
+    drawChart(st);
+    setFunnel(st);
+    if (!ranOnce) { ranOnce = true; setTimeout(function () { send('tool_run', { sample: isSample === true ? 'yes' : 'no', n: bucket(n) }); }, 1500); }
+  }
+
+  function setFunnel(st) {
+    document.getElementById('fL').textContent = st ? fmt(st.sum.likes) : 'likes';
+    document.getElementById('fC').textContent = st ? fmt(st.sum.comments) : 'comments';
+  }
+
+  // ---- Chart: stacked columns per post, drawn as inline SVG.
+  var svg = document.getElementById('chart'), tip = document.getElementById('tip');
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(name, attrs, text) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function niceMax(v) {
+    if (v <= 0) return 10;
+    var p = Math.pow(10, Math.floor(Math.log10(v))), f = v / p;
+    var step = f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10;
+    return step * p;
+  }
+  function drawChart(st) {
+    var cw = svg.getBoundingClientRect().width || 640;
+    var narrow = cw < 520;
+    var W = narrow ? Math.max(260, Math.round(cw)) : 640, H = narrow ? 230 : 260;
+    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    while (svg.lastChild && svg.lastChild.nodeName !== 'desc') svg.removeChild(svg.lastChild);
+    var padL = narrow ? 40 : 48, padR = 10, padT = 26, padB = 30;
+    var pw = W - padL - padR, ph = H - padT - padB;
+    var maxI = 0; st.posts.forEach(function (p) { if (p.inter > maxI) maxI = p.inter; });
+    var top = niceMax(maxI);
+    var y = function (v) { return padT + ph - v / top * ph; };
+    // grid
+    for (var g = 0; g <= 4; g++) {
+      var gv = top * g / 4, gy = y(gv);
+      svg.appendChild(el('line', { x1: padL, x2: W - padR, y1: gy, y2: gy, stroke: g === 0 ? '#3a3f6e' : '#1f2343', 'stroke-width': 1 }));
+      svg.appendChild(el('text', { x: padL - 6, y: gy + 4, 'text-anchor': 'end', 'font-size': 11, fill: '#a3a8c3' }, gv >= 1000 ? (gv / 1000).toFixed(gv % 1000 ? 1 : 0) + 'k' : fmt(gv)));
+    }
+    var n = st.posts.length, slot = pw / n, bw = Math.max(6, Math.min(56, slot * 0.62));
+    var showER = slot >= 34;
+    st.posts.forEach(function (p, i) {
+      var cx = padL + slot * i + slot / 2, x = cx - bw / 2;
+      var grp = el('g', { 'class': 'bar', tabindex: 0, role: 'img',
+        'aria-label': 'Post ' + p.i + ': ' + fmt(p.likes) + ' likes, ' + fmt(p.comments) + ' comments, ' + fmt(p.saves) + ' saves, ' + fmt(p.shares) + ' shares, ' + pct(p.erF) + ' by followers' + (p.hasReach ? ', ' + pct(p.erR) + ' by reach' : '') });
+      grp.appendChild(el('rect', { 'class': 'hit', x: padL + slot * i + 1, y: padT, width: slot - 2, height: ph, fill: 'transparent', rx: 6 }));
+      var base = 0, segs = STACK.filter(function (k) { return p[k] > 0; });
+      segs.forEach(function (k, si) {
+        var h = p[k] / top * ph, yTop = y(base + p[k]);
+        var last = si === segs.length - 1;
+        var hh = Math.max(0, h - (si > 0 ? 2 : 0)); // 2px surface gap between segments
+        if (last && hh > 4) {
+          // rounded 4px top on the last segment only
+          var r = Math.min(4, bw / 2), yb = yTop + hh;
+          grp.appendChild(el('path', { 'class': 'seg', fill: COLORS[k],
+            d: 'M' + x + ',' + yb + 'V' + (yTop + r) + 'Q' + x + ',' + yTop + ' ' + (x + r) + ',' + yTop + 'H' + (x + bw - r) + 'Q' + (x + bw) + ',' + yTop + ' ' + (x + bw) + ',' + (yTop + r) + 'V' + yb + 'Z' }));
+        } else if (hh > 0) {
+          grp.appendChild(el('rect', { 'class': 'seg', x: x, y: yTop, width: bw, height: hh, fill: COLORS[k] }));
+        }
+        base += p[k];
+      });
+      if (showER) grp.appendChild(el('text', { x: cx, y: y(p.inter) - 6, 'text-anchor': 'middle', 'font-size': 11, fill: '#f4f5fb', 'font-weight': 600 }, pct(p.erF)));
+      var lblEvery = n > 16 ? Math.ceil(n / 12) : 1;
+      if (i % lblEvery === 0 || i === n - 1) grp.appendChild(el('text', { x: cx, y: H - 10, 'text-anchor': 'middle', 'font-size': 11, fill: '#a3a8c3' }, (n <= 8 ? 'Post ' : '') + p.i));
+      grp.addEventListener('mouseenter', function (e) { showTip(p, cx / W, y(p.inter) / H); });
+      grp.addEventListener('mouseleave', hideTip);
+      grp.addEventListener('focus', function () { showTip(p, cx / W, y(p.inter) / H); });
+      grp.addEventListener('blur', hideTip);
+      svg.appendChild(grp);
+    });
+    // average line
+    if (n > 1) {
+      var ay = y(st.avgI);
+      svg.appendChild(el('line', { x1: padL, x2: W - padR, y1: ay, y2: ay, stroke: '#a3a8c3', 'stroke-width': 1.5, 'stroke-dasharray': '5 4', 'pointer-events': 'none' }));
+      svg.appendChild(el('text', { x: W - padR, y: Math.max(12, ay - 5), 'text-anchor': 'end', 'font-size': 11, fill: '#a3a8c3', 'pointer-events': 'none' }, 'avg ' + fmt(st.avgI)));
+    }
+    var best = st.posts.slice().sort(function (a, b) { return b.erF - a.erF; })[0];
+    document.getElementById('chartDesc').textContent = 'Stacked columns of likes, comments, saves and shares for ' + n + ' posts. Highest: post ' + best.i + ' at ' + pct(best.erF) + ' by followers.';
+    document.getElementById('chartTitle').textContent = n > 1 ? 'Interactions per post (labels: rate by followers)' : 'Interactions on this post';
+  }
+  function showTip(p, fx, fy) {
+    var box = svg.getBoundingClientRect(), wrap = svg.parentNode.getBoundingClientRect();
+    tip.innerHTML = '<b>Post ' + p.i + '</b><br>' +
+      '<span>Likes</span> ' + fmt(p.likes) + ' &middot; <span>Comments</span> ' + fmt(p.comments) + '<br>' +
+      '<span>Saves</span> ' + fmt(p.saves) + ' &middot; <span>Shares</span> ' + fmt(p.shares) + '<br>' +
+      '<span>By followers</span> ' + pct(p.erF) + (p.hasReach ? '<br><span>By reach</span> ' + pct(p.erR) : '');
+    tip.style.display = 'block';
+    var left = box.left - wrap.left + fx * box.width - tip.offsetWidth / 2;
+    left = Math.max(4, Math.min(left, wrap.width - tip.offsetWidth - 4));
+    var topPx = box.top - wrap.top + fy * box.height - tip.offsetHeight - 10;
+    if (topPx < 4) topPx = 4;
+    tip.style.left = left + 'px'; tip.style.top = topPx + 'px';
+  }
+  function hideTip() { tip.style.display = 'none'; }
+  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (lastState) drawChart(lastState); }, 150); });
+
+  // ---- Copy result
+  document.getElementById('copy').addEventListener('click', function () {
+    var st = lastState; if (!st) return;
+    var lines = [
+      'My Instagram engagement (' + st.n + (st.n === 1 ? ' post, ' : ' posts, ') + fmt(st.followers) + ' followers)',
+      'By followers: ' + pct(st.erF),
+      'By reach: ' + (st.erR === null ? 'not entered' : pct(st.erR) + (st.nReach < st.n ? ' (' + st.nReach + ' posts with reach)' : '')),
+      'Likes + comments only: ' + pct(st.lc),
+      'Comments: ' + pct(st.cShare) + ' of all engagement',
+      'Average per post: ' + fmt(st.sum.likes / st.n) + ' likes, ' + fmt(st.sum.comments / st.n) + ' comments, ' + fmt(st.sum.saves / st.n) + ' saves, ' + fmt(st.sum.shares / st.n) + ' shares',
+      'Calculated free at https://engagent.idealailabs.com/instagram-engagement-calculator.html'
+    ];
+    var txt = lines.join('\n'), out = document.getElementById('copied');
+    var done = function () { out.textContent = 'Copied to your clipboard.'; setTimeout(function () { out.textContent = ''; }, 2500); };
+    var fail = function () { out.textContent = 'Your browser blocked copying. Select the numbers above instead.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fail); else fail();
+    send('tool_copy');
+  });
+
+  addRow(); addRow(); addRow();
+  calc();
+})();
+</script>
+</body>
+</html>
