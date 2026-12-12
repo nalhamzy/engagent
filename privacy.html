@@ -7,6 +7,19 @@
 <meta name="description" content="How Engagent handles your data: what we read from Instagram, what we store, who processes it, and how to delete it.">
 <link rel="canonical" href="https://engagent.idealailabs.com/privacy.html">
 <link rel="stylesheet" href="style.css">
+<!-- Google Analytics 4: property "Ideal Intelligence web sites", stream "All studio web sites", ID G-LGG5NC67BR.
+     Paste once inside <head> of every page. No ads storage anywhere; in the EEA, UK and Switzerland
+     GA cookies stay off (cookieless pings only). Same consent setup as Planify's public/ga.js. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LGG5NC67BR"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var n={ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"},
+eu=["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"];
+gtag("consent","default",Object.assign({analytics_storage:"denied",region:eu},n));
+gtag("consent","default",Object.assign({analytics_storage:"granted"},n));})();
+gtag("js",new Date());
+gtag("config","G-LGG5NC67BR",{allow_google_signals:false,allow_ad_personalization_signals:false});
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -29,7 +42,8 @@
   <li><strong>Direct messages</strong> — when you grant messaging access, the text, sender ID and timestamp of Instagram direct messages sent <em>to</em> your account, plus any reply the agent drafts or sends. We only read conversations in your account's inbox; we never read messages in any account you do not connect.</li>
   <li><strong>Business Brain</strong> — the business facts you enter (location, hours, prices, FAQ, brand voice) used to ground AI replies.</li>
   <li><strong>Activity log</strong> — a record of actions taken in your account (analyzed, replied, hidden, deleted, escalated, messaged) for your own audit trail.</li>
-  <li><strong>Website counts</strong> — this website and the web app count anonymous daily totals: which page was viewed and which button was tapped, with the browser language. No cookie, no identifier, and nothing that tells us who you are.</li>
+  <li><strong>Our own website counts</strong> — this website and the web app count anonymous daily totals: which page was viewed and which button was tapped, with the browser language. No cookie, no identifier, and nothing that tells us who you are.</li>
+  <li><strong>Google Analytics (this website)</strong> — We use Google Analytics to count visits: which pages are viewed, the rough country and the type of device. We don't run ads or sell data. In the EU, UK and Switzerland it runs without analytics cookies.</li>
 </ul>
 
 <h2>How we use it</h2>
@@ -54,6 +68,7 @@
 <p>We share data only with the processors that make the service work:</p>
 <ul>
   <li><strong>Google LLC</strong> — Firebase Authentication, Firestore, Cloud Functions, Crashlytics and Analytics (data stored in the United States, region us-central1). Hosts everything above.</li>
+  <li><strong>Google LLC</strong> — Google Analytics, to count visits to this website (see above).</li>
   <li><strong>Alibaba Cloud (Qwen / DashScope International)</strong> — AI processing of comment text, direct-message text and Business Brain content.</li>
   <li><strong>Anthropic PBC</strong> — the same AI processing, used as a fallback when the primary provider is unavailable.</li>
   <li><strong>RevenueCat, Inc.</strong> — subscription and purchase status. RevenueCat receives an account identifier derived from your Instagram account ID, and no comment or message content.</li>
