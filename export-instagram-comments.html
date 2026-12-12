@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Export Instagram Comments to CSV or Excel | Engagent</title>
+<meta name="description" content="Export Instagram comments to CSV or Excel: what Instagram&#x27;s data export includes, the official API, copy-paste, exporter tools and their risks.">
+<link rel="canonical" href="https://engagent.idealailabs.com/export-instagram-comments.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Engagent">
+<meta property="og:url" content="https://engagent.idealailabs.com/export-instagram-comments.html">
+<meta property="og:title" content="How to Export Instagram Comments to CSV or Excel | Engagent">
+<meta property="og:description" content="Export Instagram comments to CSV or Excel: what Instagram&#x27;s data export includes, the official API, copy-paste, exporter tools and their risks.">
+<meta property="og:image" content="https://engagent.idealailabs.com/assets/scan_report.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide.css">
+<style>
+pre.csv{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:13px;line-height:1.6;color:var(--ink);background:#0c0e1d;border:1px solid var(--line);border-radius:12px;padding:12px 14px;overflow-x:auto;white-space:pre;margin:8px 0 20px;max-width:100%}
+code{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:14px;color:var(--ink);background:#0c0e1d;border:1px solid var(--line);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "How to export Instagram comments to CSV or Excel: every honest way", "description": "Export Instagram comments to CSV or Excel: what Instagram's data export includes, the official API, copy-paste, exporter tools and their risks.", "image": "https://engagent.idealailabs.com/assets/scan_report.jpg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "mainEntityOfPage": "https://engagent.idealailabs.com/export-instagram-comments.html", "author": {"@type": "Organization", "name": "Ideal Intelligence", "url": "https://engagent.idealailabs.com/about.html"}, "publisher": {"@type": "Organization", "@id": "https://engagent.idealailabs.com/#org", "name": "Ideal Intelligence", "logo": {"@type": "ImageObject", "url": "https://engagent.idealailabs.com/assets/icon-192.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+{"@type": "Question", "name": "Does Instagram have a button to export comments?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no export button on a post. Instagram’s Export your information tool exports your account’s information and activity, and the comments on your posts can be read through Meta’s official API by your own app or a tool you connect."}},
+{"@type": "Question", "name": "Does Instagram’s data export include comments other people left on my posts?", "acceptedAnswer": {"@type": "Answer", "text": "Instagram’s Help Center describes the export as your information and activity and does not list comments left by other people on your posts. Do not count on it for that. Request a small export first and check what is in it."}},
+{"@type": "Question", "name": "Can I export Instagram comments for free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in three ways: copy and paste for a few comments, your own app on Meta’s API if you can code, or the free tier of a tool that uses the official API. Free tiers usually cap how many comments you can export."}},
+{"@type": "Question", "name": "Can I export comments from someone else’s Instagram post?", "acceptedAnswer": {"@type": "Answer", "text": "Not through Meta’s official comments API, which reads comments on media your own professional account owns. Tools that scrape other accounts’ public posts exist, but check Instagram’s terms and the privacy rules where you live before using one."}},
+{"@type": "Question", "name": "How many comments can I export at once?", "acceptedAnswer": {"@type": "Answer", "text": "Through the API, Meta returns up to 50 comments per request, and a script or tool keeps asking for the next page until it has them all. Exporter tools set their own limits, often on their free tier."}},
+{"@type": "Question", "name": "Why do emojis look broken when I open the CSV in Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Excel sometimes opens a CSV in the wrong text encoding. Instead of double-clicking the file, use Data, From Text/CSV, and choose 65001: Unicode (UTF-8) as the file origin."}}
+]}
+</script>
+</head>
+<body>
+<div class="glow">
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="assets/icon-64.png" alt="" width="36" height="36">Engagent</a>
+  <nav><a href="/">Home</a><a href="guides.html">Guides</a><a href="manychat-alternative-instagram-comments.html">ManyChat alternative</a><a href="how-to-auto-reply-to-instagram-comments.html">Auto-reply</a><a href="how-to-hide-spam-comments-on-instagram.html">Hide spam</a><a href="support.html">Support</a></nav>
+</header>
+<div class="page-hero">
+  <p class="crumb"><a href="/">Engagent</a> / <a href="guides.html">Guides</a></p>
+  <h1>How to export Instagram comments to CSV or Excel</h1>
+  <p class="lede">Instagram has no &ldquo;export comments&rdquo; button, so people looking to export Instagram comments end up with a confusing mix of data downloads, API docs and browser extensions. Here is every honest way, what each one actually gives you, the limits, and what a useful export file looks like.</p>
+  <p class="byline">By <a href="about.html">the Engagent team at Ideal Intelligence</a> &middot; Published <time datetime="2026-12-12">12 December 2026</time> &middot; Updated <time datetime="2026-12-12">12 December 2026</time></p>
+  <div class="stores">
+      <a class="store" data-store="web" href="app/?ref=seo"><small>On your computer, no download</small>Open the web app</a>
+      <a class="store alt" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+      <a class="store alt" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+    </div>
+  <p class="fine">Needs an Instagram Business or Creator account. Connects through Instagram&rsquo;s official sign-in and never asks for your password.</p>
+</div>
+</div>
+</div>
+<div class="wrap">
+<article>
+
+<section>
+  <h2>The short answer</h2>
+  <p>To export the comments on your own Instagram posts to a CSV or Excel file, use something that reads them through <strong>Meta&rsquo;s official Instagram API</strong>: your own script, or a tool you connect with Instagram&rsquo;s sign-in. That needs a Business or Creator account. Instagram&rsquo;s <strong>Export your information</strong> tool is built around your own account activity, so do not rely on it for comments other people left on your posts. For a handful of comments, copy and paste is fine. Skip any comment downloader that asks for your Instagram password.</p>
+</section>
+
+<section>
+  <h2>Which way to download Instagram comments fits you</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Method</th><th>Best for</th><th>What you get</th><th>Main limit</th></tr>
+    <tr><td><strong>Export your information</strong> (Instagram / Accounts Center)</td><td>A copy of your own account data</td><td>Files of your information and activity</td><td>Not built for other people&rsquo;s comments on your posts; can take up to 30 days</td></tr>
+    <tr><td><strong>Instagram API</strong> (your own script)</td><td>Developers, large or repeated exports</td><td>Every field Meta offers, as JSON you convert</td><td>Needs a Meta app, permissions and code</td></tr>
+    <tr><td><strong>Copy and paste</strong></td><td>One post, a few dozen comments</td><td>Text, with clutter to clean</td><td>Slow; no IDs or exact times</td></tr>
+    <tr><td><strong>Exporter tools</strong></td><td>Non-coders who want a file now</td><td>CSV or Excel, columns vary</td><td>Free tiers are capped; some are risky (see below)</td></tr>
+    <tr><td><strong>Engagent</strong> Deep Scan</td><td>Shops and creators who want the buyers marked</td><td>A report you can download as CSV, with each comment&rsquo;s category</td><td>Your last 25 posts per scan</td></tr>
+  </table></div>
+</section>
+
+<section>
+  <h2>Method 1: Instagram&rsquo;s &ldquo;Export your information&rdquo;</h2>
+  <p class="src">Checked 2026-12-12 on Instagram&rsquo;s Help Center: <a href="https://help.instagram.com/181231772500920" rel="noopener">Review and export a copy of your Instagram information</a> and <a href="https://help.instagram.com/6947552812036899" rel="noopener">Information available to download from your Instagram profile</a>. This tool used to be called &ldquo;Download your information&rdquo;; the menu names below are Instagram&rsquo;s current English ones.</p>
+  <ol>
+    <li>In the Instagram app, tap <strong>More</strong>, then <strong>Settings</strong>.</li>
+    <li>Open the Accounts Center (Instagram&rsquo;s English help page currently calls it <strong>Meta Account</strong>), then <strong>Your information and permissions</strong>.</li>
+    <li>Tap <strong>Export your information</strong>, then <strong>Create export</strong>, and choose your Instagram profile.</li>
+    <li>Choose <strong>Export to device</strong>, then pick the information, the date range, the format and media quality, and tap <strong>Start export</strong>.</li>
+  </ol>
+  <p><strong>What you get:</strong> Instagram says the files include information and activity for the accounts you selected, and that choosing one type of information gives a smaller file. It may take up to 30 days for the link to arrive, and once it is ready you have 4 days to download it.</p>
+  <p><strong>What we could not confirm:</strong> Instagram&rsquo;s Help Center does not list whether comments other people left on your posts are included. The comments you wrote yourself are part of your activity; the conversation under your posts is not described. If those are what you need, request a small export (one information type, a short date range) and check the files before you plan around it. For a business that wants its customers&rsquo; comments in a spreadsheet, the API route below is the reliable one.</p>
+</section>
+
+<section>
+  <h2>Method 2: the Instagram API (for developers)</h2>
+  <p class="src">Checked 2026-12-12 in Meta&rsquo;s developer documentation: <a href="https://developers.facebook.com/documentation/instagram-platform/comment-moderation" rel="noopener">Comment moderation</a>, <a href="https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-media/comments" rel="noopener">IG Media comments</a> and <a href="https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-comment" rel="noopener">IG Comment</a>.</p>
+  <p>Meta&rsquo;s official API reads comments on media owned by an Instagram professional (Business or Creator) account. This is the route every legitimate exporter uses under the hood.</p>
+  <h3>What you need</h3>
+  <ul>
+    <li>A Meta developer app and an access token for the account.</li>
+    <li>With <strong>Instagram Login</strong>: the permissions <code>instagram_business_basic</code> and <code>instagram_business_manage_comments</code>.</li>
+    <li>With <strong>Facebook Login</strong> (account linked to a Facebook Page): <code>instagram_basic</code>, <code>instagram_manage_comments</code> and <code>pages_read_engagement</code>.</li>
+    <li>For your own account, Standard Access is enough. Meta requires Advanced Access only if your app serves professional accounts you do not own or manage.</li>
+  </ul>
+  <h3>How it works</h3>
+  <ol>
+    <li>List your posts to get each media ID.</li>
+    <li>For each post, request <code>GET /&lt;IG_MEDIA_ID&gt;/comments</code> with the fields you want, for example <code>fields=id,text,timestamp,username,like_count,hidden,replies{id,text,timestamp,username}</code>.</li>
+    <li>Meta returns up to <strong>50 comments per request</strong>, newest first. Follow the <code>after</code> cursor until there are no more pages.</li>
+    <li>Write each comment, and each reply, as one row in a CSV.</li>
+  </ol>
+  <h3>Fields you can export</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Field</th><th>What it is</th></tr>
+    <tr><td><code>id</code></td><td>The comment ID</td></tr>
+    <tr><td><code>text</code></td><td>The comment text</td></tr>
+    <tr><td><code>timestamp</code></td><td>When it was posted (ISO 8601)</td></tr>
+    <tr><td><code>username</code> / <code>from</code></td><td>Who wrote it (<code>from</code> also has their Instagram-scoped ID)</td></tr>
+    <tr><td><code>like_count</code></td><td>Likes on the comment</td></tr>
+    <tr><td><code>hidden</code></td><td>Whether the comment is hidden</td></tr>
+    <tr><td><code>parent_id</code> / <code>replies</code></td><td>Which comment it answers, and the replies under it</td></tr>
+    <tr><td><code>media</code></td><td>The post it belongs to</td></tr>
+  </table></div>
+  <h3>Limits Meta lists</h3>
+  <ul>
+    <li>Only top-level comments come back unless you expand <code>replies</code>.</li>
+    <li>Comments cannot be filtered by date in the request; filter after export.</li>
+    <li>Comments on age-gated media are not returned.</li>
+    <li>Comments from accounts you have restricted are not returned.</li>
+    <li>Comments on a Live can only be read while the broadcast is running.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Method 3: copy and paste</h2>
+  <ol>
+    <li>Open the post on instagram.com in a computer browser and open its comments. Load all of them first: scroll and open the replies you need.</li>
+    <li>Select the comments with your mouse, copy, and paste into a spreadsheet or a text file.</li>
+    <li>Clean up: delete lines such as &ldquo;Reply&rdquo;, &ldquo;See translation&rdquo; and relative times like &ldquo;2d&rdquo;.</li>
+  </ol>
+  <p>You get names and text, but not comment IDs or exact times. If your goal is to see who wants to buy, you can skip the spreadsheet: paste the comments into our free <a href="instagram-comment-analyzer.html">Instagram comment analyzer</a>, which sorts them into buyers, questions, complaints, fans and spam in your browser.</p>
+</section>
+
+<section>
+  <h2>Method 4: Instagram comment downloader tools</h2>
+  <p>Search for an Instagram comment downloader and you will find three kinds of tool. They are not equal.</p>
+  <div class="tablewrap"><table>
+    <tr><th>Kind</th><th>How it gets comments</th><th>What to check</th></tr>
+    <tr><td>Web apps with Instagram or Facebook sign-in</td><td>Meta&rsquo;s official API, on your own professional account</td><td>The free tier&rsquo;s cap, which columns it exports, and how to remove its access later</td></tr>
+    <tr><td>Browser extensions</td><td>Read the page while you are logged in to instagram.com</td><td>The permissions it asks for. They can break when Instagram changes its site, and may not fit Instagram&rsquo;s terms</td></tr>
+    <tr><td>Scraper services</td><td>Collect public posts, including other people&rsquo;s</td><td>Instagram&rsquo;s terms and the privacy law where you live; you are handling other people&rsquo;s data</td></tr>
+  </table></div>
+  <div class="note"><p><strong>Red flags.</strong> Do not use a tool that asks you to type your Instagram password into its own form, or one that promises commenters&rsquo; emails and phone numbers. Instagram&rsquo;s Help Center warns to be careful with browser extensions and third-party apps that ask you to log in with your social media details before you can use them (<a href="https://help.instagram.com/514187739359208" rel="noopener">Instagram Help: avoid getting scammed</a>). A tool on the official API sends you to Instagram&rsquo;s or Facebook&rsquo;s own sign-in page and never sees your password.</p></div>
+  <p>We do not recommend a specific exporter here. If you try one, start with a single post and open the file before you rely on it.</p>
+</section>
+
+<section>
+  <h2>Method 5: Engagent&rsquo;s CSV export</h2>
+  <p>Engagent is our app, so weigh this accordingly. It connects to an Instagram Business or Creator account through Instagram&rsquo;s official sign-in and never asks for your password. Its <strong>Deep Scan</strong> reads your last 25 posts and their comments in one pass and gives you a report you can download as CSV: in the app you get the comments and the leads as separate files.</p>
+  <ul>
+    <li><strong>What is different:</strong> each comment carries the category Engagent gave it (hot lead, buying question, unhappy customer, fan, business inquiry or spam), so you can filter the spreadsheet to the buyers instead of reading every row.</li>
+    <li><strong>The leads file</strong> follows the lead tracker: each lead&rsquo;s stage (new, contacted, won or lost), value and notes.</li>
+  </ul>
+  <div class="note"><p><strong>Honest limits.</strong> A Deep Scan covers your last 25 posts, not your whole history, and only accounts you connect. If you need every comment since your first post, or comments from other accounts, Engagent is the wrong tool; use the API or an exporter built for that.</p></div>
+</section>
+
+<section>
+  <h2>What a useful comments export contains</h2>
+  <p>Whatever method you use, check the file has these columns. Without the post and the time, a list of comments is hard to act on.</p>
+  <ul>
+    <li><strong>Post</strong>: its link, ID or caption, so you know what the person was looking at.</li>
+    <li><strong>Comment ID and parent ID</strong>, so replies stay attached to the comment they answer.</li>
+    <li><strong>Username</strong> and <strong>text</strong>, exactly as written, emojis included.</li>
+    <li><strong>Timestamp</strong> in a full date and time, not &ldquo;3d&rdquo;.</li>
+    <li><strong>Likes</strong> and <strong>hidden</strong>, if you are studying engagement or moderation (see <a href="how-to-hide-comments-on-instagram.html">who can see hidden comments</a>).</li>
+    <li><strong>A category or status column</strong> you add yourself (lead, question, complaint, spam, answered), which turns the file into a to-do list.</li>
+  </ul>
+  <p class="src">Sample only: invented accounts and comments, to show the shape of a good file.</p>
+  <pre class="csv">post_id,post_caption,comment_id,parent_id,username,text,timestamp,like_count,hidden,category
+SAMPLE_POST_1,Winter gift boxes,SAMPLE_C1,,sample_user_1,"How much is the large box? Need 2 by Friday",2026-12-01T18:04:00+0000,3,false,hot lead
+SAMPLE_POST_1,Winter gift boxes,SAMPLE_C2,SAMPLE_C1,your_shop,"Hi! The large is [price]. Sent you a message.",2026-12-01T18:20:00+0000,1,false,answered
+SAMPLE_POST_1,Winter gift boxes,SAMPLE_C3,,sample_user_2,do you ship to Canada?,2026-12-01T19:41:00+0000,0,false,buying question
+SAMPLE_POST_1,Winter gift boxes,SAMPLE_C4,,sample_user_3,promote it on @sample_spam,2026-12-01T20:02:00+0000,0,true,spam</pre>
+  <h3>Opening the CSV in Excel without broken emojis</h3>
+  <p>Double-clicking a CSV can make Excel guess the wrong text encoding, which turns emojis and accented letters into junk. In Excel, use <strong>Data &rarr; From Text/CSV</strong>, choose <strong>65001: Unicode (UTF-8)</strong> as the file origin, then load. Google Sheets reads UTF-8 files correctly with <strong>File &rarr; Import</strong>.</p>
+  <h3>A word on other people&rsquo;s data</h3>
+  <p>A comments export is a list of real people&rsquo;s names and words. Keep only what you need, store it somewhere private, and do not use it to message people in bulk. If you want to turn the buyers in it into sales, our <a href="instagram-lead-generation.html">Instagram lead generation guide</a> has a tracker and follow-up rules that work inside Instagram&rsquo;s own messaging rules.</p>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <h3>Does Instagram have a button to export comments?</h3>
+  <p>No. There is no export button on a post. Instagram&rsquo;s Export your information tool exports your account&rsquo;s information and activity, and the comments on your posts can be read through Meta&rsquo;s official API by your own app or a tool you connect.</p>
+  <h3>Does Instagram&rsquo;s data export include comments other people left on my posts?</h3>
+  <p>Instagram&rsquo;s Help Center describes the export as your information and activity and does not list comments left by other people on your posts. Do not count on it for that. Request a small export first and check what is in it.</p>
+  <h3>Can I export Instagram comments for free?</h3>
+  <p>Yes, in three ways: copy and paste for a few comments, your own app on Meta&rsquo;s API if you can code, or the free tier of a tool that uses the official API. Free tiers usually cap how many comments you can export.</p>
+  <h3>Can I export comments from someone else&rsquo;s Instagram post?</h3>
+  <p>Not through Meta&rsquo;s official comments API, which reads comments on media your own professional account owns. Tools that scrape other accounts&rsquo; public posts exist, but check Instagram&rsquo;s terms and the privacy rules where you live before using one.</p>
+  <h3>How many comments can I export at once?</h3>
+  <p>Through the API, Meta returns up to 50 comments per request, and a script or tool keeps asking for the next page until it has them all. Exporter tools set their own limits, often on their free tier.</p>
+  <h3>Why do emojis look broken when I open the CSV in Excel?</h3>
+  <p>Excel sometimes opens a CSV in the wrong text encoding. Instead of double-clicking the file, use Data, From Text/CSV, and choose 65001: Unicode (UTF-8) as the file origin.</p>
+</section>
+
+<section>
+  <h2>Get the buyers out of your comments</h2>
+  <p>Open the web app with sample data to see comments sorted by type and a Deep Scan report, then connect your account when you are ready.</p>
+  <div class="stores">
+      <a class="store" data-store="web" href="app/?ref=seo"><small>On your computer, no download</small>Open the web app</a>
+      <a class="store alt" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+      <a class="store alt" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+    </div>
+</section>
+<section>
+  <h2>Related</h2>
+  <div class="related"><a href="instagram-comment-analyzer.html">Free Instagram comment analyzer<span>Paste comments, see buyers, complaints and spam</span></a><a href="instagram-lead-generation.html">Instagram lead generation<span>Find, answer and track the leads in your comments</span></a><a href="how-to-hide-comments-on-instagram.html">How to hide comments on Instagram<span>Every way, and who can still see them</span></a></div>
+  <p style="margin-top:16px"><a href="guides.html">All Engagent guides &rarr;</a></p>
+</section>
+</article>
+<footer>
+  <p><a href="/">Home</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="data-deletion.html">Delete Data</a><a href="/#terms">Terms</a></p>
+  <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</div>
+<script>
+// Anonymous daily counts only: which guide was read and which button was
+// tapped. No cookie, no identifier, nothing about who you are (privacy.html).
+(function () {
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var PAGE = 'export_comments';
+  var ok = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = PAGE;
+      if (ok.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+})();
+</script>
+</body>
+</html>
