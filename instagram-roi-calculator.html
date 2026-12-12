@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram ROI Calculator: Free, Counts Your Time | Engagent</title>
+<meta name="description" content="Free Instagram ROI calculator: add your time, tools, ads and sales to get ROI, monthly profit and break-even, with the formula and a worked example.">
+<link rel="canonical" href="https://engagent.idealailabs.com/instagram-roi-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Engagent">
+<meta property="og:url" content="https://engagent.idealailabs.com/instagram-roi-calculator.html">
+<meta property="og:title" content="Instagram ROI calculator that counts your time">
+<meta property="og:description" content="Time, tools, ads and content in; ROI, profit per month and break-even out. Free, no login, nothing leaves your browser.">
+<meta property="og:image" content="https://engagent.idealailabs.com/assets/comments.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "Instagram ROI calculator", "url": "https://engagent.idealailabs.com/instagram-roi-calculator.html", "description": "Work out the return on investment of Instagram for a small business: time, tools, ads and content costs against gross profit from Instagram sales, with break-even. Runs in your browser; no login.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Ideal Intelligence", "url": "https://engagent.idealailabs.com/about.html"}, "publisher": {"@type": "Organization", "@id": "https://engagent.idealailabs.com/#org", "name": "Ideal Intelligence"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do you calculate Instagram ROI?", "acceptedAnswer": {"@type": "Answer", "text": "ROI = (gross profit from Instagram sales - what Instagram cost you) / what Instagram cost you x 100. Gross profit is your Instagram sales times your margin. The cost is your time (hours times what an hour is worth to you) plus tools, ads and content. Work it out per month."}}, {"@type": "Question", "name": "Should I count my own time in Instagram ROI?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For most small businesses time is the biggest cost of Instagram, bigger than tools or ads. An ROI that leaves it out can look several times better than it is. Use what an hour of your time is worth: what you would pay someone else to do it, or what you earn in an hour of other work."}}, {"@type": "Question", "name": "What is the difference between ROI and ROAS?", "acceptedAnswer": {"@type": "Answer", "text": "ROAS (return on ad spend) is revenue from ads divided by ad spend. It only looks at ads and uses revenue, not profit. ROI looks at everything Instagram costs you, including time, and uses profit, so it answers whether Instagram is worth it overall."}}, {"@type": "Question", "name": "How do I know which sales came from Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Use more than one way: ask new customers how they found you, give Instagram its own discount code, tag your link in bio so your website analytics can see it, and keep a list of the buyers who asked in comments or DMs and whether they bought. Each method misses some sales, so the total is an estimate."}}, {"@type": "Question", "name": "What is a good Instagram ROI?", "acceptedAnswer": {"@type": "Answer", "text": "Anything above 0% means Instagram paid back more than it cost, time included. We could not find a study that measures Instagram ROI for small businesses the same way, so we do not quote an average. Compare your own months instead: is the ROI going up?"}}, {"@type": "Question", "name": "Does this calculator need my Instagram login?", "acceptedAnswer": {"@type": "Answer", "text": "No. You type your own numbers. The calculation runs in your browser and nothing you type is sent anywhere. The page only records an anonymous count that it was used."}}]}
+</script>
+<style>
+[hidden]{display:none!important}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:8px 0 24px}
+.tool h3{font-size:16px;margin:0 0 10px}
+.grp{margin-bottom:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fld{display:block;min-width:0}
+.fld .lbl{display:block;font-size:12.5px;color:var(--muted);margin-bottom:4px;font-weight:600}
+.inp,.sel{width:100%;min-width:0;height:44px;background:#0c0e1d;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 10px;font-size:16px;font-family:inherit}
+.inp:focus,.sel:focus{outline:2px solid var(--primary);outline-offset:1px}
+.inp.bad{border-color:#f87171}
+.modes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;border:0}
+.modes label{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card2);font-size:14px;cursor:pointer;color:var(--ink)}
+.modes input{accent-color:#8f83ff}
+.hint{font-size:13px;color:var(--muted)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:0;font-weight:700;font-size:15px;font-family:inherit;color:#fff;background:linear-gradient(120deg,var(--primary),#a15cf0 60%,var(--pink));cursor:pointer}
+.btn.ghost{background:var(--card2);border:1px solid var(--line);color:var(--ink);font-weight:600}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.out{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+.empty{color:var(--muted);font-size:15px}
+.flag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#ffe1b0;border:1px solid rgba(255,181,71,.5);border-radius:999px;padding:2px 9px;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stat{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.stat b{display:block;font-size:28px;line-height:1.1;letter-spacing:-.01em;overflow-wrap:anywhere}
+.stat .k{font-size:13px;color:var(--ink);font-weight:700;margin-top:4px}
+.stat .f{font-size:12px;color:var(--muted);margin-top:4px}
+.stat.main{background:linear-gradient(135deg,rgba(109,94,246,.28),rgba(236,90,160,.16));border-color:rgba(167,157,255,.45)}
+.stat.neg b{color:#fca5a5}
+.math{font-family:Consolas,ui-monospace,monospace;font-size:13px;color:var(--muted);background:#0c0e1d;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:12px;overflow-wrap:anywhere;line-height:1.7}
+.math b{color:var(--ink)}
+.bars{margin-top:18px;background:#0c0e1d;border:1px solid var(--line);border-radius:14px;padding:14px}
+.bars h3{font-size:15px;margin:0 0 10px}
+.bar-row{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin:8px 0}
+.bar-row .bl{font-size:13px;color:var(--ink);font-weight:600}
+.track{display:flex;height:30px;border-radius:8px;overflow:hidden;background:#151833}
+.track span{display:block;height:100%;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.sens{margin-top:14px}
+.note2{font-size:14px;color:var(--muted);margin-top:12px}
+.copyrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.bridge{margin-top:22px;background:linear-gradient(135deg,rgba(109,94,246,.16),rgba(236,90,160,.1));border:1px solid var(--line);border-radius:18px;padding:20px}
+.bridge h3{font-size:19px;margin:0 0 6px}
+.cta-stores{margin-top:14px}
+@media(max-width:820px){
+  .grid3{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat b{font-size:23px}
+  .bar-row{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:420px){.grid3{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.track span{transition:width .3s ease}}
+</style>
+</head>
+<body>
+<div class="glow">
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="assets/icon-64.png" alt="" width="36" height="36">Engagent</a>
+  <nav><a href="/">Home</a><a href="guides.html">Guides</a><a href="instagram-comment-analyzer.html">Comment analyzer</a><a href="instagram-engagement-calculator.html">Engagement calculator</a><a href="support.html">Support</a></nav>
+</header>
+<div class="page-hero" style="padding-bottom:20px">
+  <p class="crumb"><a href="/">Engagent</a> / <a href="guides.html">Guides</a> / Free tools</p>
+  <h1>Instagram ROI calculator</h1>
+  <p class="lede">This free Instagram ROI calculator tells you whether Instagram pays for itself once <strong>your own time</strong> is counted, not just tools and ads. Type a month of numbers: what you spend, the hours you put in, and the sales that came from Instagram. You get ROI, profit per month and the break-even point. No login, and nothing you type leaves your browser.</p>
+  <p class="byline">By <a href="about.html">the Engagent team at Ideal Intelligence</a> &middot; Published <time datetime="2026-12-12">12 December 2026</time> &middot; Updated <time datetime="2026-12-12">12 December 2026</time></p>
+</div>
+</div>
+</div>
+<div class="wrap">
+<article>
+
+<section style="border-top:0;padding-top:8px">
+  <form class="tool" id="tool" onsubmit="return false" aria-describedby="toolnote">
+    <div class="grp">
+      <h3>1. What Instagram earned you, per month</h3>
+      <fieldset class="modes"><legend class="hint" style="margin-bottom:6px;width:100%">How do you want to count sales?</legend>
+        <label><input type="radio" name="mode" value="conv" checked> Work it out from conversations</label>
+        <label><input type="radio" name="mode" value="sales"> I know my Instagram sales</label>
+      </fieldset>
+      <div class="grid3" id="convFields">
+        <label class="fld"><span class="lbl">Buying conversations a month</span><input class="inp" id="leads" inputmode="decimal" autocomplete="off" placeholder="comments + DMs about buying"></label>
+        <label class="fld"><span class="lbl">% of them who bought</span><input class="inp" id="close" inputmode="decimal" autocomplete="off" placeholder="e.g. 25"></label>
+        <label class="fld"><span class="lbl">Average order value</span><input class="inp" id="aov" inputmode="decimal" autocomplete="off" placeholder="e.g. 40"></label>
+      </div>
+      <div class="grid3" id="salesFields" hidden>
+        <label class="fld"><span class="lbl">Sales from Instagram a month</span><input class="inp" id="sales" inputmode="decimal" autocomplete="off" placeholder="e.g. 1,200"></label>
+      </div>
+      <div class="grid3" style="margin-top:12px">
+        <label class="fld"><span class="lbl">Gross margin % (what you keep after product cost)</span><input class="inp" id="margin" inputmode="decimal" autocomplete="off" placeholder="e.g. 60"></label>
+        <label class="fld"><span class="lbl">Currency sign</span><select class="sel" id="cur"><option value="$">$</option><option value="€">€</option><option value="£">£</option><option value="">none</option></select></label>
+      </div>
+    </div>
+    <div class="grp">
+      <h3>2. What it cost you, per month</h3>
+      <div class="grid3">
+        <label class="fld"><span class="lbl">Hours a week on Instagram</span><input class="inp" id="hours" inputmode="decimal" autocomplete="off" placeholder="posting, replying, DMs"></label>
+        <label class="fld"><span class="lbl">What one hour is worth</span><input class="inp" id="rate" inputmode="decimal" autocomplete="off" placeholder="e.g. 20"></label>
+        <label class="fld"><span class="lbl">Tools and apps a month</span><input class="inp" id="tools" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+        <label class="fld"><span class="lbl">Ads and boosts a month</span><input class="inp" id="ads" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+        <label class="fld"><span class="lbl">Content a month (photos, freelancers)</span><input class="inp" id="content" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      </div>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="sample" type="button">Fill in an example</button>
+      <button class="btn ghost" id="clear" type="button">Clear</button>
+    </div>
+
+    <div class="out" id="out" aria-live="polite">
+      <p class="empty" id="empty">Fill in what Instagram earned and at least one cost to see your ROI.</p>
+      <div id="res" hidden>
+        <span class="flag" id="exflag" hidden>Example numbers, not data</span>
+        <div class="stats">
+          <div class="stat main" id="roiBox"><b id="roi">0%</b><div class="k">ROI per month</div><div class="f">time included</div></div>
+          <div class="stat" id="netBox"><b id="net">0</b><div class="k">Net return a month</div><div class="f">gross profit minus all costs</div></div>
+          <div class="stat"><b id="gp">0</b><div class="k">Gross profit from Instagram</div><div class="f" id="gpNote"></div></div>
+          <div class="stat"><b id="cost">0</b><div class="k">What Instagram cost you</div><div class="f" id="costNote"></div></div>
+        </div>
+        <div class="math" id="math"></div>
+
+        <div class="bars" role="img" aria-labelledby="barsT" aria-describedby="barsD">
+          <h3 id="barsT">Cost against gross profit, per month</h3>
+          <div class="bar-row"><span class="bl">What it cost you</span><div class="track" id="costTrack"></div></div>
+          <div class="bar-row"><span class="bl">What it earned you</span><div class="track" id="gpTrack"></div></div>
+          <div class="legend" aria-hidden="true"><span><i style="background:#7c6dfa"></i>Your time</span><span><i style="background:#3d8ae0"></i>Tools</span><span><i style="background:#e8559b"></i>Ads</span><span><i style="background:#b88d14"></i>Content</span><span><i style="background:#34d399"></i>Gross profit</span></div>
+          <p class="hint" id="barsD" style="margin-top:6px"></p>
+        </div>
+
+        <p class="note2" id="noTime"></p>
+        <p class="note2" id="breakEven"></p>
+        <p class="note2" id="marginNote"></p>
+
+        <div class="sens" id="sensBox">
+          <h3 style="font-size:15px;margin:14px 0 6px">What if more of those conversations bought?</h3>
+          <div class="tablewrap"><table>
+            <thead><tr><th>% who bought</th><th>Sales a month</th><th>Gross profit</th><th>ROI</th></tr></thead>
+            <tbody id="sensBody"></tbody>
+          </table></div>
+          <p class="hint">Your own numbers with only the &ldquo;% who bought&rdquo; changed. Nothing here is a prediction.</p>
+        </div>
+
+        <div class="copyrow">
+          <button class="btn" id="copy" type="button">Copy result</button>
+          <span class="hint" id="copied" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <p class="hint" id="toolnote" style="margin-top:14px">Uses only the numbers you type. Months are counted as 52 &divide; 12 = 4.33 weeks. Nothing is sent anywhere; the page only records an anonymous count that the calculator was used.</p>
+  </form>
+
+  <div class="bridge">
+    <h3>The number that moves ROI most is usually &ldquo;% who bought&rdquo;</h3>
+    <p>Look at the table above: cutting a tool saves a few dollars, while a few more buyers who get an answer in time can change the whole result. Most of that comes down to finding the buying questions in your comments and DMs and answering them first. A calculator cannot see which of your comments those are.</p>
+    <p style="margin-top:10px">Paste one post&rsquo;s comments into our <a href="instagram-comment-analyzer.html">free comment analyzer</a> to see the buyers and buying questions, in your browser. To have it done on every new comment, Engagent sorts your connected account&rsquo;s comments (hot leads, buying questions, unhappy customers, fans, business inquiries, spam), drafts replies in your voice, and keeps a lead tracker (new, contacted, won, lost), which gives you the &ldquo;% who bought&rdquo; for next month&rsquo;s calculation.</p>
+    <div class="stores cta-stores">
+      <a class="store" data-store="web" href="app/"><small>On your computer, no download</small>Open the web app</a>
+      <a class="store alt" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+      <a class="store alt" data-store="android" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+    </div>
+    <p class="fine">Free to start, and you can try it with sample data first. Connecting needs an Instagram Business or Creator account and uses Instagram&rsquo;s own sign-in; Engagent never asks for your password.</p>
+  </div>
+</section>
+
+<section>
+  <h2>The Instagram ROI formula</h2>
+  <p>ROI (return on investment) asks one question: for every dollar Instagram cost you, how much came back? Per month:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Part</th><th>Formula</th></tr></thead>
+    <tbody>
+      <tr><td>Sales from Instagram</td><td>Buying conversations &times; % who bought &times; average order value (or your counted sales)</td></tr>
+      <tr><td>Gross profit</td><td>Sales &times; gross margin %</td></tr>
+      <tr><td>Cost of your time</td><td>Hours a week &times; 52 &divide; 12 &times; what one hour is worth</td></tr>
+      <tr><td>Total cost</td><td>Time + tools + ads + content</td></tr>
+      <tr><td><strong>ROI</strong></td><td>(Gross profit &minus; total cost) &divide; total cost &times; 100</td></tr>
+    </tbody>
+  </table></div>
+  <p>Two choices make this different from most Instagram ROI calculators. It uses <strong>gross profit, not revenue</strong>, because a $40 sale of something that cost you $16 to make returns $24, not $40. And it <strong>counts your time</strong>, because for a small business the hours are usually the biggest cost of Instagram.</p>
+</section>
+
+<section>
+  <h2>A worked example</h2>
+  <p>A small candle shop, one month. These are made-up numbers for illustration (press <strong>Fill in an example</strong> above to load them):</p>
+  <ul>
+    <li>80 comments and DMs asked about buying; 35% of them bought: <strong>28 sales</strong></li>
+    <li>Average order $42: <strong>$1,176</strong> in sales. Margin 60%: <strong>$705.60</strong> gross profit</li>
+    <li>5 hours a week &times; 4.33 weeks &times; $18 an hour = <strong>$390</strong> of time</li>
+    <li>Tools $15, boosted posts $120, content $0: total cost <strong>$525</strong></li>
+    <li>ROI = ($705.60 &minus; $525) &divide; $525 &times; 100 = <strong>34.4%</strong>, a net return of $180.60</li>
+  </ul>
+  <p>Now leave the time out, as many calculators do: the cost drops to $135 and the ROI jumps to <strong>423%</strong>. Same shop, same month. The second number is why owners keep posting long after Instagram has stopped paying them for their evenings.</p>
+  <p>The table under the result shows the other lesson. At 17.5% instead of 35% buying, this shop&rsquo;s ROI is &minus;32.8%; at 52.5% it is 101.6%. The hours and the tools did not change. What changed is how many of the people who asked ended up buying.</p>
+</section>
+
+<section>
+  <h2>What to count as a cost</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Cost</th><th>Include</th><th>Easy to forget</th></tr></thead>
+    <tbody>
+      <tr><td>Your time</td><td>Planning, shooting, editing, posting, replying to comments and DMs</td><td>The evening hour answering DMs from bed. Track one normal week and multiply.</td></tr>
+      <tr><td>What an hour is worth</td><td>What you would pay someone to do it, or what you earn in an hour of other work</td><td>If a staff member does it, use their hourly cost, not yours.</td></tr>
+      <tr><td>Tools</td><td>Scheduling, design, link-in-bio, automation and inbox apps</td><td>Yearly plans: divide by 12.</td></tr>
+      <tr><td>Ads</td><td>Boosted posts and Instagram ads</td><td>Discounts given with an Instagram-only code are a cost too.</td></tr>
+      <tr><td>Content</td><td>Photographers, freelancers, props, samples sent to creators</td><td>Product you give away in giveaways.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>How to know which sales came from Instagram</h2>
+  <p>This is the hard part, and no single method catches everything. Use two or three, and treat the total as an estimate.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Method</th><th>What it catches</th><th>What it misses</th></tr></thead>
+    <tbody>
+      <tr><td>Ask &ldquo;How did you find us?&rdquo;</td><td>New customers, in shop or at checkout</td><td>People who don&rsquo;t remember, or saw you in several places</td></tr>
+      <tr><td>An Instagram-only discount code</td><td>Buyers who used it</td><td>Buyers who didn&rsquo;t bother with the code</td></tr>
+      <tr><td>A tagged link in bio (UTM tags) read in your website analytics</td><td>Visits and orders that came through that link</td><td>Orders made later, on another device, or by phone</td></tr>
+      <tr><td>A list of buyers from comments and DMs (new &rarr; contacted &rarr; won / lost)</td><td>Every person who asked you on Instagram, and whether they bought</td><td>People who bought without ever writing to you</td></tr>
+    </tbody>
+  </table></div>
+  <p>The last one is the method that also gives you &ldquo;buying conversations&rdquo; and &ldquo;% who bought&rdquo; for the calculator. Our <a href="instagram-lead-generation.html">Instagram lead generation guide</a> has a free lead tracking template with those columns.</p>
+</section>
+
+<section>
+  <h2>ROI, ROAS and engagement rate: which number answers what</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Number</th><th>Formula</th><th>It answers</th></tr></thead>
+    <tbody>
+      <tr><td>ROI</td><td>(Gross profit &minus; all costs) &divide; all costs</td><td>Is Instagram worth it overall, my time included?</td></tr>
+      <tr><td>ROAS</td><td>Revenue from ads &divide; ad spend</td><td>Do my ads bring back more than they cost? (Revenue, not profit; ignores time.)</td></tr>
+      <tr><td>Engagement rate</td><td>Interactions &divide; followers or reach</td><td>Do people react to my posts? (Attention, not money.) Try our <a href="instagram-engagement-calculator.html">engagement calculator</a>.</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Is there an average Instagram ROI to compare with?</strong> We looked and found no study that measures Instagram ROI for small businesses with the same formula, so we don&rsquo;t quote one. The useful comparison is with yourself: run the calculator for last month and again next month.</p>
+</section>
+
+<section>
+  <h2>Five ways to raise your Instagram ROI</h2>
+  <ol>
+    <li><strong>Answer buying questions first, and fast.</strong> &ldquo;How much?&rdquo; that waits two days is a lost sale. Check your own speed with the <a href="instagram-response-time.html">Instagram response time checker</a>.</li>
+    <li><strong>Put the answer in public.</strong> One public price reply answers everyone who wondered and didn&rsquo;t ask. See <a href="instagram-price-comment-replies.html">how to reply to &ldquo;price?&rdquo; comments</a>.</li>
+    <li><strong>Cut the hours, not the answers.</strong> Saved replies and <a href="instagram-comment-reply-templates.html">reply templates</a> take minutes off each reply.</li>
+    <li><strong>Have a plan for the DM.</strong> A short <a href="instagram-dm-sales-script.html">DM sales script</a> turns more &ldquo;interested!&rdquo; messages into orders.</li>
+    <li><strong>Drop the tool you don&rsquo;t open.</strong> Then rerun the numbers.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <h3>How do you calculate Instagram ROI?</h3>
+  <p>ROI = (gross profit from Instagram sales &minus; what Instagram cost you) &divide; what Instagram cost you &times; 100. Gross profit is your Instagram sales times your margin. The cost is your time (hours times what an hour is worth to you) plus tools, ads and content. Work it out per month.</p>
+  <h3>Should I count my own time in Instagram ROI?</h3>
+  <p>Yes. For most small businesses time is the biggest cost of Instagram, bigger than tools or ads. An ROI that leaves it out can look several times better than it is. Use what an hour of your time is worth: what you would pay someone else to do it, or what you earn in an hour of other work.</p>
+  <h3>What is the difference between ROI and ROAS?</h3>
+  <p>ROAS (return on ad spend) is revenue from ads divided by ad spend. It only looks at ads and uses revenue, not profit. ROI looks at everything Instagram costs you, including time, and uses profit, so it answers whether Instagram is worth it overall.</p>
+  <h3>How do I know which sales came from Instagram?</h3>
+  <p>Use more than one way: ask new customers how they found you, give Instagram its own discount code, tag your link in bio so your website analytics can see it, and keep a list of the buyers who asked in comments or DMs and whether they bought. Each method misses some sales, so the total is an estimate.</p>
+  <h3>What is a good Instagram ROI?</h3>
+  <p>Anything above 0% means Instagram paid back more than it cost, time included. We could not find a study that measures Instagram ROI for small businesses the same way, so we do not quote an average. Compare your own months instead: is the ROI going up?</p>
+  <h3>Does this calculator need my Instagram login?</h3>
+  <p>No. You type your own numbers. The calculation runs in your browser and nothing you type is sent anywhere. The page only records an anonymous count that it was used.</p>
+</section>
+
+<section>
+  <h2>Related</h2>
+  <div class="related"><a href="instagram-engagement-calculator.html">Instagram engagement calculator<span>Engagement rate by followers and by reach</span></a><a href="instagram-response-time.html">Instagram response time checker<span>How fast do you really answer?</span></a><a href="instagram-lead-generation.html">Instagram lead generation<span>Find, answer and track the buyers</span></a></div>
+  <p style="margin-top:16px"><a href="guides.html">All Engagent guides &rarr;</a></p>
+</section>
+</article>
+<footer>
+  <p><a href="/">Home</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="data-deletion.html">Delete Data</a><a href="/#terms">Terms</a></p>
+  <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</div>
+
+<script>
+(function () {
+  // ---- Anonymous daily counts (same contract as the home page). Never the
+  // numbers typed in.
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var PAGE = 'roi_calc';
+  var okRef = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = PAGE;
+      if (okRef.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+
+  // ---- Pure maths (kept separate so it can be checked on its own)
+  var WEEKS = 52 / 12;
+  function roiModel(v) {
+    // v: {mode, leads, close, aov, sales, margin, hours, rate, tools, ads, content}
+    var m = v.margin == null ? 100 : v.margin;
+    var nSales = v.mode === 'conv' ? v.leads * v.close / 100 : null;
+    var revenue = v.mode === 'conv' ? nSales * v.aov : v.sales;
+    var gp = revenue * m / 100;
+    var time = (v.hours || 0) * WEEKS * (v.rate || 0);
+    var other = (v.tools || 0) + (v.ads || 0) + (v.content || 0);
+    var cost = time + other;
+    var r = { nSales: nSales, revenue: revenue, gp: gp, time: time, cost: cost, other: other, margin: m,
+      net: gp - cost, roi: cost > 0 ? (gp - cost) / cost * 100 : null,
+      roiNoTime: other > 0 ? (gp - other) / other * 100 : null,
+      beRevenue: m > 0 ? cost / (m / 100) : null };
+    if (v.mode === 'conv' && v.aov > 0 && m > 0) {
+      r.beSales = Math.ceil(cost / (v.aov * m / 100) - 1e-9);
+      r.beLeads = v.close > 0 ? Math.ceil(r.beSales / (v.close / 100) - 1e-9) : null;
+    }
+    return r;
+  }
+  window.__roiModel = roiModel;
+
+  // ---- UI
+  var $ = function (id) { return document.getElementById(id); };
+  var IDS = ['leads', 'close', 'aov', 'sales', 'margin', 'hours', 'rate', 'tools', 'ads', 'content'];
+  function parseNum(s) {
+    s = String(s || '').trim().toLowerCase().replace(/[\s,_'$€£%]/g, '');
+    if (!s) return null;
+    var m = s.match(/^(\d+(?:\.\d+)?)([km])?$/);
+    if (!m) return NaN;
+    return parseFloat(m[1]) * (m[2] === 'k' ? 1e3 : m[2] === 'm' ? 1e6 : 1);
+  }
+  function mode() { return document.querySelector('input[name="mode"]:checked').value; }
+  function money(n) {
+    var c = $('cur').value, neg = n < 0, a = Math.abs(n);
+    var s = a >= 100 ? Math.round(a).toLocaleString('en-US') : a.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return (neg ? '−' : '') + c + s;
+  }
+  function pct(n) { return (n < 0 ? '−' : '') + Math.abs(Math.round(n * 10) / 10).toFixed(1) + '%'; }
+  function one(n) { return (Math.round(n * 10) / 10).toLocaleString('en-US'); }
+
+  var exampleOn = false, ranOnce = false, last = null;
+  function read() {
+    var v = { mode: mode() }, bad = false;
+    IDS.forEach(function (id) {
+      var x = parseNum($(id).value), isBad = x !== null && (isNaN(x) || x < 0 || ((id === 'close' || id === 'margin') && x > 100));
+      $(id).classList.toggle('bad', isBad);
+      if (isBad) bad = true;
+      v[id] = (x === null || isNaN(x)) ? null : x;
+    });
+    v.bad = bad;
+    return v;
+  }
+  function setMode() {
+    var conv = mode() === 'conv';
+    $('convFields').hidden = !conv; $('salesFields').hidden = conv;
+    calc();
+  }
+  document.querySelectorAll('input[name="mode"]').forEach(function (r) { r.addEventListener('change', setMode); });
+  $('tool').addEventListener('input', function (e) { if (e.target.name !== 'mode') { exampleOn = false; calc(); } });
+  $('cur').addEventListener('change', calc);
+
+  function calc() {
+    var v = read();
+    var haveRev = v.mode === 'conv' ? (v.leads != null && v.close != null && v.aov != null) : v.sales != null;
+    var anyCost = (v.hours > 0 && v.rate > 0) || v.tools > 0 || v.ads > 0 || v.content > 0;
+    if (v.bad || !haveRev || !anyCost) {
+      $('res').hidden = true; $('empty').hidden = false;
+      $('empty').textContent = v.bad ? 'One of the numbers looks wrong (percentages go up to 100).' :
+        !haveRev ? (v.mode === 'conv' ? 'Fill in buying conversations, % who bought and average order value.' : 'Fill in your sales from Instagram.') :
+        'Now add at least one cost: hours and what an hour is worth, tools, ads or content.';
+      last = null; return;
+    }
+    var r = roiModel(v); last = { v: v, r: r };
+    $('res').hidden = false; $('empty').hidden = true;
+    $('exflag').hidden = !exampleOn;
+    $('roi').textContent = pct(r.roi);
+    $('roiBox').classList.toggle('neg', r.roi < 0);
+    $('net').textContent = money(r.net);
+    $('netBox').classList.toggle('neg', r.net < 0);
+    $('gp').textContent = money(r.gp);
+    $('gpNote').textContent = 'from ' + money(r.revenue) + ' in sales' + (v.mode === 'conv' ? ' (' + one(r.nSales) + ' orders)' : '');
+    $('cost').textContent = money(r.cost);
+    $('costNote').textContent = r.cost > 0 ? 'your time is ' + Math.round(r.time / r.cost * 100) + '% of it' : '';
+    var lines = [];
+    if (v.mode === 'conv') lines.push('Sales: ' + one(v.leads) + ' × ' + one(v.close) + '% × ' + money(v.aov) + ' = <b>' + money(r.revenue) + '</b>');
+    lines.push('Gross profit: ' + money(r.revenue) + ' × ' + one(r.margin) + '% = <b>' + money(r.gp) + '</b>');
+    lines.push('Time: ' + one(v.hours || 0) + ' h × 4.33 weeks × ' + money(v.rate || 0) + ' = <b>' + money(r.time) + '</b>; + tools ' + money(v.tools || 0) + ' + ads ' + money(v.ads || 0) + ' + content ' + money(v.content || 0) + ' = <b>' + money(r.cost) + '</b>');
+    lines.push('ROI: (' + money(r.gp) + ' − ' + money(r.cost) + ') ÷ ' + money(r.cost) + ' × 100 = <b>' + pct(r.roi) + '</b>');
+    $('math').innerHTML = lines.join('<br>');
+    // bars
+    var maxV = Math.max(r.cost, r.gp, 1);
+    var segs = [['#7c6dfa', r.time, 'time'], ['#3d8ae0', v.tools || 0, 'tools'], ['#e8559b', v.ads || 0, 'ads'], ['#b88d14', v.content || 0, 'content']];
+    $('costTrack').innerHTML = segs.map(function (s) { return s[1] > 0 ? '<span style="background:' + s[0] + ';width:' + (s[1] / maxV * 100).toFixed(2) + '%"></span>' : ''; }).join('');
+    $('gpTrack').innerHTML = r.gp > 0 ? '<span style="background:#34d399;width:' + (r.gp / maxV * 100).toFixed(2) + '%"></span>' : '';
+    $('barsD').textContent = 'Cost ' + money(r.cost) + ' (time ' + money(r.time) + ', tools ' + money(v.tools || 0) + ', ads ' + money(v.ads || 0) + ', content ' + money(v.content || 0) + ') against gross profit ' + money(r.gp) + '.';
+    $('noTime').innerHTML = r.time > 0 && r.roiNoTime !== null ? 'Without your time the ROI would look like <strong>' + pct(r.roiNoTime) + '</strong>. That is the number calculators that ignore time would show you.' :
+      (r.time > 0 ? 'All of your cost is your own time.' : 'You did not enter any time. If you or a staff member spend hours on Instagram, add them: time is usually the biggest cost.');
+    if (r.beRevenue !== null) {
+      var be = 'To break even you need <strong>' + money(r.beRevenue) + '</strong> in Instagram sales a month';
+      if (r.beSales != null) be += ' (' + r.beSales + ' orders' + (r.beLeads != null ? ', or about ' + r.beLeads + ' buying conversations at your ' + one(v.close) + '%' : '') + ')';
+      $('breakEven').innerHTML = be + '.';
+    } else $('breakEven').textContent = '';
+    $('marginNote').textContent = v.margin == null ? 'No margin entered, so this uses 100% (every sale counted as profit). That makes ROI look better than it is; add your margin for a true figure.' : '';
+    // sensitivity
+    var sb = $('sensBox');
+    if (v.mode === 'conv' && v.close > 0) {
+      sb.hidden = false;
+      var rows = [v.close / 2, v.close, Math.min(100, v.close * 1.5)];
+      $('sensBody').innerHTML = rows.map(function (c, i) {
+        var rr = roiModel({ mode: 'conv', leads: v.leads, close: c, aov: v.aov, margin: v.margin, hours: v.hours, rate: v.rate, tools: v.tools, ads: v.ads, content: v.content });
+        return '<tr><td>' + one(c) + '%' + (i === 1 ? ' (yours)' : '') + '</td><td>' + one(rr.nSales) + '</td><td>' + money(rr.gp) + '</td><td>' + pct(rr.roi) + '</td></tr>';
+      }).join('');
+    } else sb.hidden = true;
+    if (!ranOnce) { ranOnce = true; setTimeout(function () { send('tool_run', { sample: exampleOn ? 'yes' : 'no', mode: v.mode }); }, 1500); }
+  }
+
+  $('sample').addEventListener('click', function () {
+    document.querySelector('input[name="mode"][value="conv"]').checked = true;
+    var ex = { leads: '80', close: '35', aov: '42', sales: '', margin: '60', hours: '5', rate: '18', tools: '15', ads: '120', content: '0' };
+    IDS.forEach(function (id) { $(id).value = ex[id]; });
+    $('cur').value = '$';
+    exampleOn = true;
+    $('convFields').hidden = false; $('salesFields').hidden = true;
+    calc();
+  });
+  $('clear').addEventListener('click', function () {
+    IDS.forEach(function (id) { $(id).value = ''; });
+    exampleOn = false; calc(); $('leads').focus();
+  });
+  $('copy').addEventListener('click', function () {
+    if (!last) return;
+    var v = last.v, r = last.r;
+    var txt = ['My Instagram ROI (one month)',
+      'ROI: ' + pct(r.roi) + ' (time included)',
+      'Net return: ' + money(r.net),
+      'Gross profit: ' + money(r.gp) + ' from ' + money(r.revenue) + ' in sales',
+      'Cost: ' + money(r.cost) + ' (time ' + money(r.time) + ', tools ' + money(v.tools || 0) + ', ads ' + money(v.ads || 0) + ', content ' + money(v.content || 0) + ')',
+      r.beRevenue !== null ? 'Break-even: ' + money(r.beRevenue) + ' in sales a month' : '',
+      'Calculated free at https://engagent.idealailabs.com/instagram-roi-calculator.html'].filter(Boolean).join('\n');
+    var out = $('copied');
+    var done = function () { out.textContent = 'Copied to your clipboard.'; setTimeout(function () { out.textContent = ''; }, 2500); };
+    var fail = function () { out.textContent = 'Your browser blocked copying. Select the numbers above instead.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fail); else fail();
+    send('tool_copy');
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
