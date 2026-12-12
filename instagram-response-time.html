@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Response Time: Free Checker and Targets | Engagent</title>
+<meta name="description" content="Check your Instagram response time for comments and DMs: a free checker, what customers expect (2025 survey), Meta&#39;s 24-hour and 7-day windows, targets.">
+<link rel="canonical" href="https://engagent.idealailabs.com/instagram-response-time.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Engagent">
+<meta property="og:url" content="https://engagent.idealailabs.com/instagram-response-time.html">
+<meta property="og:title" content="Instagram response time: check yours and set a target">
+<meta property="og:description" content="A free checker for how fast you answer comments and DMs, what customers expect, and the windows Meta sets for tools.">
+<meta property="og:image" content="https://engagent.idealailabs.com/assets/comments.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Instagram response time: check yours and set a target", "description": "A free checker for your Instagram response time on comments and DMs, what customers expect from a 2025 survey, Meta's 24-hour and 7-day windows, and targets for a small business.", "image": "https://engagent.idealailabs.com/assets/comments.jpg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "mainEntityOfPage": "https://engagent.idealailabs.com/instagram-response-time.html", "author": {"@type": "Organization", "name": "Ideal Intelligence", "url": "https://engagent.idealailabs.com/about.html"}, "publisher": {"@type": "Organization", "@id": "https://engagent.idealailabs.com/#org", "name": "Ideal Intelligence", "logo": {"@type": "ImageObject", "url": "https://engagent.idealailabs.com/assets/icon-192.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good response time on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "For a small business, our recommendation is: buying questions within an hour while you are open, everything else the same day, and nothing left longer than 24 hours. In the 2025 Sprout Social Index, about three-quarters of consumers said they expect a response within 24 hours or sooner."}}, {"@type": "Question", "name": "How do I check my response time on Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Take a sample: your last 20 comments that asked something and your last 10 DMs. Note when each arrived and when you sent the first real answer, then put them in a checker like the one on this page. If an inbox tool reports a response time for you, check whether it covers comments or only messages."}}, {"@type": "Question", "name": "Does an automatic instant reply count as a response?", "acceptedAnswer": {"@type": "Answer", "text": "Count it separately. An instant reply or away message tells the person their message arrived, which helps. It is not an answer to their question, so measure the time to the first real answer as well."}}, {"@type": "Question", "name": "What happens if I answer an Instagram DM after 24 hours?", "acceptedAnswer": {"@type": "Answer", "text": "You can still answer by hand in the Instagram app. A tool that uses Meta's official API can only message for 24 hours after the person's last message; after that only a person on your team can answer, within 7 days, if the tool supports Meta's Human Agent feature."}}, {"@type": "Question", "name": "Is response time different for comments and DMs?", "acceptedAnswer": {"@type": "Answer", "text": "Measure them separately. A comment is public, so a slow answer is seen by everyone reading the post, and a tool can send only one private message to a commenter, within 7 days of the comment. A DM is private, and a tool can keep messaging for 24 hours after the person's last message."}}]}
+</script>
+<style>
+[hidden]{display:none!important}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:8px 0 24px}
+.fld{display:block;min-width:0}
+.fld .lbl{display:block;font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:600}
+.inp,.sel{width:100%;min-width:0;height:44px;background:#0c0e1d;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 8px;font-size:16px;font-family:inherit;color-scheme:dark}
+.inp:focus,.sel:focus{outline:2px solid var(--primary);outline-offset:1px}
+.inp.bad,.sel.bad{border-color:#f87171}
+.hint{font-size:13px;color:var(--muted)}
+.rows{display:grid;gap:8px;margin-top:10px}
+.rhead,.rrow{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr) 44px;gap:8px;align-items:end}
+.rhead span{font-size:12px;font-weight:700;color:var(--muted)}
+.rrow .num{font-weight:700;font-size:14px;padding-bottom:12px}
+.rrow .fld .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rm{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--muted);font-size:20px;cursor:pointer;font-family:inherit}
+.rm:hover{color:#fff;border-color:#f87171}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:0;font-weight:700;font-size:15px;font-family:inherit;color:#fff;background:linear-gradient(120deg,var(--primary),#a15cf0 60%,var(--pink));cursor:pointer}
+.btn.ghost{background:var(--card2);border:1px solid var(--line);color:var(--ink);font-weight:600}
+.btn:focus-visible,.rm:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.out{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+.empty{color:var(--muted);font-size:15px}
+.flag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#ffe1b0;border:1px solid rgba(255,181,71,.5);border-radius:999px;padding:2px 9px;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.stat{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}
+.stat b{display:block;font-size:28px;line-height:1.1}
+.stat .k{font-size:13px;color:var(--ink);font-weight:700;margin-top:4px}
+.stat .f{font-size:12px;color:var(--muted);margin-top:4px}
+.stat.main{background:linear-gradient(135deg,rgba(109,94,246,.28),rgba(236,90,160,.16));border-color:rgba(167,157,255,.45)}
+.hist{margin-top:16px;background:#0c0e1d;border:1px solid var(--line);border-radius:14px;padding:14px}
+.hist h3{font-size:15px;margin:0 0 10px}
+.hrow{display:grid;grid-template-columns:120px 1fr 46px;gap:10px;align-items:center;margin:6px 0;font-size:13px}
+.hrow .hl{color:var(--ink);font-weight:600}
+.hrow .hv{color:var(--muted);text-align:right}
+.htrack{height:20px;border-radius:6px;background:#151833;overflow:hidden}
+.htrack span{display:block;height:100%;border-radius:6px}
+.verdict{margin-top:14px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.verdict p{margin:4px 0;font-size:14.5px}
+.copyrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.clock{margin:14px 0 8px;background:#0c0e1d;border:1px solid var(--line);border-radius:16px;padding:18px}
+.clock .ct{font-weight:800;font-size:15px;margin:0 0 12px;color:var(--ink)}
+.zones{display:grid;grid-template-columns:1fr 1.6fr 1.6fr;gap:0;position:relative}
+.zone{padding:12px 14px;min-height:118px;border-top:6px solid}
+.zone b{display:block;font-size:14px;color:var(--ink);margin-bottom:4px}
+.zone span{display:block;font-size:13px;color:var(--muted);line-height:1.45}
+.z1{border-color:#34d399;background:rgba(52,211,153,.08)}
+.z2{border-color:#b88d14;background:rgba(184,141,20,.08)}
+.z3{border-color:#e8559b;background:rgba(232,85,155,.08)}
+.ticks{display:grid;grid-template-columns:1fr 1.6fr 1.6fr;font-size:12px;color:var(--muted);margin-top:6px}
+.ticks span:nth-child(2),.ticks span:nth-child(3){text-align:left}
+.ticks em{font-style:normal;color:var(--ink);font-weight:700}
+.bridge{margin-top:22px;background:linear-gradient(135deg,rgba(109,94,246,.16),rgba(236,90,160,.1));border:1px solid var(--line);border-radius:18px;padding:20px}
+.bridge h3{font-size:19px;margin:0 0 6px}
+.cta-stores{margin-top:14px}
+@media(max-width:820px){
+  .rhead{display:none}
+  .rrow{grid-template-columns:repeat(2,minmax(0,1fr));background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px;position:relative}
+  .rrow .num{grid-column:1/-1;padding:0 44px 0 0}
+  .rrow .fld .lbl{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+  .rrow .rm{position:absolute;top:6px;right:6px;width:36px;height:36px;font-size:18px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat b{font-size:23px}
+  .zones,.ticks{grid-template-columns:1fr}
+  .zone{border-top:0;border-left:6px solid;min-height:0}
+  .ticks{display:none}
+  .hrow{grid-template-columns:92px 1fr 40px}
+}
+@media (prefers-reduced-motion:no-preference){.htrack span{transition:width .3s ease}}
+</style>
+</head>
+<body>
+<div class="glow">
+<div class="wrap">
+<header>
+  <a class="brand" href="/"><img src="assets/icon-64.png" alt="" width="36" height="36">Engagent</a>
+  <nav><a href="/">Home</a><a href="guides.html">Guides</a><a href="instagram-comment-analyzer.html">Comment analyzer</a><a href="instagram-dm-auto-reply.html">DM auto reply</a><a href="support.html">Support</a></nav>
+</header>
+<div class="page-hero" style="padding-bottom:20px">
+  <p class="crumb"><a href="/">Engagent</a> / <a href="guides.html">Guides</a></p>
+  <h1>Instagram response time: check yours and set a target</h1>
+  <p class="lede">Your Instagram response time is how long a comment or DM waits for its first real answer. It is the part of social media response time that a small business controls completely. Below: a free checker that works it out from a sample of your own comments and DMs, what customers say they expect, the clock Meta sets for tools, and targets that fit a small team.</p>
+  <p class="byline">By <a href="about.html">the Engagent team at Ideal Intelligence</a> &middot; Published <time datetime="2026-12-12">12 December 2026</time> &middot; Updated <time datetime="2026-12-12">12 December 2026</time></p>
+</div>
+</div>
+</div>
+<div class="wrap">
+<article>
+
+<section style="border-top:0;padding-top:8px">
+  <h2>The short answer</h2>
+  <p>Aim to answer <strong>buying questions within an hour</strong> while you are open, <strong>everything else the same day</strong>, and leave <strong>nothing past 24 hours</strong>. That is our recommendation, not an Instagram rule. It sits inside what customers told a 2025 survey (about three-quarters expect a response within 24 hours or sooner) and inside the windows Meta sets for tools (24 hours after a person&rsquo;s last message, 7 days for the one private reply to a comment).</p>
+</section>
+
+<section>
+  <h2>Free Instagram response time checker</h2>
+  <p>Take your last 20 comments that asked something and your last 10 DMs. For each, enter when it arrived and when you sent the first real answer (not a heart, not an automatic &ldquo;we&rsquo;ll get back to you&rdquo;). Count nights and weekends honestly: the customer waited through them.</p>
+  <form class="tool" id="tool" onsubmit="return false">
+    <div class="rows" id="rows" aria-label="Comments and messages">
+      <div class="rhead" aria-hidden="true"><span>#</span><span>Type</span><span>Arrived at</span><span>Answered</span><span>Answered at</span><span></span></div>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="add" type="button">+ Add one</button>
+      <button class="btn ghost" id="sample" type="button">Fill in an example</button>
+      <button class="btn ghost" id="clear" type="button">Clear</button>
+    </div>
+    <div class="out" aria-live="polite">
+      <p class="empty" id="empty">Enter at least one comment or message to see your response time.</p>
+      <div id="res" hidden>
+        <span class="flag" id="exflag" hidden>Example numbers, not data</span>
+        <div class="stats">
+          <div class="stat main"><b id="median">&ndash;</b><div class="k">Median time to answer</div><div class="f" id="medNote"></div></div>
+          <div class="stat"><b id="in1h">0%</b><div class="k">Answered within 1 hour</div><div class="f">of everything you entered</div></div>
+          <div class="stat"><b id="in24">0%</b><div class="k">Answered within 24 hours</div><div class="f">of everything you entered</div></div>
+          <div class="stat"><b id="never">0</b><div class="k">Not answered</div><div class="f" id="neverNote"></div></div>
+        </div>
+        <div class="hist" role="img" aria-labelledby="histT" aria-describedby="histD">
+          <h3 id="histT">How long people waited</h3>
+          <div id="histRows"></div>
+          <p class="hint" id="histD" style="margin-top:6px"></p>
+        </div>
+        <div class="verdict" id="verdict"></div>
+        <div class="copyrow">
+          <button class="btn" id="copy" type="button">Copy result</button>
+          <span class="hint" id="copied" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+    <p class="hint" style="margin-top:14px">Uses only what you type. Nothing is sent anywhere, and the checker never sees your Instagram account. The page only records an anonymous count that it was used.</p>
+  </form>
+</section>
+
+<section>
+  <h2>The clock that starts with every comment and DM</h2>
+  <figure class="clock" role="group" aria-labelledby="ck-t" aria-describedby="ck-d">
+    <p class="ct" id="ck-t">From the moment someone writes to you</p>
+    <div class="zones">
+      <div class="zone z1"><b>0 to 1 hour</b><span>Our target for buying questions while you are open. The person is still on their phone and still deciding.</span></div>
+      <div class="zone z2"><b>1 to 24 hours</b><span>Most customers still expect an answer here: about three-quarters said 24 hours or sooner (Sprout Social Index, 2025). For DMs, a tool can keep messaging for 24 hours after the person&rsquo;s last message.</span></div>
+      <div class="zone z3"><b>24 hours to 7 days</b><span>Past what most customers expect. A tool can still send the one private reply to a comment until day 7, and a person on your team can answer a DM until day 7 if the tool supports Meta&rsquo;s Human Agent feature.</span></div>
+    </div>
+    <div class="ticks" aria-hidden="true"><span><em>0</em> they write</span><span><em>1 h</em></span><span><em>24 h</em> &rarr; <em>7 days</em>: after that, a tool must wait for them to write again</span></div>
+    <figcaption class="src" id="ck-d" style="margin-top:10px">Three zones: up to 1 hour is our recommended target for buying questions; up to 24 hours is what about three-quarters of consumers expect (2025 Sprout Social Index) and the length of Meta&rsquo;s messaging window for tools after a person&rsquo;s last message; from 24 hours to 7 days a tool can only send the one private reply to a comment, or let a person on your team answer with Human Agent. You can always answer by hand in the Instagram app.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Why response time matters on Instagram</h2>
+  <h3>What customers say they expect</h3>
+  <ul>
+    <li>About <strong>three-quarters of consumers expect a response within 24 hours or sooner</strong> (2025 Sprout Social Index).</li>
+    <li><strong>73% of social users</strong> say they will buy from a competitor if a brand doesn&rsquo;t respond on social (2025 Sprout Social Index).</li>
+    <li><strong>51% of consumers who reach out publicly</strong> expect a public acknowledgement first, before moving to a private message (Sprout Social Q4 2025 Pulse Survey).</li>
+  </ul>
+  <p class="src">Source: Sprout Social, <a href="https://sproutsocial.com/insights/social-media-customer-service-statistics/" rel="noopener">Social media customer service statistics to know in 2026</a> (8 September 2026), read 2026-12-12. These are survey answers from consumers of brands of all sizes, not measurements of Instagram shops; the page does not give the survey sizes.</p>
+  <h3>The windows Meta sets for tools</h3>
+  <p>If you use any tool connected to Instagram&rsquo;s official API (comment-to-DM, inbox apps, Engagent), the clock also decides what the tool is allowed to send:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Situation</th><th>What a tool can send</th></tr></thead>
+    <tbody>
+      <tr><td>Someone commented</td><td>One private message, within 7 days of the comment</td></tr>
+      <tr><td>Someone messaged you</td><td>Messages for 24 hours after their last message</td></tr>
+      <tr><td>More than 24 hours since their last message</td><td>Only a person on your team, within 7 days, if the tool supports Human Agent</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">Checked 2026-12-12 in Meta&rsquo;s developer documentation: <a href="https://developers.facebook.com/documentation/instagram-platform/private-replies" rel="noopener">Private Replies</a> and <a href="https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-instagram-login/messaging-api" rel="noopener">Messaging API</a>. Full timeline: <a href="instagram-private-reply-rules.html">Instagram private reply rules</a>.</p>
+  <p>Answering by hand in the Instagram app is not limited by these windows. But a slow answer means a tool can do less for you, and the person has usually moved on.</p>
+  <h3>And the sales you never see</h3>
+  <p>A slow answer to &ldquo;how much?&rdquo; does not show up anywhere as a lost sale. The person just buys somewhere else. Our <a href="instagram-comments-into-sales.html#estimate">slow-reply estimator</a> puts a number on it from your own figures, and the <a href="instagram-roi-calculator.html">Instagram ROI calculator</a> shows how much the share of buyers who get an answer moves your return.</p>
+</section>
+
+<section>
+  <h2>Response time targets for a small business</h2>
+  <p>Our recommendation, by kind of message. Measure against the hours you are open, and say your hours somewhere people can see them.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Comment or message</th><th>Target</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Buying question (&ldquo;price?&rdquo;, &ldquo;in stock?&rdquo;, &ldquo;do you deliver?&rdquo;)</td><td>Within 1 hour while open; never overnight if you can help it</td><td>They are deciding now, often between you and someone else</td></tr>
+      <tr><td>&ldquo;DM me&rdquo; / &ldquo;interested&rdquo;</td><td>Within 1 hour, with a public &ldquo;sent you a message&rdquo;</td><td>They already said yes to hearing from you</td></tr>
+      <tr><td>Complaint</td><td>A calm public reply within a few hours; the fix in private</td><td>Everyone reading the post sees whether you answered</td></tr>
+      <tr><td>Product question</td><td>Same day</td><td>Careful buyers; a precise answer beats a fast vague one</td></tr>
+      <tr><td>Collab and business inquiries</td><td>Within 2 working days</td><td>Less urgent, but say yes or no</td></tr>
+      <tr><td>Compliments and emojis</td><td>Within a day or two, or a like</td><td>Nice to answer, never urgent</td></tr>
+      <tr><td>Spam</td><td>No reply: hide it</td><td>See <a href="how-to-hide-spam-comments-on-instagram.html">how to hide spam comments</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>How to answer faster without living on your phone</h2>
+  <ol>
+    <li><strong>Answer in the right order.</strong> Buyers and complaints first, fans later. <a href="instagram-comments-into-sales.html">How to turn comments into sales</a> shows how to spot the buyers.</li>
+    <li><strong>Set three checking times a day</strong> (for example 9:00, 13:00 and 18:00) and keep them. A predictable two-hour gap beats a random half-day one.</li>
+    <li><strong>Turn on an instant reply or away message for DMs</strong> so people know when you will answer. See <a href="instagram-dm-auto-reply.html">how to auto reply to Instagram DMs</a>. It doesn&rsquo;t replace the answer.</li>
+    <li><strong>Keep your answers ready.</strong> Saved replies and <a href="instagram-comment-reply-templates.html">comment reply templates</a> cut each reply to seconds.</li>
+    <li><strong>Put the common answers in public.</strong> Price, sizes and delivery in the caption or a highlight means fewer people have to ask.</li>
+    <li><strong>Hide spam first.</strong> It buries the real questions; <a href="instagram-hidden-words.html">Hidden Words</a> does it for free.</li>
+    <li><strong>Re-check once a month</strong> with the checker above and the same kind of sample.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Doing it with Engagent</h2>
+  <p>Engagent is one tool that helps with the slow part, which is finding the messages that matter. It reads your connected account&rsquo;s comments and sorts them into hot leads, buying questions, unhappy customers, fans, business inquiries and spam, so the buyers are at the top when you open it. It drafts a reply to each in your own voice, and its DM inbox keeps your messages in the same place. Hot leads and unhappy customers are never answered automatically; they wait for you.</p>
+  <div class="stores cta-stores">
+    <a class="store" data-store="web" href="app/"><small>On your computer, no download</small>Open the web app</a>
+    <a class="store alt" data-store="ios" href="https://apps.apple.com/app/id6824032754"><small>Download on the</small>App Store</a>
+    <a class="store alt" data-store="android" href="https://play.google.com/store/apps/details?id=com.idealai.engagent"><small>Get it on</small>Google Play</a>
+  </div>
+  <p class="fine">Free to start, and you can try it with sample data first. Connecting needs an Instagram Business or Creator account and uses Instagram&rsquo;s own sign-in; Engagent never asks for your password.</p>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <h3>What is a good response time on Instagram?</h3>
+  <p>For a small business, our recommendation is: buying questions within an hour while you are open, everything else the same day, and nothing left longer than 24 hours. In the 2025 Sprout Social Index, about three-quarters of consumers said they expect a response within 24 hours or sooner.</p>
+  <h3>How do I check my response time on Instagram?</h3>
+  <p>Take a sample: your last 20 comments that asked something and your last 10 DMs. Note when each arrived and when you sent the first real answer, then put them in a checker like the one on this page. If an inbox tool reports a response time for you, check whether it covers comments or only messages.</p>
+  <h3>Does an automatic instant reply count as a response?</h3>
+  <p>Count it separately. An instant reply or away message tells the person their message arrived, which helps. It is not an answer to their question, so measure the time to the first real answer as well.</p>
+  <h3>What happens if I answer an Instagram DM after 24 hours?</h3>
+  <p>You can still answer by hand in the Instagram app. A tool that uses Meta&rsquo;s official API can only message for 24 hours after the person&rsquo;s last message; after that only a person on your team can answer, within 7 days, if the tool supports Meta&rsquo;s Human Agent feature.</p>
+  <h3>Is response time different for comments and DMs?</h3>
+  <p>Measure them separately. A comment is public, so a slow answer is seen by everyone reading the post, and a tool can send only one private message to a commenter, within 7 days of the comment. A DM is private, and a tool can keep messaging for 24 hours after the person&rsquo;s last message.</p>
+</section>
+
+<section>
+  <h2>Related</h2>
+  <div class="related"><a href="instagram-dm-auto-reply.html">How to auto reply to Instagram DMs<span>Instant reply, away message and FAQs</span></a><a href="instagram-private-reply-rules.html">Instagram private reply rules<span>The 7-day and 24-hour windows, with a timeline</span></a><a href="instagram-roi-calculator.html">Instagram ROI calculator<span>Is Instagram worth your time?</span></a></div>
+  <p style="margin-top:16px"><a href="guides.html">All Engagent guides &rarr;</a></p>
+</section>
+</article>
+<footer>
+  <p><a href="/">Home</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="data-deletion.html">Delete Data</a><a href="/#terms">Terms</a></p>
+  <p style="margin-top:10px">&copy; 2026 Ideal Intelligence &middot; Muscat, Oman. Engagent is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. Instagram is a trademark of Meta Platforms, Inc.</p>
+</footer>
+</div>
+
+<script>
+(function () {
+  // ---- Anonymous daily counts (same contract as the home page). Never the
+  // times typed in: only a coarse bucket of how many rows were entered.
+  var URL_ = 'https://us-central1-rhyme-aa29b.cloudfunctions.net/studioEventsIngest';
+  var PAGE = 'resp_time';
+  var okRef = /^[A-Za-z0-9_.-]{1,32}$/;
+  var ref = (new URLSearchParams(location.search)).get('ref') || '';
+  function send(name, props) {
+    if (location.hostname !== 'engagent.idealailabs.com') return;
+    try {
+      props = props || {};
+      props.page = PAGE;
+      if (okRef.test(ref)) props.ref = ref;
+      var body = JSON.stringify({ app: 'engagent', event: name, props: props,
+        app_version: 'web', platform: 'web', locale: navigator.language || 'en' });
+      if (navigator.sendBeacon) navigator.sendBeacon(URL_, new Blob([body], { type: 'text/plain' }));
+    } catch (e) {}
+  }
+  function bucket(n) { return n <= 1 ? '1' : n <= 9 ? '2-9' : n <= 29 ? '10-29' : '30plus'; }
+  send('web_view');
+  document.querySelectorAll('a[data-store]').forEach(function (a) {
+    a.addEventListener('click', function () { send('web_store_click', { store: a.getAttribute('data-store') }); });
+  });
+
+  // ---- Pure maths (kept separate so it can be checked on its own)
+  // "14:05", "2:05 pm", "1405" -> minutes after midnight; '' -> null; junk -> NaN
+  function parseTime(s) {
+    s = String(s || '').trim().toLowerCase();
+    if (!s) return null;
+    var m = s.match(/^(\d{1,2})(?::|\.|h)?(\d{2})?\s*(am|pm)?$/);
+    if (!m) return NaN;
+    var h = parseInt(m[1], 10), mi = m[2] ? parseInt(m[2], 10) : 0;
+    if (m[3]) { if (h < 1 || h > 12) return NaN; h = h % 12 + (m[3] === 'pm' ? 12 : 0); }
+    if (h > 23 || mi > 59) return NaN;
+    return h * 60 + mi;
+  }
+  // day: '0','1','2','3' (3 to 6 days), '7' (7 days or more), 'never'
+  function waitMinutes(asked, day, answered) {
+    if (day === 'never') return null;
+    var w = parseInt(day, 10) * 1440 + (answered - asked);
+    return w < 0 ? NaN : w;
+  }
+  var BUCKETS = [['Under 15 min', 15], ['15 to 60 min', 60], ['1 to 4 hours', 240], ['4 to 24 hours', 1440], ['1 to 7 days', 10080], ['7 days or more', Infinity]];
+  function summarise(items) {
+    // items: [{kind, wait}] wait = minutes or null (not answered)
+    var ans = items.filter(function (x) { return x.wait !== null; }).map(function (x) { return x.wait; }).sort(function (a, b) { return a - b; });
+    function median(a) { if (!a.length) return null; var h = Math.floor(a.length / 2); return a.length % 2 ? a[h] : (a[h - 1] + a[h]) / 2; }
+    var n = items.length;
+    var counts = BUCKETS.map(function () { return 0; });
+    ans.forEach(function (w) { for (var i = 0; i < BUCKETS.length; i++) if (i === 0 ? w < BUCKETS[0][1] : w <= BUCKETS[i][1]) { counts[i]++; break; } });
+    var byKind = {};
+    ['comment', 'dm'].forEach(function (k) {
+      var a = items.filter(function (x) { return x.kind === k && x.wait !== null; }).map(function (x) { return x.wait; }).sort(function (p, q) { return p - q; });
+      byKind[k] = { n: items.filter(function (x) { return x.kind === k; }).length, median: median(a) };
+    });
+    return { n: n, answered: ans.length, never: n - ans.length, median: median(ans),
+      in1h: n ? ans.filter(function (w) { return w <= 60; }).length / n * 100 : 0,
+      in24: n ? ans.filter(function (w) { return w <= 1440; }).length / n * 100 : 0,
+      counts: counts, byKind: byKind };
+  }
+  window.__resp = { parseTime: parseTime, waitMinutes: waitMinutes, summarise: summarise };
+
+  // ---- UI
+  var rowsEl = document.getElementById('rows');
+  var $ = function (id) { return document.getElementById(id); };
+  function dur(m) {
+    if (m === null) return '–';
+    if (m < 60) return Math.round(m) + ' min';
+    if (m < 1440) { var h = Math.floor(m / 60), r = Math.round(m % 60); return h + ' h' + (r ? ' ' + r + ' min' : ''); }
+    var d = m / 1440; return (Math.round(d * 10) / 10) + (d < 1.05 ? ' day' : ' days');
+  }
+  function pct(n) { return Math.round(n) + '%'; }
+  function addRow(v) {
+    var r = document.createElement('div');
+    r.className = 'rrow';
+    r.innerHTML = '<span class="num"></span>' +
+      '<label class="fld"><span class="lbl">Type</span><select class="sel" data-k="kind"><option value="comment">Comment</option><option value="dm">DM</option></select></label>' +
+      '<label class="fld"><span class="lbl">Arrived at</span><input class="inp" type="time" data-k="asked"></label>' +
+      '<label class="fld"><span class="lbl">Answered</span><select class="sel" data-k="day"><option value="0">Same day</option><option value="1">Next day</option><option value="2">2 days later</option><option value="3">3 to 6 days later</option><option value="7">7+ days later</option><option value="never">Not answered</option></select></label>' +
+      '<label class="fld"><span class="lbl">Answered at</span><input class="inp" type="time" data-k="answered"></label>' +
+      '<button class="rm" type="button">&times;</button>';
+    if (v) { r.querySelector('[data-k="kind"]').value = v[0]; r.querySelector('[data-k="asked"]').value = v[1]; r.querySelector('[data-k="day"]').value = v[2]; r.querySelector('[data-k="answered"]').value = v[3] || ''; }
+    rowsEl.appendChild(r);
+    renumber();
+    return r;
+  }
+  function rows() { return Array.prototype.slice.call(rowsEl.querySelectorAll('.rrow')); }
+  function renumber() {
+    var rs = rows();
+    rs.forEach(function (r, i) {
+      r.querySelector('.num').textContent = '#' + (i + 1);
+      r.querySelectorAll('[data-k]').forEach(function (el) { el.setAttribute('aria-label', 'Row ' + (i + 1) + ' ' + el.closest('label').querySelector('.lbl').textContent); });
+      var b = r.querySelector('.rm'); b.setAttribute('aria-label', 'Remove row ' + (i + 1));
+      b.style.visibility = rs.length === 1 ? 'hidden' : 'visible'; b.disabled = rs.length === 1;
+    });
+  }
+  rowsEl.addEventListener('click', function (e) {
+    var b = e.target.closest('.rm'); if (!b) return;
+    var r = b.closest('.rrow'), next = r.nextElementSibling || r.previousElementSibling;
+    r.remove(); renumber(); exampleOn = false; calc();
+    var f = next && next.querySelector ? next.querySelector('select,input') : null; (f || $('add')).focus();
+  });
+  rowsEl.addEventListener('input', function () { exampleOn = false; calc(); });
+  rowsEl.addEventListener('change', function () { exampleOn = false; calc(); });
+  $('add').addEventListener('click', function () { var r = addRow(); r.querySelector('select').focus(); calc(); });
+  $('clear').addEventListener('click', function () { rows().forEach(function (r) { r.remove(); }); addRow(); addRow(); addRow(); exampleOn = false; calc(); });
+  var EX = [['comment', '09:12', '0', '09:40'], ['comment', '11:05', '0', '13:30'], ['dm', '12:20', '0', '12:31'], ['comment', '14:48', '0', '18:02'], ['dm', '16:30', '0', '16:52'],
+    ['comment', '19:15', '1', '09:05'], ['dm', '21:40', '1', '09:10'], ['comment', '22:03', '1', '13:20'], ['comment', '10:30', 'never', ''], ['dm', '17:45', '2', '10:00']];
+  var exampleOn = false;
+  $('sample').addEventListener('click', function () { rows().forEach(function (r) { r.remove(); }); EX.forEach(addRow); exampleOn = true; calc(); });
+
+  var ranOnce = false, last = null;
+  function calc() {
+    var items = [], bad = false;
+    rows().forEach(function (r) {
+      var kind = r.querySelector('[data-k="kind"]').value;
+      var aEl = r.querySelector('[data-k="asked"]'), dEl = r.querySelector('[data-k="day"]'), bEl = r.querySelector('[data-k="answered"]');
+      var a = parseTime(aEl.value), d = dEl.value, b = parseTime(bEl.value);
+      aEl.classList.remove('bad'); bEl.classList.remove('bad');
+      if (d === 'never') { if (a !== null && isNaN(a)) { aEl.classList.add('bad'); bad = true; } else items.push({ kind: kind, wait: null }); return; }
+      if (a === null && b === null) return;
+      if (a === null || isNaN(a)) { if (a !== null) { aEl.classList.add('bad'); bad = true; } return; }
+      if (b === null) return;
+      if (isNaN(b)) { bEl.classList.add('bad'); bad = true; return; }
+      var w = waitMinutes(a, d, b);
+      if (isNaN(w)) { bEl.classList.add('bad'); bad = true; return; }
+      items.push({ kind: kind, wait: w });
+    });
+    if (!items.length) {
+      $('res').hidden = true; $('empty').hidden = false;
+      $('empty').textContent = bad ? 'An answer time is before the arrival time on the same day. Pick "Next day" if it was answered the day after.' : 'Enter at least one comment or message to see your response time.';
+      last = null; return;
+    }
+    var s = summarise(items); last = s;
+    $('res').hidden = false; $('empty').hidden = true;
+    $('exflag').hidden = !exampleOn;
+    $('median').textContent = dur(s.median);
+    $('medNote').textContent = 'of the ' + s.answered + ' answered' + (s.answered === 1 ? ' one' : '');
+    $('in1h').textContent = pct(s.in1h);
+    $('in24').textContent = pct(s.in24);
+    $('never').textContent = s.never;
+    $('neverNote').textContent = 'of ' + s.n + ' entered';
+    var max = Math.max.apply(null, s.counts.concat([s.never, 1]));
+    var colors = ['#34d399', '#34d399', '#b88d14', '#b88d14', '#e8559b', '#e8559b'];
+    var html = BUCKETS.map(function (b, i) {
+      return '<div class="hrow"><span class="hl">' + b[0] + '</span><div class="htrack"><span style="background:' + colors[i] + ';width:' + (s.counts[i] / max * 100).toFixed(1) + '%"></span></div><span class="hv">' + s.counts[i] + '</span></div>';
+    }).join('') + '<div class="hrow"><span class="hl">Not answered</span><div class="htrack"><span style="background:#f87171;width:' + (s.never / max * 100).toFixed(1) + '%"></span></div><span class="hv">' + s.never + '</span></div>';
+    $('histRows').innerHTML = html;
+    $('histD').textContent = BUCKETS.map(function (b, i) { return b[0] + ': ' + s.counts[i]; }).join('; ') + '; not answered: ' + s.never + '.';
+    var v = [];
+    v.push(s.in1h >= 80 ? '<strong>Fast.</strong> ' + pct(s.in1h) + ' answered within an hour. Keep the buying questions at the front of the line.' :
+      s.in24 >= 90 ? '<strong>Inside the 24 hours most customers expect,</strong> but only ' + pct(s.in1h) + ' within an hour. Buying questions are where an hour matters most.' :
+      '<strong>' + pct(100 - s.in24) + ' waited more than 24 hours or got no answer.</strong> About three-quarters of consumers expect a response within 24 hours or sooner (2025 Sprout Social Index).');
+    var c = s.byKind.comment, d = s.byKind.dm;
+    if (c.median !== null && d.median !== null) v.push('Comments: median ' + dur(c.median) + ' (' + c.n + ' entered). DMs: median ' + dur(d.median) + ' (' + d.n + ' entered).' + (c.median > d.median * 2 ? ' Comments wait much longer than DMs; they are public, so everyone reading the post sees the wait.' : ''));
+    var late = s.counts[4] + s.counts[5];
+    if (late) v.push(late + ' answered after more than a day. If a tool sends your messages, it can only message for 24 hours after the person&rsquo;s last message, and send the one private reply to a comment within 7 days.');
+    if (s.never) v.push(s.never + ' never got an answer. If any of them asked about buying, those are the cheapest sales to win back: reply today, in public if it was a comment.');
+    $('verdict').innerHTML = v.map(function (t) { return '<p>' + t + '</p>'; }).join('');
+    if (!ranOnce) { ranOnce = true; setTimeout(function () { send('tool_run', { sample: exampleOn ? 'yes' : 'no', n: bucket(s.n) }); }, 1500); }
+  }
+  $('copy').addEventListener('click', function () {
+    var s = last; if (!s) return;
+    var txt = ['My Instagram response time (' + s.n + ' comments and DMs)',
+      'Median time to answer: ' + dur(s.median),
+      'Answered within 1 hour: ' + pct(s.in1h),
+      'Answered within 24 hours: ' + pct(s.in24),
+      'Not answered: ' + s.never,
+      'Checked free at https://engagent.idealailabs.com/instagram-response-time.html'].join('\n');
+    var out = $('copied');
+    var done = function () { out.textContent = 'Copied to your clipboard.'; setTimeout(function () { out.textContent = ''; }, 2500); };
+    var fail = function () { out.textContent = 'Your browser blocked copying. Select the numbers above instead.'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fail); else fail();
+    send('tool_copy');
+  });
+  addRow(); addRow(); addRow();
+  calc();
+})();
+</script>
+</body>
+</html>
